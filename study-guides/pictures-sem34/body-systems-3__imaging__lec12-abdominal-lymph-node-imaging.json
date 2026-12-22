@@ -1,0 +1,8 @@
+{
+ "nodes": [["sem34/body-systems-3/imaging/lec12/node-structure.jpg", "Inside a lymph node. Afferent lymphatic vessels enter through the capsule. Lymph passes the cortex and the medulla, and the efferent vessel leaves at the hilum, where the artery and vein also run.", "Lecture slide 4"]],
+ "ct": [["sem34/body-systems-3/imaging/lec12/node-measurement.jpg", "How to measure a node on CT. Measure the short axis (solid line) at 90 degrees to the long axis (dotted line), even for oddly shaped nodes. The lower right images show nodes measured on axial CT.", "Lecture slide 10"]],
+ "mesenteric": [["sem34/body-systems-3/imaging/lec12/mesenteric-nodes-ct.jpg", "Coronal CT of the abdomen. The orange arrows point to mesenteric lymph nodes lying along the mesenteric vessels.", "Lecture slide 14"]],
+ "paraaortic": [["sem34/body-systems-3/imaging/lec12/para-aortic-nodes-ct.jpg", "Axial CT beside the aorta and IVC. On the left, normal para-aortic nodes are under 10 mm. On the right, the nodes are enlarged (over 10 mm), which is para-aortic lymphadenopathy.", "Lecture slide 25"]],
+ "gastric": [["sem34/body-systems-3/imaging/lec12/gastric-node-stations.jpg", "Perigastric lymph node stations around the stomach. Stations 1 and 3 lie along the lesser curvature, 4sa, 4sb and 4sd along the greater curvature, and 5 and 6 above and below the pylorus.", "Lecture slide 36"]],
+ "lymphadenopathy": [["sem34/body-systems-3/imaging/lec12/lymphoma-mesenteric-ct.jpg", "Coronal CT of a 75-year-old man with massive enlargement of the mesenteric lymph nodes. A biopsy showed Hodgkin lymphoma.", "Lecture slide 57"]]
+}

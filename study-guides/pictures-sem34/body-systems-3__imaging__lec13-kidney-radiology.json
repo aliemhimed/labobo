@@ -1,0 +1,9 @@
+{
+ "malignant": [
+  ["sem34/body-systems-3/imaging/lec13/rcc-renal-vein.jpg", "Axial CT with contrast. A tumour in the right kidney grows into the right renal vein. Renal cell carcinoma is unusual because it spreads along the vein toward the inferior vena cava.", "Gray's Anatomy for Students, Figure 4.158"],
+  ["sem34/body-systems-3/imaging/lec13/tcc-renal-pelvis-ct.jpg", "Coronal CT urogram. A transitional cell carcinoma sits in the pelvis of the right kidney, seen as a filling defect in the bright contrast. The left kidney is normal.", "Gray's Anatomy for Students, Figure 4.159"]
+ ],
+ "stones": [["sem34/body-systems-3/imaging/lec13/stone-ct-kub.jpg", "Low-dose non-enhanced CT (CT KUB). A small bright stone lies in the left renal pelvis. Non-enhanced CT finds almost all stones.", "Gray's Anatomy for Students, Figure 4.156"]],
+ "obstruction": [["sem34/body-systems-3/imaging/lec13/ureteric-stone-ivu.jpg", "Intravenous urogram (IVU) of a stone in the lower right ureter. In B the right ureter and calices are dilated above the stone, while the left kidney has already emptied.", "Gray's Anatomy for Students, Figure 5.43"]],
+ "congenital": [["sem34/body-systems-3/imaging/lec13/pelvic-kidney-ct.jpg", "Sagittal CT of a pelvic kidney. The kidney did not rise to its usual place and lies in the pelvis in front of the sacrum and behind the bladder.", "Gray's Anatomy for Students, Figure 5.87"]]
+}

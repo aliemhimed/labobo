@@ -1,0 +1,328 @@
+<article class="lb-guide" lang="en" dir="ltr"
+         data-subject="gct-3" data-part="Biophysics" data-type="lecture"
+         data-lectures="9" data-topic="Biophys Lec 9: Donnan Equilibrium and Resting Membrane Potential"
+         data-language="EN" data-version="1">
+
+<header class="lb-head">
+  <p class="lb-kicker">GCT III · Biophysics · Lecture 9</p>
+  <h1>Donnan Equilibrium and Resting Membrane Potential</h1>
+  <p class="lb-lede">How Gibbs energy and the chemical potential decide which way matter moves, how a charged particle that cannot cross a membrane forces small ions into an unequal (Donnan) distribution, how the Nernst equation gives the equilibrium potential of one ion, and how selective permeability, the Na⁺/K⁺ pump and the Donnan effect together set the resting membrane potential. No slides were given for this week, so the guide follows Goldfarb, Newman and Davidovits; the Donnan part uses the standard derivation.</p>
+  <span class="lb-topic-name">Labobo topic: Biophys Lec 9: Donnan Equilibrium and Resting Membrane Potential</span>
+</header>
+
+<section class="lb-card" aria-labelledby="sixty">
+  <h2 id="sixty">In 60 seconds</h2>
+  <ul>
+    <li><strong>G = H − TS</strong>. A process with <strong>ΔG &lt; 0</strong> is spontaneous; <strong>ΔG = 0</strong> is equilibrium.</li>
+    <li>Chemical potential: <strong>μ = μ° + RT ln c</strong>. For ions, add an electrical term: <strong>μ̃ = μ° + RT ln c + zFψ</strong>.</li>
+    <li><strong>Donnan equilibrium</strong>: a charged particle (for example a protein anion) cannot cross; small ions redistribute until <strong>[K⁺]₁[Cl⁻]₁ = [K⁺]₂[Cl⁻]₂</strong>.</li>
+    <li>The side with the impermeant anion has <strong>more cations, fewer anions, a negative potential</strong>, and tends to <strong>draw water in</strong>.</li>
+    <li><strong>Nernst</strong>: E = (RT/zF) ln(c<sub>out</sub>/c<sub>in</sub>) ≈ <strong>61.5 mV × log₁₀(ratio)/z</strong> at 37 °C. It gives the equilibrium potential of <strong>one</strong> ion.</li>
+    <li>Resting potential: about <strong>−70 mV</strong> (axon), inside negative, <strong>close to E_K</strong>, because K⁺ channels dominate at rest.</li>
+    <li>Three factors set it: <strong>selective permeability</strong>, the <strong>Na⁺/K⁺ pump</strong> and the <strong>Donnan effect</strong>. Several permeant ions: <strong>Goldman–Hodgkin–Katz</strong> equation.</li>
+  </ul>
+</section>
+
+<section class="lb-card" aria-labelledby="objectives">
+  <h2 id="objectives">Learning objectives</h2>
+  <p>Syllabus week X: Gibbs fundamental equation; Donnan equilibrium; electrolytes; diffusion-equilibrium potential; Nernst equation; membrane resting potential. Books: Goldfarb ch. 4, Newman chs. 12, 13, 16, Davidovits ch. 13. By the end you can:</p>
+  <ul>
+    <li>use ΔG = ΔH − TΔS to decide whether a process is spontaneous and what drives it;</li>
+    <li>explain the chemical and electrochemical potential and why equilibrium means equal potentials;</li>
+    <li>work out the ion distribution, potential and osmotic effect of a Donnan system;</li>
+    <li>calculate an equilibrium potential with the Nernst equation and predict the direction of ion flow;</li>
+    <li>explain how the resting potential arises and how it changes in hyper- and hypokalaemia.</li>
+  </ul>
+</section>
+
+<nav class="lb-toc" aria-labelledby="toc-title">
+  <h2 id="toc-title">Contents</h2>
+  <ol>
+    <li><a href="#gibbs">Gibbs energy and chemical potential</a></li>
+    <li><a href="#osmosis">Osmosis and the van 't Hoff law</a></li>
+    <li><a href="#donnan">Donnan equilibrium</a></li>
+    <li><a href="#nernst">Diffusion-equilibrium potential and the Nernst equation</a></li>
+    <li><a href="#resting">The resting membrane potential</a></li>
+    <li><a href="#numbers">Numbers to remember</a></li>
+    <li><a href="#confused">Commonly confused</a></li>
+    <li><a href="#traps">Exam traps</a></li>
+    <li><a href="#terms">Key terms</a></li>
+  </ol>
+</nav>
+
+<section class="lb-section" id="gibbs">
+  <h2>Gibbs energy and chemical potential</h2>
+  <h3>Gibbs energy</h3>
+  <p>Gibbs defined the energy that is free to do useful work. It is the enthalpy minus the part lost to disorder:</p>
+  <ul>
+    <li><strong>G = H − TS</strong>, so <strong>ΔG = ΔH − TΔS</strong> (H enthalpy, T absolute temperature, S entropy).</li>
+    <li><strong>ΔG &lt; 0</strong>: spontaneous, the system "rolls down the Gibbs energy hill". <strong>ΔG = 0</strong>: equilibrium. <strong>ΔG &gt; 0</strong>: needs an energy input.</li>
+    <li>For a reversible isothermal, isobaric process, <strong>−dG = W − PdV</strong>: the fall in G is the useful, non-PV work.</li>
+  </ul>
+  <h3>What drives a process forward</h3>
+  <div class="lb-table-wrap"><table class="lb-table">
+    <thead><tr><th scope="col">Contribution</th><th scope="col">Favourable when</th><th scope="col">Name if it dominates</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Releasing energy</th><td>ΔH negative</td><td>Enthalpy-driven</td></tr>
+      <tr><th scope="row">Increasing disorder</th><td>ΔS positive (−TΔS negative)</td><td>Entropy-driven</td></tr>
+      <tr><th scope="row">Temperature</th><td>Higher T helps when ΔS is positive, hurts when ΔS is negative</td><td>Changes the weight of −TΔS</td></tr>
+    </tbody>
+  </table></div>
+  <p>A process can be driven forward even if one term is unfavourable, as long as the sum ΔG is negative.</p>
+  <h3>Chemical and electrochemical potential</h3>
+  <ul>
+    <li>The <strong>chemical potential μ</strong> is the Gibbs energy per mole. For an ideal solution: <strong>μᵢ = μᵢ° + RT ln cᵢ</strong>.</li>
+    <li>Two phases in equilibrium (water and ice) have <strong>equal chemical potentials</strong>. Matter moves from high to low μ.</li>
+    <li>For an ion, an electrical term is added: <strong>μ̃ = μ° + RT ln c + zFψ</strong> (z valence, F Faraday constant, ψ electrical potential). At equilibrium across a membrane the <strong>electrochemical potential is equal on both sides</strong>. This is the starting point for the Nernst and Donnan results.</li>
+  </ul>
+<aside class="lb-box lb-video" data-auto="video">
+    <span class="lb-box-title">Watch: explains the section above</span>
+    <ul>
+    <li><a href="https://www.youtube.com/watch?v=CHHu-iTwHjg" target="_blank" rel="noopener">Khan Academy · Gibbs free energy and spontaneous reactions | Biology | Khan Academy</a>
+      <span class="lb-when">Watch from 0:00 to the end: Gibbs free energy and which reactions are spontaneous.</span></li>
+    </ul>
+  </aside>
+</section>
+
+<section class="lb-section" id="osmosis">
+  <h2>Osmosis and the van 't Hoff law</h2>
+<div class="lb-figures" data-auto="sem34">
+  <figure class="lb-figure">
+    <img src="/guides/img/sem34/gct-3/biophysics/lec09/red-cell-osmometer.jpg" width="1170" height="520" loading="lazy" decoding="async" alt="Red blood cells in solutions of different strength. In a weak (hypotonic) solution water enters, the cells swell and burst (hemolysis). At about 290 mOsm (isotonic) they keep their normal size.">
+    <figcaption>Red blood cells in solutions of different strength. In a weak (hypotonic) solution water enters, the cells swell and burst (hemolysis). At about 290 mOsm (isotonic) they keep their normal size. <span class="lb-credit">Goodman, Medical Cell Biology, Figure 2-17</span></figcaption>
+  </figure>
+</div><!-- /sem34 -->
+  <p>A semipermeable membrane lets water through but holds back a solute. Water enters the solute side until the extra pressure there balances the tendency to enter. That pressure difference is the <strong>osmotic pressure</strong>.</p>
+  <ul>
+    <li><strong>van 't Hoff law: π = nRT/V</strong>. The solute acts like an ideal gas; π depends on the number of particles, not on their kind.</li>
+    <li>A cell in a <strong>hypotonic</strong> solution takes up water, swells and may burst (osmotic shock). In a hypertonic solution it shrinks.</li>
+    <li>In dialysis, small ions and water cross the tube wall while the macromolecules stay inside.</li>
+  </ul>
+  <aside class="lb-box lb-clinic">
+    <span class="lb-box-title">In the clinic</span>
+    <p>A large volume of hypotonic fluid given intravenously dilutes the plasma. Water then moves into red blood cells, which <strong>swell and may haemolyse</strong>.</p>
+  </aside>
+<aside class="lb-box lb-video" data-auto="video">
+    <span class="lb-box-title">Watch: explains the section above</span>
+    <ul>
+    <li><a href="https://www.youtube.com/watch?v=PH6uXF3EyaM" target="_blank" rel="noopener">Medicosis Perfectionalis · Osmotic Pressure - Osmosis - Colligative property - Physiology Series</a>
+      <span class="lb-when">Watch from 0:00 to the end: osmosis and osmotic pressure.</span></li>
+    </ul>
+  </aside>
+</section>
+
+<section class="lb-section" id="donnan">
+  <h2>Donnan equilibrium</h2>
+<div class="lb-figures" data-auto="sem34">
+  <figure class="lb-figure">
+    <img src="/guides/img/sem34/gct-3/biophysics/lec09/donnan-effect.jpg" width="870" height="615" loading="lazy" decoding="async" alt="The Donnan effect. Chamber A holds large negative proteins that cannot cross the membrane. Cl- moves from B to A down its gradient and Na+ follows, so there are more particles in A and water flows into A.">
+    <figcaption>The Donnan effect. Chamber A holds large negative proteins that cannot cross the membrane. Cl- moves from B to A down its gradient and Na+ follows, so there are more particles in A and water flows into A. <span class="lb-credit">Goodman, Medical Cell Biology, Figure 2-18</span></figcaption>
+  </figure>
+</div><!-- /sem34 -->
+  <h3>The set-up</h3>
+  <p>Inside cells there are large charged molecules (proteins, organic phosphates) that cannot cross the membrane. Small ions (K⁺, Cl⁻, Na⁺) can. A <strong>Donnan equilibrium</strong> is the passive distribution of the small ions when one side holds such an <strong>impermeant ion</strong>. It needs no energy.</p>
+  <h3>The rules</h3>
+  <ul>
+    <li><strong>Electroneutrality</strong>: in each compartment, total cation charge = total anion charge.</li>
+    <li><strong>Equal products</strong> for the diffusible salt: <strong>[K⁺]₁[Cl⁻]₁ = [K⁺]₂[Cl⁻]₂</strong>.</li>
+    <li>Equivalent <strong>Donnan ratio</strong>: [K⁺]₁/[K⁺]₂ = [Cl⁻]₂/[Cl⁻]₁.</li>
+    <li>The side with the impermeant anion has <strong>more permeant cations and fewer permeant anions</strong>.</li>
+    <li>The two compartments differ in <strong>electrical potential</strong>: the side with the impermeant anion is <strong>negative</strong>. The Nernst potentials of K⁺ and Cl⁻ are <strong>equal</strong> and equal to this Donnan potential.</li>
+  </ul>
+  <h3>Worked example</h3>
+  <p>Side 1: 0.1 M K-proteinate (K⁺ and P⁻). Side 2: 0.1 M KCl. Let x of Cl⁻ move to side 1.</p>
+  <div class="lb-table-wrap"><table class="lb-table">
+    <thead><tr><th scope="col">Step</th><th scope="col">Result</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Equal products</th><td>(0.1 + x)·x = (0.1 − x)², so x ≈ 0.033 M</td></tr>
+      <tr><th scope="row">Side 1</th><td>[K⁺] ≈ 0.133 M, [Cl⁻] ≈ 0.033 M</td></tr>
+      <tr><th scope="row">Side 2</th><td>[K⁺] = [Cl⁻] ≈ 0.067 M</td></tr>
+      <tr><th scope="row">Donnan ratio</th><td>0.133/0.067 = 2 = 0.067/0.033</td></tr>
+      <tr><th scope="row">Potential (37 °C)</th><td>(RT/F) ln 2 ≈ 26.7 × 0.693 ≈ 18 mV, side 1 negative</td></tr>
+    </tbody>
+  </table></div>
+  <h3>Osmotic consequence</h3>
+  <ul>
+    <li>Side 1 holds more particles: 0.133 + 0.033 + 0.1 = 0.267 M, against 0.133 M on side 2. <strong>Water flows toward the impermeant-anion side</strong>, so the cell tends to swell.</li>
+    <li>A living cell resists this because the <strong>Na⁺/K⁺-ATPase</strong> keeps Na⁺ out, making the cell effectively impermeable to Na⁺ and holding the particle count balanced.</li>
+  </ul>
+  <aside class="lb-box lb-clinic">
+    <span class="lb-box-title">In the clinic</span>
+    <p>When oxygen or ATP is lost (ischaemia) or the pump is blocked (for example by a cardiac glycoside), Na⁺ enters, K⁺ leaks out, the cell <strong>depolarizes and swells</strong>. Swelling is the Donnan tendency released from pump control.</p>
+  </aside>
+<aside class="lb-box lb-video" data-auto="video">
+    <span class="lb-box-title">Watch: explains the section above</span>
+    <ul>
+    <li><a href="https://www.youtube.com/watch?v=axuOUkDl3dc" target="_blank" rel="noopener">Medicosis Perfectionalis · Donnan Equilibrium</a>
+      <span class="lb-when">Watch from 0:00 to the end: why charged proteins unbalance the ions across a membrane.</span></li>
+    </ul>
+  </aside>
+</section>
+
+<section class="lb-section" id="nernst">
+  <h2>Diffusion-equilibrium potential and the Nernst equation</h2>
+<div class="lb-figures" data-auto="sem34">
+  <figure class="lb-figure">
+    <img src="/guides/img/sem34/gct-3/biophysics/lec09/diffusion-potentials.jpg" width="560" height="500" loading="lazy" decoding="async" alt="A diffusion (Nernst) potential. If the membrane lets only K+ through (A), K+ leaves and the inside becomes negative. If it lets only Na+ through (B), Na+ enters and the inside becomes positive.">
+    <figcaption>A diffusion (Nernst) potential. If the membrane lets only K+ through (A), K+ leaves and the inside becomes negative. If it lets only Na+ through (B), Na+ enters and the inside becomes positive. <span class="lb-credit">Guyton and Hall, Figure 5-1</span></figcaption>
+  </figure>
+</div><!-- /sem34 -->
+  <h3>Idea</h3>
+  <p>Imagine a membrane with channels for K⁺ only and more KCl on one side. K⁺ diffuses down its gradient but leaves the Cl⁻ behind. The resulting electric field pulls K⁺ back. Net flow stops when the two forces balance: that potential is the <strong>equilibrium (Nernst) potential</strong>. It follows from equal electrochemical potential on both sides.</p>
+  <h3>The equation</h3>
+  <ul>
+    <li><strong>E = (RT/zF) ln(c<sub>out</sub>/c<sub>in</sub>)</strong> (R gas constant, T absolute temperature, z valence, F Faraday constant).</li>
+    <li>At 37 °C: <strong>E ≈ (61.5 mV / z) × log₁₀(c<sub>out</sub>/c<sub>in</sub>)</strong>. A tenfold ratio gives about 61 mV for z = 1 and about 31 mV for z = 2.</li>
+    <li>For an <strong>anion</strong> z is negative, so the sign flips.</li>
+    <li>It depends only on the <strong>concentration ratio</strong>, valence and temperature, not on the membrane.</li>
+  </ul>
+  <h3>Typical values (mammalian skeletal muscle)</h3>
+  <div class="lb-table-wrap"><table class="lb-table">
+    <thead><tr><th scope="col">Ion</th><th scope="col">Inside (mM)</th><th scope="col">Outside (mM)</th><th scope="col">Nernst potential</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Na⁺</th><td>12</td><td>145</td><td>+67 mV</td></tr>
+      <tr><th scope="row">K⁺</th><td>155</td><td>4</td><td>−98 mV</td></tr>
+      <tr><th scope="row">Ca²⁺</th><td>10⁻⁴</td><td>1.5</td><td>+129 mV</td></tr>
+      <tr><th scope="row">Cl⁻</th><td>4</td><td>120</td><td>−90 mV</td></tr>
+    </tbody>
+  </table></div>
+  <h3>What the Nernst potential means</h3>
+  <ul>
+    <li>If the membrane potential V equals E_A, there is <strong>no net flow of A</strong>. Inward and outward flows are equal; the channels need not be closed.</li>
+    <li>Otherwise the current is <strong>I_A = G_A (V − E_A)</strong> (G_A the conductance): the further V is from E_A, the larger the driving force.</li>
+    <li>Example: V = −70 mV, E_K = −98 mV gives V − E_K = +28 mV, so K⁺ moves <strong>out</strong>.</li>
+    <li>Only a tiny fraction of the ions crosses during electrical activity, so the concentrations stay practically constant.</li>
+  </ul>
+  <aside class="lb-box lb-mnemonic">
+    <span class="lb-box-title">Mnemonic</span>
+    <p><strong>"Cation in, outside is up"</strong>: for a cation, if the outside concentration is higher the equilibrium potential is <strong>positive</strong> (Na⁺, Ca²⁺); if the inside is higher it is <strong>negative</strong> (K⁺). Anions are the opposite.</p>
+  </aside>
+</section>
+
+<section class="lb-section" id="resting">
+  <h2>The resting membrane potential</h2>
+<div class="lb-figures" data-auto="sem34">
+  <figure class="lb-figure">
+    <img src="/guides/img/sem34/gct-3/biophysics/lec09/resting-potential-build-up.jpg" width="550" height="1090" loading="lazy" decoding="async" alt="How the resting potential is built up. K+ diffusion alone gives about -94 mV (A). Adding a small Na+ leak makes it a little less negative (B). The Na+-K+ pump adds a little more negativity (C).">
+    <figcaption>How the resting potential is built up. K+ diffusion alone gives about -94 mV (A). Adding a small Na+ leak makes it a little less negative (B). The Na+-K+ pump adds a little more negativity (C). <span class="lb-credit">Guyton and Hall, Figure 5-5</span></figcaption>
+  </figure>
+</div><!-- /sem34 -->
+  <h3>Ion distribution</h3>
+  <ul>
+    <li>Outside the axon: like sea water, mostly <strong>Na⁺ and Cl⁻</strong>.</li>
+    <li>Inside: mostly <strong>K⁺</strong> and <strong>large organic anions</strong> that cannot cross the membrane.</li>
+    <li>The membrane is highly permeable to K⁺, only slightly to Na⁺, and impermeable to the large anions.</li>
+  </ul>
+  <h3>How the potential arises</h3>
+  <ol class="lb-flow">
+    <li>K⁺ leaks out down its concentration gradient.</li>
+    <li>The large anions cannot follow, so the inside becomes negative.</li>
+    <li>This negative potential holds back further K⁺ loss; a steady state is reached near E_K.</li>
+    <li>The small Na⁺ leak is removed by the Na⁺/K⁺ pump.</li>
+  </ol>
+  <h3>The three factors</h3>
+  <div class="lb-table-wrap"><table class="lb-table">
+    <thead><tr><th scope="col">Factor</th><th scope="col">Role</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Selective permeability</th><td>Mainly K⁺ channels open, so the potential sits near E_K</td></tr>
+      <tr><th scope="row">Na⁺/K⁺ pump (active transport)</th><td>Maintains the Na⁺ and K⁺ gradients; its direct electrical effect is small</td></tr>
+      <tr><th scope="row">Donnan effect</th><td>Impermeant intracellular anions bias the distribution of the permeant ions and give a negative inside</td></tr>
+    </tbody>
+  </table></div>
+  <h3>Values and terms</h3>
+  <ul>
+    <li>Resting axon: about <strong>−70 mV</strong> (inside negative). Cells in general: about <strong>−100 mV</strong>, close to E_K (−98 mV in muscle).</li>
+    <li>The resting potential is <strong>less negative than E_K</strong> because of the small Na⁺ permeability.</li>
+    <li>When several ions can cross, the potential is the permeability-weighted result of the <strong>Goldman–Hodgkin–Katz equation</strong>. If only one ion is permeant it reduces to Nernst. The ion with the largest permeability pulls the potential toward its own E.</li>
+    <li><strong>Depolarization</strong>: toward zero (less negative). <strong>Hyperpolarization</strong>: more negative. <strong>Repolarization</strong>: return to the resting value.</li>
+  </ul>
+  <h3>Link to the action potential</h3>
+  <ul>
+    <li>When Na⁺ permeability suddenly rises, the potential moves toward E_Na and becomes positive (peak about <strong>+30 mV</strong>). It stays below E_Na (+67 mV).</li>
+    <li>Then Na⁺ channels close, K⁺ channels open and the potential falls, dipping to about <strong>−90 mV</strong> (hyperpolarization) before returning to rest.</li>
+    <li>The membrane acts as a capacitor: ΔQ = C·ΔV. The swing from −70 to +30 mV is <strong>100 mV</strong>. About 10¹¹ Na⁺ ions per metre of axon enter, compared with roughly 10¹⁵ present, so the gradients barely change.</li>
+  </ul>
+  <aside class="lb-box lb-clinic">
+    <span class="lb-box-title">In the clinic</span>
+    <p><strong>Hyperkalaemia</strong> (for example plasma K⁺ 7.5 mmol/L): the K⁺ ratio falls, E_K moves toward zero and excitable cells <strong>depolarize</strong>. <strong>Hypokalaemia</strong> (plasma K⁺ 2 mmol/L): with 155 mmol/L inside, E_K = 61.5 × log₁₀(2/155) ≈ <strong>−116 mV</strong>, more negative than the normal −98 mV, so cells <strong>hyperpolarize</strong>.</p>
+  </aside>
+  <aside class="lb-box lb-watch">
+    <span class="lb-box-title">Watch out</span>
+    <p>Davidovits quotes −70 mV for the axon; Newman quotes about −100 mV for cell membranes in general. Both are correct for their cell type. Davidovits also describes the pump as moving an equal number of Na⁺ and K⁺ ions; the standard figure is <strong>3 Na⁺ out for 2 K⁺ in</strong>. The Donnan and GHK parts are not set out in these three books; they follow the standard physical treatment.</p>
+  </aside>
+<aside class="lb-box lb-video" data-auto="video">
+    <span class="lb-box-title">Watch: explains the section above</span>
+    <ul>
+    <li><a href="https://www.youtube.com/watch?v=hk09AkV5_Kc" target="_blank" rel="noopener">Osmosis from Elsevier · Resting membrane potential - definition, examples</a>
+      <span class="lb-when">Watch from 0:00 to the end: how the resting membrane potential is set up.</span></li>
+    </ul>
+  </aside>
+</section>
+
+<section class="lb-section" id="numbers">
+  <h2>Numbers to remember</h2>
+  <div class="lb-table-wrap"><table class="lb-table">
+    <thead><tr><th scope="col">Quantity</th><th scope="col">Value</th><th scope="col">Meaning</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">61.5 mV</th><td>2.303 RT/F at 37 °C</td><td>Nernst potential per tenfold ratio, monovalent ion</td></tr>
+      <tr><th scope="row">26.7 mV</th><td>RT/F at 37 °C</td><td>Nernst factor with the natural log</td></tr>
+      <tr><th scope="row">E_Na</th><td>+67 mV</td><td>Muscle: 145 mM outside, 12 mM inside</td></tr>
+      <tr><th scope="row">E_K</th><td>−98 mV</td><td>Muscle: 4 mM outside, 155 mM inside</td></tr>
+      <tr><th scope="row">E_Ca</th><td>+129 mV</td><td>1.5 mM outside, 10⁻⁴ mM inside</td></tr>
+      <tr><th scope="row">E_Cl</th><td>−90 mV</td><td>120 mM outside, 4 mM inside</td></tr>
+      <tr><th scope="row">Resting potential</th><td>about −70 mV (axon)</td><td>Inside negative; about −100 mV in cells generally</td></tr>
+      <tr><th scope="row">Action potential peak</th><td>about +30 mV</td><td>Below E_Na; undershoot about −90 mV</td></tr>
+      <tr><th scope="row">Voltage swing</th><td>100 mV</td><td>−70 to +30 mV</td></tr>
+      <tr><th scope="row">Donnan ratio example</th><td>2</td><td>0.1 M K-proteinate against 0.1 M KCl; potential about 18 mV</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section class="lb-section" id="confused">
+  <h2>Commonly confused</h2>
+  <div class="lb-table-wrap"><table class="lb-table">
+    <thead><tr><th scope="col">Pair</th><th scope="col">How to tell them apart</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Nernst vs Goldman–Hodgkin–Katz</th><td>Nernst: one ion at equilibrium. GHK: several ions, weighted by permeability</td></tr>
+      <tr><th scope="row">Donnan vs pump-driven distribution</th><td>Donnan is passive and caused by an impermeant ion; the pump uses ATP</td></tr>
+      <tr><th scope="row">Equilibrium vs steady state</th><td>Donnan and Nernst are true equilibria (net flow zero, no energy). The resting cell is a steady state kept by the pump</td></tr>
+      <tr><th scope="row">Depolarization vs hyperpolarization</th><td>Toward zero vs more negative than rest</td></tr>
+      <tr><th scope="row">RT/F (26.7 mV) vs 61.5 mV</th><td>Natural log vs log₁₀ (multiply by 2.303)</td></tr>
+      <tr><th scope="row">Cation vs anion Nernst sign</th><td>z is negative for anions, so the sign flips</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section class="lb-section" id="traps">
+  <h2>Exam traps</h2>
+  <aside class="lb-box lb-trap">
+    <span class="lb-box-title">Exam traps</span>
+    <ul>
+      <li>Past papers ask which equation gives the <strong>membrane potential</strong> (Goldman–Hodgkin–Katz) versus the <strong>equilibrium potential of one ion</strong> (Nernst).</li>
+      <li>Past papers ask which factors produce the membrane potential: <strong>selectivity, active transport, Donnan equilibrium</strong>.</li>
+      <li>The Donnan–Gibbs effect makes water flow <strong>into</strong> the cell.</li>
+      <li>The resting potential is <strong>inside negative</strong>, in millivolts, close to E_K, not E_Na.</li>
+      <li>At the peak of an action potential the membrane is <strong>slightly less positive than E_Na</strong>.</li>
+      <li>Equilibrium potential does not mean channels are closed: inward and outward fluxes are <strong>equal</strong>.</li>
+      <li>Do not use 26.7 mV per tenfold ratio: with log₁₀ the factor is <strong>61.5 mV</strong>.</li>
+      <li>Raising extracellular K⁺ makes E_K <strong>less negative</strong> and depolarizes the cell.</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="lb-section" id="terms">
+  <h2>Key terms</h2>
+  <p class="lb-terms"><strong>Gibbs energy</strong>: G = H − TS, energy free to do work · <strong>Enthalpy</strong>: heat content H · <strong>Entropy</strong>: measure of disorder S · <strong>Spontaneous</strong>: ΔG &lt; 0 · <strong>Chemical potential</strong>: Gibbs energy per mole · <strong>Electrochemical potential</strong>: chemical potential plus zFψ · <strong>Osmotic pressure</strong>: pressure difference at osmotic equilibrium, π = nRT/V · <strong>Hypotonic</strong>: lower solute content than the cell · <strong>Impermeant ion</strong>: charged particle that cannot cross the membrane · <strong>Donnan equilibrium</strong>: passive unequal ion distribution caused by an impermeant ion · <strong>Electroneutrality</strong>: equal total positive and negative charge in a compartment · <strong>Donnan ratio</strong>: [K⁺]₁/[K⁺]₂ = [Cl⁻]₂/[Cl⁻]₁ · <strong>Nernst equation</strong>: equilibrium potential of one ion · <strong>Equilibrium potential</strong>: potential at which an ion has no net flow · <strong>Driving force</strong>: V − E for an ion · <strong>Resting potential</strong>: steady potential of an unstimulated cell · <strong>Na⁺/K⁺-ATPase</strong>: pump that keeps Na⁺ out and K⁺ in · <strong>Goldman–Hodgkin–Katz equation</strong>: membrane potential from several permeant ions · <strong>Depolarization</strong>: potential moves toward zero · <strong>Hyperpolarization</strong>: potential becomes more negative · <strong>Repolarization</strong>: return to the resting value · <strong>Action potential</strong>: brief spike when Na⁺ permeability rises.</p>
+</section>
+
+<details class="lb-slidemap"><summary>Book coverage (no deck)</summary>
+  <ul>
+    <li data-pages="336-339">Gibbs energy and chemical potential (Newman ch. 13; Goldfarb ch. 4)</li>
+    <li data-pages="319">Osmosis and the van 't Hoff law (Newman)</li>
+    <li data-pages="339">Donnan equilibrium: chemical potential basis (standard derivation)</li>
+    <li data-pages="413-415">Nernst equation and equilibrium potentials (Newman)</li>
+    <li data-pages="196-198">Resting potential and ion distribution (Davidovits)</li>
+    <li data-pages="201-202">Action potential and ion numbers (Davidovits)</li>
+  </ul>
+</details>
+</article>

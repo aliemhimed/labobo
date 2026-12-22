@@ -5,6 +5,7 @@
      node study-guides/publish.cjs           to the project in .env (SUPA_URL, SUPA_SERVICE_KEY)
      node study-guides/publish.cjs --prod    to the live site (PROD_SUPA_SERVICE_KEY in .env)
      node study-guides/publish.cjs --dry     check and count only, change nothing
+     --only gct-3,gct-4                      just these subjects; the others are left as they are
 
    PUBLISH says which guides go live. For each one this script
      - puts the guide (an <article class="lb-guide"> fragment) and its list
@@ -33,6 +34,10 @@ const MIME = { '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.png': 'image/png',
 
 const DRY = process.argv.includes('--dry');
 const PROD = process.argv.includes('--prod');
+const ONLY = (process.argv[process.argv.indexOf('--only') + 1 || process.argv.length] || '').split(',').filter(Boolean);
+
+// Semester 3 guides from before the midterm that are not published for now (GCT III Biochemistry, Immunology and Biophysics 1–7 already were).
+const SEM3_HELD = (g) => (g.part === 'Histology' && g.lecture < 8) || (g.part === 'Biophysics' && g.lecture === 8);
 
 // GCT I: every guide, pre- and post-midterm. GCT II: every guide in study-guides/gct-2.
 const PUBLISH = {
@@ -53,14 +58,14 @@ const PUBLISH = {
   'gct-3': {
     scope: 'lectures',
     note: 'covered so far',
-    include: (g) => typeof g.lecture === 'number',
-    tables: { Biochemistry: 'gct3_biochemistry', Immunology: 'gct3_immunology', Biophysics: 'gct3_biophysics' },
+    include: (g) => typeof g.lecture === 'number' && !SEM3_HELD(g),
+    tables: { Biochemistry: 'gct3_biochemistry', Immunology: 'gct3_immunology', Biophysics: 'gct3_biophysics', Histology: 'gct3_histology' },
   },
-  // GCT IV, pre-midterm: lectures 1–7 of Immunology and Microbiology.
+  // GCT IV: every guide, pre- and post-midterm.
   'gct-4': {
-    scope: 'pre-midterm',
-    note: 'up to the midterm',
-    include: (g) => typeof g.lecture === 'number' && g.lecture <= 7,
+    scope: 'lectures',
+    note: 'covered so far',
+    include: (g) => typeof g.lecture === 'number',
     tables: { Immunology: 'gct4_immunology', Microbiology: 'gct4_microbiology' },
   },
   // Body Systems I, post-midterm: lectures 8–15 of Anatomy, Physiology and Medical Imaging.
@@ -77,8 +82,32 @@ const PUBLISH = {
     include: (g) => typeof g.lecture === 'number' && g.lecture >= 8,
     tables: { Anatomy: 'bs2_anatomy', Physiology: 'bs2_physiology', 'Medical Imaging': 'bs2_imaging' },
   },
+  'body-systems-3': {
+    scope: 'post-midterm',
+    note: 'after the midterm',
+    include: (g) => typeof g.lecture === 'number' && g.lecture >= 8,
+    tables: { Anatomy: 'bs3_anatomy', Physiology: 'bs3_physiology', 'Medical Imaging': 'bs3_imaging' },
+  },
+  'body-systems-4': {
+    scope: 'lectures',
+    note: 'covered so far',
+    include: (g) => typeof g.lecture === 'number',
+    tables: { Anatomy: 'bs4_anatomy', Physiology: 'bs4_physiology', 'Medical Imaging': 'bs4_imaging' },
+  },
+  'clinical-3': {
+    scope: 'post-midterm',
+    note: 'after the midterm',
+    include: (g) => typeof g.lecture === 'number' && g.lecture >= 8,
+    tables: { 'Clinical Skills': 'clinical_skills_3' },
+  },
+  'clinical-4': {
+    scope: 'lectures',
+    note: 'covered so far',
+    include: (g) => typeof g.lecture === 'number',
+    tables: { 'Clinical Skills': 'clinical_skills_4' },
+  },
 };
-const PART_ORDER = ['Biochemistry', 'Medical Genetics', 'Molecular Biology', 'Histology', 'Immunology', 'Biophysics', 'Microbiology', 'Anatomy', 'Physiology', 'Medical Imaging'];
+const PART_ORDER = ['Biochemistry', 'Medical Genetics', 'Molecular Biology', 'Histology', 'Immunology', 'Biophysics', 'Microbiology', 'Anatomy', 'Physiology', 'Medical Imaging', 'Clinical Skills'];
 
 const attr = (html, name) => new RegExp(`data-${name}="([^"]*)"`).exec(html)?.[1] || '';
 const decode = (s) => s.replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&rsquo;/g, '’');
@@ -110,8 +139,12 @@ function describe(subject, rel, html) {
 const manifest = {};
 const rows = [];
 const pictures = new Map(); // "drawn/x.jpg" -> file on disk
+for (const s of ONLY) if (!PUBLISH[s]) throw new Error(`--only: unknown subject ${s}`);
 for (const [subject, rule] of Object.entries(PUBLISH)) {
+  if (ONLY.length && !ONLY.includes(subject)) continue;
   const dir = path.join(ROOT, subject);
+  // A subject listed here before its folder exists (e.g. clinical-4 while it is being written) is skipped.
+  if (!fs.existsSync(dir)) { console.log(`${subject}: no study-guides/${subject} folder yet, skipped`); continue; }
   const guides = [];
   for (const part of fs.readdirSync(dir)) {
     for (const file of fs.readdirSync(path.join(dir, part)).filter((f) => f.endsWith('.html'))) {
@@ -223,7 +256,8 @@ async function publish() {
     gone += (await res.json()).length;
   }
   // Subjects not listed in PUBLISH (e.g. gct-4, published separately) are left alone.
-  const stale = [...have.keys()].filter((name) => !pictures.has(name));
+  // With --only the other subjects' pictures are not known here, so none are removed.
+  const stale = ONLY.length ? [] : [...have.keys()].filter((name) => !pictures.has(name));
   for (let i = 0; i < stale.length; i += 100) {
     await call('remove old pictures', `/storage/v1/object/${BUCKET}`, { method: 'DELETE', ...jsonBody({ prefixes: stale.slice(i, i + 100) }) });
   }

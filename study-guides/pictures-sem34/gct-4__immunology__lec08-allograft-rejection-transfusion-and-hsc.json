@@ -1,0 +1,7 @@
+{
+ "antigens": [["sem34/gct-4/immunology/lec08/allorecognition.jpg", "A: direct recognition. Recipient T cells bind intact donor MHC with its peptide on a donor dendritic cell (DC), and effector CD8+ cells then kill graft cells. B: indirect recognition. A recipient APC takes up donor MHC, shows a donor peptide on its own MHC, and recipient CD4+ T cells help B cells (antibodies) or macrophages (inflammation).", "Abbas, Figure 17.4"]],
+ "patterns": [
+  ["sem34/gct-4/immunology/lec08/hyperacute.jpg", "Hyperacute rejection: antibodies already in the blood bind alloantigen (for example a blood group antigen) on the vessel endothelium. Complement is activated, the endothelium is damaged, and clots form in the vessel.", "Abbas, Figure 17.7A"],
+  ["sem34/gct-4/immunology/lec08/acute-cellular.jpg", "Acute cellular rejection: alloreactive CD4+ and CD8+ T cells attack parenchymal cells and vessel endothelium. A kidney graft shows inflammatory cells between the tubules (B) and around a blood vessel (C, endotheliitis).", "Abbas, Figure 17.8"]],
+ "blood": [["sem34/gct-4/immunology/lec08/abo-antigens.jpg", "ABO blood groups. A: the sugar chains. The A allele adds N-acetylgalactosamine and the B allele adds galactose to the H antigen; group O has only the H antigen. B: each group makes natural antibodies against the antigen it lacks (A has anti-B, B has anti-A, AB has none, O has both).", "Abbas, Figure 17.14"]]
+}

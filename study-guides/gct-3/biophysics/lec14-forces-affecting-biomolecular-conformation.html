@@ -1,0 +1,363 @@
+<article class="lb-guide" lang="en" dir="ltr"
+         data-subject="gct-3" data-part="Biophysics" data-type="lecture"
+         data-lectures="14" data-topic="Biophys Lec 14: Forces Affecting Biomolecular Conformation"
+         data-language="EN" data-version="1">
+
+<header class="lb-head">
+  <p class="lb-kicker">GCT III · Biophysics · Lecture 14</p>
+  <h1>Forces affecting biomolecular conformation</h1>
+  <p class="lb-lede">Which forces shape and hold biomolecules: covalent and ionic bonds, charge-charge and dipole forces, hydrogen bonds and water, cation-pi and stacking interactions, dispersion and steric forces, and the hydrophobic and hydrophilic effects. All of them are electrical, and they differ in how fast they fall off with distance. Written from Goldfarb, Biophysics Demystified, chapter 6 (no deck for this week).</p>
+  <span class="lb-topic-name">Labobo topic: Biophys Lec 14: Forces Affecting Biomolecular Conformation</span>
+</header>
+
+<section class="lb-card" aria-labelledby="sixty">
+  <h2 id="sixty">In 60 seconds</h2>
+  <ul>
+    <li>Every force in this lecture is <strong>electrical</strong>: attraction or repulsion between charges. We give them different names only because they look different.</li>
+    <li>Shape is set mostly by forces <strong>inside</strong> a molecule. The same forces <strong>between</strong> molecules drive binding and quaternary structure.</li>
+    <li>The more charges that interact, the <strong>higher the power of 1/r</strong> and the <strong>shorter the range</strong>: charge-charge 1/r, charge-dipole 1/r², dipole-dipole and cation-pi 1/r³, dispersion 1/r⁶, steric 1/r¹².</li>
+    <li>A medium with a high <strong>dielectric constant</strong> (water, about 80) weakens charge-charge forces. Lipids (about 2) do not, so membranes exclude ions.</li>
+    <li>A <strong>hydrogen bond</strong> is the attraction between a partly positive H (bound to O or N) and a negative or partly negative atom.</li>
+    <li><strong>Stacking</strong> of aromatic rings (a dispersion force) gives most of the force that holds the DNA helix.</li>
+    <li>The <strong>hydrophobic effect</strong> is not a bond: nonpolar groups raise the Gibbs energy of water (enthalpy up, entropy down), so they cluster together.</li>
+  </ul>
+</section>
+
+<section class="lb-card" aria-labelledby="objectives">
+  <h2 id="objectives">Learning objectives</h2>
+  <p>Syllabus week XV: chemical bonds; charge-charge and dipole forces; hydrogen bonds and water; aromatic rings (cation-pi, stacking); dispersion forces; hydrophobic and hydrophilic interactions. Goldfarb, chapter 6 (pp. 105-137). By the end you can:</p>
+  <ul>
+    <li>distinguish covalent, polar covalent and ionic bonds, and describe how bonds move;</li>
+    <li>rank charge-charge, dipole, cation-pi, dispersion and steric interactions by range;</li>
+    <li>explain why permittivity matters for ions, membranes and ion channels;</li>
+    <li>describe a hydrogen bond and the role of water;</li>
+    <li>explain cation-pi interactions, stacking and dispersion forces;</li>
+    <li>explain the hydrophobic effect and the hydrophilic force, and why phospholipids are amphipathic.</li>
+  </ul>
+</section>
+
+<nav class="lb-toc" aria-labelledby="toc-title">
+  <h2 id="toc-title">Contents</h2>
+  <ol>
+    <li><a href="#bonds">Chemical bonds and bond movement</a></li>
+    <li><a href="#overview">Forces: the big picture</a></li>
+    <li><a href="#charge">Charge-charge forces and permittivity</a></li>
+    <li><a href="#dipole">Dipole forces</a></li>
+    <li><a href="#hbond">Water and hydrogen bonds</a></li>
+    <li><a href="#aromatic">Aromatic rings, dispersion and steric forces</a></li>
+    <li><a href="#hydro">Hydrophobic and hydrophilic interactions</a></li>
+    <li><a href="#numbers">Numbers to remember</a></li>
+    <li><a href="#confused">Commonly confused</a></li>
+    <li><a href="#clinic">Applications</a></li>
+    <li><a href="#traps">Exam traps</a></li>
+    <li><a href="#terms">Key terms</a></li>
+  </ol>
+</nav>
+
+<section class="lb-section" id="bonds">
+  <h2>Chemical bonds and bond movement</h2>
+  <p>Molecules are atoms joined by <strong>chemical bonds</strong>. Bonds use the outer (<strong>valence</strong>) electrons. They give the molecule its primary structure.</p>
+  <div class="lb-table-wrap"><table class="lb-table">
+    <thead><tr><th scope="col">Bond</th><th scope="col">What happens to the electrons</th><th scope="col">Note</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Covalent</th><td>Pairs of valence electrons are <strong>shared</strong> (one from each atom per pair)</td><td>Main role: primary structure; cross-links in some molecules</td></tr>
+      <tr><th scope="row">Polar covalent</th><td>Shared unevenly: one atom is slightly negative (δ⁻), the other slightly positive (δ⁺)</td><td>Still covalent, however polar</td></tr>
+      <tr><th scope="row">Ionic</th><td>An electron is <strong>completely transferred</strong>, giving a positive and a negative ion</td><td>Most common in crystalline solids</td></tr>
+    </tbody>
+  </table></div>
+  <ul>
+    <li>There is a continuum from equal sharing to full transfer. If electrons are shared even slightly, the bond is called covalent.</li>
+    <li>In fluid solutions such as the cell interior, ions float about and feel random attraction and repulsion from thermal motion.</li>
+    <li>Ion binding in solution is better treated as <strong>ligand binding</strong> than as ionic bonding. When the book says "chemical bond" from here on, it means covalent.</li>
+    <li>Example: Na⁺ binds the negative phosphate groups of the DNA backbone and lowers their repulsion. More energy is then needed to unwind the helix, so the helix is more stable at high Na⁺.</li>
+  </ul>
+  <h3>How bonds move</h3>
+  <p>Covalent bonds are flexible. This gives even small molecules many <strong>conformations</strong> (shapes).</p>
+  <ul>
+    <li><strong>Free rotation</strong> (wheel on an axle): no restoring force.</li>
+    <li><strong>Springlike motions</strong>: bending, compression, extension (stretching) and twisting (limited rotation). Each has a <strong>restoring force</strong> and can give vibrations at specific frequencies.</li>
+    <li>Which shape is favoured depends on attraction or repulsion between parts of the molecule. A strong attraction between the end atoms of a chain pulls them together; a repulsion keeps them apart.</li>
+    <li>A molecule may reach a new shape by rotation, by bending, or by both. The path taken depends on the Gibbs energy of the intermediate steps.</li>
+  </ul>
+<aside class="lb-box lb-video" data-auto="video">
+    <span class="lb-box-title">Watch: explains the section above</span>
+    <ul>
+    <li><a href="https://www.youtube.com/watch?v=PoQjsnQmxok" target="_blank" rel="noopener">Professor Dave Explains · The Chemical Bond: Covalent vs. Ionic and Polar vs. Nonpolar</a>
+      <span class="lb-when">Watch from 0:00 to the end: ionic, covalent, polar and nonpolar bonds.</span></li>
+    </ul>
+  </aside>
+</section>
+
+<section class="lb-section" id="overview">
+  <h2>Forces: the big picture</h2>
+  <ul>
+    <li>Forces are linked to <strong>energy</strong>. The stronger the force, the larger the energy change. The molecule favours the shape with the lowest <strong>Gibbs energy</strong>.</li>
+    <li>Ionic bonds as arrays matter little in biomolecules. Two cases of ionic interaction do matter: ions in solution (ligand binding) and <strong>salt bridges</strong>, single ionic bonds that hold together distant parts of a molecule.</li>
+    <li><strong>Van der Waals forces</strong> (book's usage): all molecular forces that are neither covalent nor crystalline ionic bonds. Textbooks vary on how wide the term is.</li>
+    <li>Forces <strong>within</strong> a molecule mainly decide its conformation. Forces <strong>between</strong> molecules decide ligand binding and quaternary structure.</li>
+  </ul>
+  <div class="lb-table-wrap"><table class="lb-table">
+    <thead><tr><th scope="col">Interaction</th><th scope="col">Energy varies as</th><th scope="col">Range</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Charge-charge</th><td>1/r</td><td>Longest</td></tr>
+      <tr><th scope="row">Charge-dipole (fixed orientation)</th><td>1/r²</td><td>Shorter</td></tr>
+      <tr><th scope="row">Dipole-dipole (fixed orientation); cation-pi</th><td>1/r³</td><td>Shorter still</td></tr>
+      <tr><th scope="row">Dispersion forces</th><td>1/r⁶</td><td>Short</td></tr>
+      <tr><th scope="row">Steric repulsion</th><td>1/r¹²</td><td>Very short, repulsive</td></tr>
+    </tbody>
+  </table></div>
+  <p>Rule: the more charges interact at once, the higher the power of 1/r and the shorter the range.</p>
+</section>
+
+<section class="lb-section" id="charge">
+  <h2>Charge-charge forces and permittivity</h2>
+  <p><strong>Coulomb's law</strong> gives the force between two charges q₁ and q₂ at distance r. The force falls with the square of r. The potential energy is U = q₁q₂/(εr), which falls with r. Potential energy is what adds to the Gibbs energy.</p>
+  <h3>Dielectric constant (permittivity, ε)</h3>
+  <p>ε measures how easily a medium is polarised. It is quoted relative to a vacuum, set to 1. A high ε <strong>lowers</strong> the force and potential energy between charges, because polar molecules of the medium orient around each charge and oppose its field.</p>
+  <div class="lb-table-wrap"><table class="lb-table">
+    <thead><tr><th scope="col">Medium</th><th scope="col">Dielectric constant (about 20 °C)</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Vacuum</th><td>1 (by definition)</td></tr>
+      <tr><th scope="row">Air</th><td>1.000585</td></tr>
+      <tr><th scope="row">Lipids of the cell membrane</th><td>about 2</td></tr>
+      <tr><th scope="row">Paper</th><td>about 3</td></tr>
+      <tr><th scope="row">Water</th><td><strong>about 80</strong></td></tr>
+    </tbody>
+  </table></div>
+  <ul>
+    <li>Ions, ionised groups and highly polar molecules prefer regions of <strong>high</strong> permittivity, where the Gibbs energy is lower.</li>
+    <li>Low-permittivity regions, such as cell membranes, <strong>exclude ions</strong> because placing an ion there costs Gibbs energy.</li>
+    <li><strong>Ion channels</strong> let ions cross by making a tunnel of high permittivity through the membrane.</li>
+  </ul>
+<aside class="lb-box lb-video" data-auto="video">
+    <span class="lb-box-title">Watch: explains the section above</span>
+    <ul>
+    <li><a href="https://www.youtube.com/watch?v=MsINeZMeTMQ&amp;t=297s" target="_blank" rel="noopener">Khan Academy · Coulomb's law | Physics | Khan Academy</a>
+      <span class="lb-when">Watch from 4:57 to 7:27: Coulomb's law and how force changes with distance.</span></li>
+    </ul>
+  </aside>
+</section>
+
+<section class="lb-section" id="dipole">
+  <h2>Dipole forces</h2>
+<div class="lb-figures" data-auto="sem34">
+  <figure class="lb-figure">
+    <img src="/guides/img/sem34/gct-3/biophysics/lec14/water-dipole.jpg" width="310" height="525" loading="lazy" decoding="async" alt="A water molecule is a permanent dipole. The oxygen (red) carries a partial negative charge and the two hydrogens (blue) each carry a partial positive charge, so the centres of positive and negative charge are apart.">
+    <figcaption>A water molecule is a permanent dipole. The oxygen (red) carries a partial negative charge and the two hydrogens (blue) each carry a partial positive charge, so the centres of positive and negative charge are apart. <span class="lb-credit">Newman, Figure 15.7</span></figcaption>
+  </figure>
+</div><!-- /sem34 -->
+  <p>An <strong>electric dipole</strong> is two equal and opposite charges at a fixed distance. Many neutral molecules (or parts of them) behave as dipoles because their charge is unevenly spread. The <strong>dipole moment</strong> is d = q·ℓ: the charge at one end times the distance between the charges.</p>
+  <h3>Charge-dipole forces</h3>
+  <ul>
+    <li>Fixed orientation: the energy depends on the <strong>angle</strong> of the dipole and varies as <strong>1/r²</strong>. The range is shorter than for charge-charge.</li>
+    <li>Dipole free to rotate in solution: the energy must be <strong>thermally averaged</strong> (Boltzmann distribution). The result varies as <strong>1/r⁴</strong>, is <strong>weaker at higher temperature</strong>, and can be stronger at very close range.</li>
+  </ul>
+  <h3>Dipole-dipole forces</h3>
+  <ul>
+    <li>Four charges interact, so the energy varies as <strong>1/r³</strong> for fixed orientation.</li>
+    <li>Four angles are needed: each dipole can turn toward or away, and clockwise or counterclockwise. Turning a dipole around a point charge does not change the distances, so one angle is enough for charge-dipole.</li>
+    <li>Thermal averaging doubles the power again. Dipole-dipole energy matters only at very short distances.</li>
+  </ul>
+  <h3>Induced dipoles</h3>
+  <ul>
+    <li>An electric field from a nearby ion or dipole can distort the electron cloud of a nonpolar molecule. The result is an <strong>induced dipole</strong>.</li>
+    <li><strong>Polarizability</strong> = induced dipole moment / electric field strength. High polarizability means a large induced dipole for a given field.</li>
+    <li>This gives charge-induced dipole and dipole-induced dipole forces.</li>
+  </ul>
+  <aside class="lb-box lb-watch">
+    <span class="lb-box-title">Watch out</span>
+    <p>The equations are given in the book to show which quantities matter, not to be derived. In the text version of the book the formulas lost their symbols, so this guide gives only the distance rules (1/r, 1/r², and so on). Learn those and what they mean.</p>
+  </aside>
+</section>
+
+<section class="lb-section" id="hbond">
+  <h2>Water and hydrogen bonds</h2>
+<div class="lb-figures" data-auto="sem34">
+  <figure class="lb-figure">
+    <img src="/guides/img/sem34/gct-3/biophysics/lec14/water-hbond-cluster.jpg" width="350" height="285" loading="lazy" decoding="async" alt="A cluster of water molecules joined by hydrogen bonds (dotted lines). Each water has two hydrogens, so it can make two hydrogen bonds. These bonds are weak and keep breaking and re-forming.">
+    <figcaption>A cluster of water molecules joined by hydrogen bonds (dotted lines). Each water has two hydrogens, so it can make two hydrogen bonds. These bonds are weak and keep breaking and re-forming. <span class="lb-credit">Newman, Figure 13.5</span></figcaption>
+  </figure>
+</div><!-- /sem34 -->
+  <h3>Water</h3>
+  <ul>
+    <li>Water is a V-shaped <strong>permanent dipole</strong>: oxygen is partly negative (δ⁻), each hydrogen partly positive (δ⁺). Overall it is neutral.</li>
+    <li>It can be treated as two dipoles (one per O-H leg) or as one dipole when all three atoms interact with a neighbour.</li>
+  </ul>
+  <h3>Hydrogen bond</h3>
+  <p>The attraction between the partly positive H of one molecule and a negative or partly negative atom of another (or of another part of the same molecule). Aligned end to end, the dipoles act like a charge-charge pair.</p>
+  <ul>
+    <li>The H must be <strong>covalently bonded to a larger, more electronegative atom</strong> (<strong>electronegativity</strong> = pull on electrons). Lone H atoms and H₂ are nonpolar. An H⁺ ion gives an ionic interaction, not a hydrogen bond.</li>
+    <li>In biomolecules the usual partners are <strong>O</strong> and <strong>N</strong>.</li>
+    <li>Hydrogen bonds form inside one molecule (folded protein), between molecules (protein binding DNA) and between biomolecules and water. Water-water hydrogen bonds also matter.</li>
+  </ul>
+<aside class="lb-box lb-video" data-auto="video">
+    <span class="lb-box-title">Watch: explains the section above</span>
+    <ul>
+    <li><a href="https://www.youtube.com/watch?v=6G1evL7ELwE&amp;t=55s" target="_blank" rel="noopener">Khan Academy · Hydrogen bonding in water | Water, acids, and bases | Biology | Khan Academy</a>
+      <span class="lb-when">Watch from 0:55 to the end: the water molecule, polarity and hydrogen bonds.</span></li>
+    </ul>
+  </aside>
+</section>
+
+<section class="lb-section" id="aromatic">
+  <h2>Aromatic rings, dispersion and steric forces</h2>
+<div class="lb-figures" data-auto="sem34">
+  <figure class="lb-figure">
+    <img src="/guides/img/sem34/gct-3/biophysics/lec14/lennard-jones-curve.jpg" width="520" height="200" loading="lazy" decoding="async" alt="The Lennard-Jones potential energy (PE) between two neutral atoms as the distance r changes. At very short distance the energy rises steeply (steric repulsion). The minimum is the equilibrium distance. Beyond it the weak dispersion attraction fades to zero.">
+    <figcaption>The Lennard-Jones potential energy (PE) between two neutral atoms as the distance r changes. At very short distance the energy rises steeply (steric repulsion). The minimum is the equilibrium distance. Beyond it the weak dispersion attraction fades to zero. <span class="lb-credit">Newman, Figure 15.12</span></figcaption>
+  </figure>
+</div><!-- /sem34 -->
+  <h3>Aromatic rings</h3>
+  <ul>
+    <li>The ring atoms lie in <strong>one plane</strong> and each contributes π electrons. A zig-zag ring is not aromatic.</li>
+    <li>Rings in biomolecules usually have six atoms (five if ionic), mostly carbon, sometimes N or O.</li>
+    <li>The π electrons are <strong>delocalised</strong>: negative charge above and below the plane, positive charge along the edges.</li>
+  </ul>
+  <h3>Cation-pi interaction</h3>
+  <p>A cation is attracted to the negative layer above or below the ring. It occurs in ligand binding, protein-protein binding and within one protein (an aromatic part folding onto a cationic side chain). The energy varies as <strong>1/r³</strong>.</p>
+  <h3>Stacking and dispersion forces</h3>
+  <ul>
+    <li>Electron clouds fluctuate. When two rings face each other, the fluctuations couple in <strong>opposite phase</strong>: where one ring is thin (δ⁺), the other is thick (δ⁻). This gives <strong>attraction</strong>, and it continues because both fluctuate at the same frequency.</li>
+    <li><strong>Stacking</strong> is this attraction between stacked aromatic rings. It supplies most of the force that holds the <strong>DNA helix</strong>.</li>
+    <li><strong>Dispersion forces</strong> are the general name for forces from in-sync fluctuating charges. The energy varies as <strong>1/r⁶</strong>.</li>
+  </ul>
+  <h3>Steric repulsion and the Lennard-Jones potential</h3>
+  <ul>
+    <li><strong>Steric repulsion</strong>: electron clouds start to overlap, so the energy rises very steeply (1/r¹²). Things cannot occupy the same place.</li>
+    <li>The <strong>Lennard-Jones potential</strong> combines dispersion attraction with steric repulsion. The energy is at a minimum at distance r₀, where attraction is strongest. Closer than r₀, repulsion takes over.</li>
+    <li>General rule: attraction occurs where the potential energy is decreasing or minimal. Repulsion occurs where it is increasing.</li>
+  </ul>
+<aside class="lb-box lb-video" data-auto="video">
+    <span class="lb-box-title">Watch: explains the section above</span>
+    <ul>
+    <li><a href="https://www.youtube.com/watch?v=yIuJfHOVh48&amp;t=2s" target="_blank" rel="noopener">The Organic Chemistry Tutor · London Dispersion Forces &amp; Temporary Dipole - Induced Dipole Interactions - Intermolecular Forces</a>
+      <span class="lb-when">Watch from 0:02 to 3:16: London dispersion forces between nonpolar molecules.</span></li>
+    </ul>
+  </aside>
+</section>
+
+<section class="lb-section" id="hydro">
+  <h2>Hydrophobic and hydrophilic interactions</h2>
+<div class="lb-figures" data-auto="sem34">
+  <figure class="lb-figure">
+    <img src="/guides/img/sem34/gct-3/biophysics/lec14/lipid-bilayer-models.jpg" width="1135" height="575" loading="lazy" decoding="async" alt="Two models of a lipid bilayer. The polar heads (red and purple) face the water on both surfaces and the hydrocarbon tails are buried inside, away from water. The right model also shows a helical protein crossing the membrane. This is the hydrophobic effect at work.">
+    <figcaption>Two models of a lipid bilayer. The polar heads (red and purple) face the water on both surfaces and the hydrocarbon tails are buried inside, away from water. The right model also shows a helical protein crossing the membrane. This is the hydrophobic effect at work. <span class="lb-credit">Newman, Figure 15.18</span></figcaption>
+  </figure>
+</div><!-- /sem34 -->
+  <h3>Hydrophobic effect</h3>
+  <p>The interaction between water and nonpolar substances, such as oil. It is <strong>not a single force</strong>. Molecules arrange themselves to minimise water-nonpolar contact, so oil and water separate.</p>
+  <ul>
+    <li>Water likes to hydrogen bond. A nonpolar molecule takes up space and breaks some water-water hydrogen bonds: <strong>enthalpy rises</strong>.</li>
+    <li>Water at the surface of the nonpolar molecule has restricted rotation (steric limits), so fewer hydrogen-bond orientations: <strong>entropy falls</strong>. These water molecules point their H atoms toward the surface, the most neutral side.</li>
+    <li>Both changes raise the <strong>Gibbs energy</strong>. Oil droplets coalesce and separate from water spontaneously, because that reduces contact.</li>
+    <li>The nonpolar molecules of main concern are <strong>hydrocarbons</strong> (only H and C): fats and oils.</li>
+  </ul>
+  <h3>Hydrophilic and amphipathic molecules</h3>
+  <ul>
+    <li><strong>Hydrophilic</strong>: interacts favourably with water, usually highly polar, readily hydrogen bonds. Any ion or ionised part is hydrophilic (DNA backbone, phospholipid head).</li>
+    <li><strong>Amphipathic</strong> (= amphiphilic): has both a hydrophilic and a hydrophobic part. <strong>Phospholipids</strong> have a charged phosphate head and a long hydrocarbon tail. Many proteins are amphipathic too.</li>
+  </ul>
+  <h3>The hydrophilic force</h3>
+  <ul>
+    <li>Water is tightly bound to hydrophilic surfaces. Two such surfaces cannot come closer than about <strong>25 Å</strong> unless the water is removed. The bound water acts as a short-range repulsion.</li>
+    <li>It is not a single force: it combines hydrogen bonds, steric interactions and entropy of water.</li>
+    <li>It matters in <strong>membrane fusion</strong>, in protein folding where two hydrophilic regions meet, and when a protein binds the DNA backbone.</li>
+    <li>It is overcome by dispersion forces (membranes), by ions replacing the water, or by stronger ionic or hydrogen bonding between the surfaces. Releasing water raises its entropy, which also helps.</li>
+  </ul>
+  <aside class="lb-box lb-watch">
+    <span class="lb-box-title">Watch out</span>
+    <p>The syllabus line for this week also lists "systems of metabolism and transport", but chapter 6 does not cover them. Only the forces are written up here.</p>
+  </aside>
+<aside class="lb-box lb-video" data-auto="video">
+    <span class="lb-box-title">Watch: explains the section above</span>
+    <ul>
+    <li><a href="https://www.youtube.com/watch?v=Nwyf6G_IVXM" target="_blank" rel="noopener">Science Simplified · The Hydrophobic Effect and Entropy Biochemistry MADE SUPER SIMPLE!</a>
+      <span class="lb-when">Watch from 0:00 to the end: why nonpolar groups cluster together in water.</span></li>
+    </ul>
+  </aside>
+</section>
+
+<section class="lb-section" id="numbers">
+  <h2>Numbers to remember</h2>
+  <div class="lb-table-wrap"><table class="lb-table">
+    <thead><tr><th scope="col">Number</th><th scope="col">Meaning</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">1/r</th><td>Distance dependence of charge-charge energy</td></tr>
+      <tr><th scope="row">1/r²</th><td>Charge-dipole energy, fixed orientation</td></tr>
+      <tr><th scope="row">1/r³</th><td>Dipole-dipole energy (fixed) and cation-pi energy</td></tr>
+      <tr><th scope="row">1/r⁴</th><td>Charge-dipole energy for a freely rotating dipole (thermally averaged)</td></tr>
+      <tr><th scope="row">1/r⁶</th><td>Dispersion forces</td></tr>
+      <tr><th scope="row">1/r¹²</th><td>Steric repulsion</td></tr>
+      <tr><th scope="row">about 80</th><td>Dielectric constant of water (lipids about 2, paper about 3, vacuum 1)</td></tr>
+      <tr><th scope="row">about 25 Å</th><td>Closest approach of two hydrophilic surfaces without removing bound water</td></tr>
+      <tr><th scope="row">4</th><td>Angles needed to describe two fixed dipoles (1 angle for charge-dipole)</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section class="lb-section" id="confused">
+  <h2>Commonly confused</h2>
+  <div class="lb-table-wrap"><table class="lb-table">
+    <thead><tr><th scope="col">Pair</th><th scope="col">How to tell them apart</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Polar covalent vs ionic</th><td>Polar: electrons still shared, unevenly. Ionic: electron fully transferred</td></tr>
+      <tr><th scope="row">Cation-pi vs stacking</th><td>Cation-pi: a positive ion meets the ring face (1/r³). Stacking: two rings attract by in-step fluctuations (a dispersion force, 1/r⁶)</td></tr>
+      <tr><th scope="row">Dispersion vs steric</th><td>Dispersion attracts at moderate close range; steric repels when electron clouds overlap</td></tr>
+      <tr><th scope="row">Hydrophobic effect vs hydrophilic force</th><td>Hydrophobic: water pushes nonpolar groups together (entropy of water). Hydrophilic: bound water keeps two polar surfaces apart</td></tr>
+      <tr><th scope="row">Hydrophobic vs hydrophilic</th><td>Hydrophobic: nonpolar (hydrocarbon). Hydrophilic: polar or ionised, hydrogen bonds with water</td></tr>
+      <tr><th scope="row">Fixed vs freely rotating dipole</th><td>Fixed: 1/r². Free rotation (thermal averaging): 1/r⁴ and weaker when hot</td></tr>
+      <tr><th scope="row">Amphipathic vs amphiphatic</th><td>Amphipathic (= amphiphilic) is correct; "amphiphatic" is a common mistake</td></tr>
+      <tr><th scope="row">Salt bridge vs ionic crystal</th><td>A salt bridge is a single ionic bond in one molecule; crystals have arrays of ionic bonds</td></tr>
+    </tbody>
+  </table></div>
+  <aside class="lb-box lb-mnemonic">
+    <span class="lb-box-title">Mnemonic</span>
+    <p><strong>More charges, bigger power, shorter reach</strong>: 1/r, then 1/r², then 1/r³, then 1/r⁶ for dispersion.</p>
+  </aside>
+</section>
+
+<section class="lb-section" id="clinic">
+  <h2>Applications</h2>
+  <aside class="lb-box lb-clinic">
+    <span class="lb-box-title">In the clinic</span>
+    <p>The chapter gives no disease examples. These applications follow from its rules, not from the book: a drug with a permanent charge crosses the lipid core of a membrane poorly (low permittivity), while a nonpolar drug crosses more easily. Ion channels exist because ions cannot cross lipid on their own.</p>
+  </aside>
+  <aside class="lb-box lb-clinic">
+    <span class="lb-box-title">In the clinic</span>
+    <p>Membrane fusion must first overcome the hydrophilic force between two hydrophilic membrane surfaces. This is relevant to how vesicles and cells merge.</p>
+  </aside>
+</section>
+
+<section class="lb-section" id="traps">
+  <h2>Exam traps</h2>
+  <aside class="lb-box lb-trap">
+    <span class="lb-box-title">Exam traps</span>
+    <ul>
+      <li>Past papers ask short items on hydrogen bonds, hydrophobic and hydrophilic groups and what stabilises protein structure. Know that hydrogen bonds and the hydrophobic effect are the main stabilising forces of folded proteins.</li>
+      <li>A hydrogen bond needs a <strong>polar-bonded H</strong> (on O or N), not a free H atom or H₂.</li>
+      <li>The hydrophobic effect is <strong>not</strong> an attraction between nonpolar groups. It comes from the entropy and enthalpy cost for <strong>water</strong>.</li>
+      <li>Higher power of 1/r means <strong>shorter</strong> range, not longer.</li>
+      <li>Thermal averaging makes charge-dipole energy <strong>weaker</strong> at higher temperature and shortens its range.</li>
+      <li>A higher dielectric constant <strong>reduces</strong> charge-charge force.</li>
+      <li>Nonpolar tails of a bilayer face inward; polar heads face water.</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="lb-card" id="terms" aria-labelledby="terms-title">
+  <h2 id="terms-title">Key terms</h2>
+  <p class="lb-terms"><strong>Valence electrons</strong>: outer electrons that form bonds · <strong>Covalent bond</strong>: shared electron pairs · <strong>Polar bond</strong>: unequal sharing · <strong>Ionic bond</strong>: electron fully transferred · <strong>Conformation</strong>: three-dimensional shape of a molecule · <strong>Salt bridge</strong>: single ionic bond holding distant parts together · <strong>Van der Waals forces</strong>: noncovalent forces other than crystalline ionic bonds · <strong>Dielectric constant</strong>: how strongly a medium weakens charge forces · <strong>Dipole moment</strong>: charge times separation · <strong>Thermal averaging</strong>: averaging energy over random orientations · <strong>Induced dipole</strong>: dipole created by an electric field · <strong>Polarizability</strong>: induced dipole moment per unit field · <strong>Electronegativity</strong>: pull of an atom on electrons · <strong>Hydrogen bond</strong>: partly positive H attracted to a negative atom · <strong>Aromatic ring</strong>: planar ring with delocalised π electrons · <strong>Cation-pi interaction</strong>: cation attracted to the ring face · <strong>Stacking</strong>: attraction between stacked rings · <strong>Dispersion forces</strong>: forces from in-step fluctuating charges · <strong>Steric repulsion</strong>: repulsion from overlapping electron clouds · <strong>Lennard-Jones potential</strong>: energy curve of dispersion plus steric forces · <strong>Hydrophobic effect</strong>: water drives nonpolar groups together · <strong>Hydrophilic</strong>: interacts favourably with water · <strong>Amphipathic</strong>: both hydrophilic and hydrophobic parts · <strong>Hydrophilic force</strong>: bound water keeps polar surfaces apart.</p>
+</section>
+
+<details class="lb-slidemap"><summary>Book coverage (no deck)</summary>
+  <ul>
+    <li data-pages="107-112">Chemical bonds and bond movement</li>
+    <li data-pages="113-114">Forces: the big picture</li>
+    <li data-pages="114-116">Charge-charge forces and permittivity</li>
+    <li data-pages="117-123">Dipole forces</li>
+    <li data-pages="124-127">Water and hydrogen bonds</li>
+    <li data-pages="127-132">Aromatic rings, dispersion and steric forces</li>
+    <li data-pages="132-135">Hydrophobic and hydrophilic interactions</li>
+  </ul>
+</details>
+</article>

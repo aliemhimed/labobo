@@ -1,0 +1,28 @@
+{
+ "kidney": [
+  [
+   "sem34/body-systems-4/physiology/lec15/h-secretion-hco3.jpg",
+   "H+ secretion and HCO3- reabsorption. Na+-H+ exchange puts H+ into the lumen, where it combines with filtered HCO3-. The CO2 formed re-enters the cell, and carbonic anhydrase makes a new HCO3- that goes to the blood.",
+   "Guyton and Hall, Figure 31-5"
+  ]
+ ],
+ "newhco3": [
+  [
+   "sem34/body-systems-4/physiology/lec15/glutamine-nh4.jpg",
+   "In the proximal tubule, glutamine gives 2 NH4+ and 2 HCO3-. The NH4+ is secreted into the lumen by the Na+-NH4+ exchanger, and the 2 HCO3- (new HCO3-) go to the blood.",
+   "Guyton and Hall, Figure 31-8"
+  ],
+  [
+   "sem34/body-systems-4/physiology/lec15/collecting-duct-nh3.jpg",
+   "In the collecting duct, H+-ATPase secretes H+ and NH3 diffuses into the lumen. They form NH4+, which is trapped and excreted, and a new HCO3- is returned to the blood.",
+   "Guyton and Hall, Figure 31-9"
+  ]
+ ],
+ "analysis": [
+  [
+   "sem34/body-systems-4/physiology/lec15/acid-base-analysis.jpg",
+   "Step-by-step diagnosis of simple acid-base disorders. Check the pH first, then HCO3- and PCO2 to decide if it is metabolic or respiratory, and the expected compensation is shown at the bottom.",
+   "Guyton and Hall, Figure 31-10"
+  ]
+ ]
+}

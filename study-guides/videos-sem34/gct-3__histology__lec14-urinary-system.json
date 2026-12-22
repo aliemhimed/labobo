@@ -1,0 +1,104 @@
+{
+ "anatomy": [
+  [
+   "faCDZMg3zOQ",
+   "Sam Webster",
+   "Histology of the kidney",
+   "6:00",
+   "8:28",
+   "a microscopic overview of the kidney"
+  ]
+ ],
+ "nephron": [
+  [
+   "mxWg-jepAko",
+   "Christopher Demas",
+   "Histology: Renal System",
+   "1:30",
+   "6:06",
+   "the nephron from corpuscle to distal tubule"
+  ]
+ ],
+ "corpuscle": [
+  [
+   "mxWg-jepAko",
+   "Christopher Demas",
+   "Histology: Renal System",
+   "1:30",
+   "3:22",
+   "the renal corpuscle and filtration"
+  ],
+  [
+   "faCDZMg3zOQ",
+   "Sam Webster",
+   "Histology of the kidney",
+   "8:28",
+   "13:34",
+   "the structure of the glomerulus"
+  ]
+ ],
+ "tubules": [
+  [
+   "mxWg-jepAko",
+   "Christopher Demas",
+   "Histology: Renal System",
+   "3:22",
+   "4:58",
+   "the proximal tubule and loop of Henle"
+  ],
+  [
+   "faCDZMg3zOQ",
+   "Sam Webster",
+   "Histology of the kidney",
+   "13:34",
+   "16:17",
+   "tubule reabsorption"
+  ]
+ ],
+ "jga": [
+  [
+   "mxWg-jepAko",
+   "Christopher Demas",
+   "Histology: Renal System",
+   "4:58",
+   "6:06",
+   "the distal tubule and juxtaglomerular apparatus"
+  ],
+  [
+   "faCDZMg3zOQ",
+   "Sam Webster",
+   "Histology of the kidney",
+   "16:17",
+   "21:18",
+   "how the nephron is regulated"
+  ]
+ ],
+ "collecting": [
+  [
+   "mxWg-jepAko",
+   "Christopher Demas",
+   "Histology: Renal System",
+   "6:06",
+   "7:02",
+   "the collecting ducts and urine flow"
+  ],
+  [
+   "faCDZMg3zOQ",
+   "Sam Webster",
+   "Histology of the kidney",
+   "21:18",
+   "end",
+   "the loop of Henle and collecting ducts"
+  ]
+ ],
+ "passages": [
+  [
+   "mxWg-jepAko",
+   "Christopher Demas",
+   "Histology: Renal System",
+   "7:02",
+   "7:45",
+   "the bladder and urethra"
+  ]
+ ]
+}

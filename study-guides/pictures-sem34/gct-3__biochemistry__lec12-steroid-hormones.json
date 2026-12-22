@@ -1,0 +1,7 @@
+{
+ "common": [["sem34/gct-3/biochemistry/lec12/star-pathway.jpg", "The first step of all steroid hormones. A peptide hormone (through cAMP) or angiotensin II (through Ca2+) switches on StAR. StAR brings cholesterol into the mitochondrion, where CYP11A1 (P450scc) makes pregnenolone.", "Lecture slide 4"]],
+ "gluco": [["sem34/gct-3/biochemistry/lec12/hpa-axis.jpg", "The HPA axis: the hypothalamus releases CRH, the pituitary releases ACTH, and the adrenal gland releases cortisol. Cortisol goes back (red line) to the hypothalamus and slows the system down (negative feedback).", "Lecture slide 9"]],
+ "mineralo": [["sem34/gct-3/biochemistry/lec12/renin-angiotensin.jpg", "The renin-angiotensin system. Low blood pressure makes the kidney release renin. Renin turns angiotensinogen into angiotensin I, ACE (lungs) makes angiotensin II, and angiotensin II makes the adrenal gland release aldosterone, so the kidney keeps salt and water.", "Lecture slide 16"]],
+ "female": [["sem34/gct-3/biochemistry/lec12/theca-granulosa.jpg", "Two cells, two hormones. LH acts on the theca cell, which makes androstenedione from cholesterol. Androstenedione moves to the granulosa cell, where FSH switches on aromatase to make estradiol.", "Lecture slide 24"]],
+ "cycle": [["sem34/gct-3/biochemistry/lec12/menstrual-cycle.jpg", "The menstrual cycle over 28 days. Look at the LH surge just before ovulation (day 14), estrogen rising in the follicular phase, and progesterone peaking in the luteal phase while the endometrium thickens.", "Lecture slide 27 (Encyclopaedia Britannica)"]]
+}

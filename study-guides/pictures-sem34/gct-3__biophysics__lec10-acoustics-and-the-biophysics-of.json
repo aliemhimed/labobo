@@ -1,0 +1,7 @@
+{
+ "wave": [["sem34/gct-3/biophysics/lec10/tuning-fork-wave.jpg", "A tuning fork makes a sound wave. The air is pushed together into compressions (+) and pulled apart into rarefactions (-). The curve below shows the pressure along the wave; the distance between two peaks is one wavelength.", "Davidovits, Figure 12.2"]],
+ "chars": [["sem34/gct-3/biophysics/lec10/waveforms.jpg", "The same note played by different sources. The tuning fork gives a pure sine wave. All the others have the same pitch (same repeat time) but a different wave shape, which is why they sound different (timbre).", "Davidovits, Figure 12.8"]],
+ "ear": [["sem34/gct-3/biophysics/lec10/ear-anatomy.jpg", "The ear. Sound enters the ear canal and hits the tympanic membrane. The hammer, anvil and stirrup carry the vibration to the oval window of the cochlea. The round window and the Eustachian tube are also shown.", "Davidovits, Figure 12.5"],
+  ["sem34/gct-3/biophysics/lec10/cochlea-uncoiled.jpg", "The cochlea drawn uncoiled. The stirrup pushes on the oval window; the wave runs through the vestibular canal, around the helicotrema, and back through the tympanic canal to the round window. The basilar membrane separates the canals.", "Davidovits, Figure 12.6"]],
+ "uses": [["sem34/gct-3/biophysics/lec10/focused-ultrasound.jpg", "Focused ultrasound surgery. The beam from a curved source passes through the skin and is focused on one small spot, so only the tissue to be destroyed is heated while the tissue around it is spared.", "Davidovits, Figure 12.9"]]
+}

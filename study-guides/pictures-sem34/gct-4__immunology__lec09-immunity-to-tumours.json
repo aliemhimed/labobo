@@ -1,0 +1,6 @@
+{
+ "antigens": [["sem34/gct-4/immunology/lec09/neoantigens.jpg", "Tumour neoantigens. A: a normal cell shows self peptides, so T cells are tolerant. B: a mutation changes a peptide, and T cells respond to the new epitope. C: an oncogenic virus gene makes a viral peptide that T cells recognise.", "Abbas, Figure 18.2"]],
+ "evasion": [["sem34/gct-4/immunology/lec09/evasion.jpg", "How tumours escape T cells. Top: normal recognition and activation. Below: tumours use inhibitory ligands such as PD-L1 and immunosuppressive cytokines such as TGF-beta, lose the antigen, or lose MHC class I, so T cells cannot recognise them.", "Abbas, Figure 18.6"]],
+ "checkpoint": [["sem34/gct-4/immunology/lec09/checkpoint-blockade.jpg", "Checkpoint blockade. A: anti-CTLA-4 antibody stops CTLA-4 from blocking costimulation, so CD8+ T cells are primed. B: anti-PD-1 or anti-PD-L1 antibody stops the PD-1/PD-L1 brake, so the T cell kills the tumour cell.", "Abbas, Figure 18.8"]],
+ "adoptive": [["sem34/gct-4/immunology/lec09/car-t.jpg", "CAR-T therapy. A: T cells from a patient with leukaemia are grown in culture, given the CAR gene and returned to the patient. B: the CAR has an antibody-like part (VH and VL) that binds the tumour antigen, joined to signalling domains (ITAMs, CD28, 4-1BB) that activate the T cell.", "Abbas, Figure 18.11"]]
+}

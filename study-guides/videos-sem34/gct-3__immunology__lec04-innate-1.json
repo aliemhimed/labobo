@@ -1,0 +1,50 @@
+{
+ "patterns": [
+  [
+   "s-hpdPTjHzc",
+   "Professor Dave Explains",
+   "Pattern Recognition Receptors",
+   "1:06",
+   "3:31",
+   "PAMPs, DAMPs and where receptors sit"
+  ]
+ ],
+ "prr": [
+  [
+   "s-hpdPTjHzc",
+   "Professor Dave Explains",
+   "Pattern Recognition Receptors",
+   "3:31",
+   "end",
+   "toll-like, NOD-like and RIG-I-like receptors"
+  ],
+  [
+   "4rEgaOW7Exk",
+   "Armando Hasudungan",
+   "Immunology - Innate Immunity (PAMP and PRR)",
+   "3:23",
+   "end",
+   "extracellular and intracellular pattern receptors"
+  ]
+ ],
+ "nk": [
+  [
+   "bw5appFvygM",
+   "Lecturio Medical",
+   "Innate Immunity: The Natural Killer Cells",
+   "0:00",
+   "end",
+   "what NK cells do and ADCC"
+  ]
+ ],
+ "mast": [
+  [
+   "Pu8dTPifwOs",
+   "Lecturio Medical",
+   "Innate Immunity: The Mast Cells",
+   "0:28",
+   "end",
+   "mast cells, activation and mediators"
+  ]
+ ]
+}

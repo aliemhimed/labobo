@@ -1,0 +1,368 @@
+<article class="lb-guide" lang="en" dir="ltr"
+         data-subject="gct-3" data-part="Immunology" data-type="lecture"
+         data-lectures="8" data-topic="Immuno Lec 8: Antigen Processing and Presentation"
+         data-language="EN" data-version="1">
+
+<header class="lb-head">
+  <p class="lb-kicker">GCT III · Immunology · Lecture 8</p>
+  <h1>Antigen processing and presentation</h1>
+  <p class="lb-lede">How T cells see antigen. Antigen-presenting cells (APCs) show peptides on MHC molecules and add second signals. Class I MHC shows peptides from the cytosol (proteasome, TAP, tapasin, ER) to CD8⁺ T cells. Class II MHC shows peptides from vesicles (invariant chain, CLIP, HLA-DM) to CD4⁺ T cells. Cross-presentation lets dendritic cells prime CD8⁺ T cells against antigens from other cells.</p>
+  <span class="lb-topic-name">Labobo topic: Immuno Lec 8: Antigen Processing and Presentation</span>
+</header>
+
+<section class="lb-card" aria-labelledby="sixty">
+  <h2 id="sixty">In 60 seconds</h2>
+  <ul>
+    <li>T cells cannot see free antigen. They see <strong>peptides displayed on MHC molecules</strong> on the surface of cells.</li>
+    <li><strong>Signal 1</strong> is the peptide–MHC complex. <strong>Signal 2</strong> is made of <strong>co-stimulators</strong> on the APC. Naive T cells need signal 2 much more than effector and memory cells. APCs also secrete <strong>cytokines</strong> that steer differentiation.</li>
+    <li><strong>Class I</strong> (HLA-A, -B, -C) is on <strong>all nucleated cells</strong> and shows <strong>cytosolic</strong> peptides to <strong>CD8⁺</strong> T cells. <strong>Class II</strong> (HLA-DP, -DQ, -DR) is on <strong>DCs, B cells, macrophages</strong> and a few others and shows <strong>vesicle</strong> peptides to <strong>CD4⁺</strong> T cells.</li>
+    <li>Class I route: <strong>proteasome → TAP → ER → class I (with tapasin) → surface</strong>.</li>
+    <li>Class II route: class II + <strong>invariant chain (Ii)</strong> → endosome → Ii cut to <strong>CLIP</strong> → <strong>HLA-DM</strong> swaps CLIP for peptide → surface.</li>
+    <li><strong>Cross-presentation</strong>: a DC ingests an infected or tumour cell, moves the antigen to the cytosol and shows it on <strong>class I</strong> to naive CD8⁺ T cells.</li>
+  </ul>
+</section>
+
+<section class="lb-card" aria-labelledby="objectives">
+  <h2 id="objectives">Learning objectives</h2>
+  <p>Abbas, Cellular and Molecular Immunology, chapter 6. Syllabus: antigen processing and presentation. By the end you can:</p>
+  <ul>
+    <li>name the antigen-presenting cells and say what signals they give to T cells;</li>
+    <li>describe the genes, expression and structure of class I and class II MHC molecules;</li>
+    <li>follow the class I and class II pathways step by step and name the key proteins;</li>
+    <li>explain cross-presentation and why each pathway activates a different T cell subset.</li>
+  </ul>
+</section>
+
+<nav class="lb-toc" aria-labelledby="toc-title">
+  <h2 id="toc-title">Contents</h2>
+  <ol>
+    <li><a href="#tcells">T cells, APCs and signals</a></li>
+    <li><a href="#apcs">Dendritic cells and other APCs</a></li>
+    <li><a href="#mhc">The MHC and its molecules</a></li>
+    <li><a href="#class1">Class I pathway</a></li>
+    <li><a href="#class2">Class II pathway</a></li>
+    <li><a href="#cross">Cross-presentation</a></li>
+    <li><a href="#response">Which T cell responds</a></li>
+    <li><a href="#cases">Worked cases</a></li>
+    <li><a href="#numbers">Numbers to remember</a></li>
+    <li><a href="#confused">Commonly confused</a></li>
+    <li><a href="#traps">Exam traps</a></li>
+    <li><a href="#terms">Key terms</a></li>
+  </ol>
+</nav>
+
+<section class="lb-section" id="tcells">
+  <h2>T cells, APCs and signals</h2>
+  <p>The main jobs of T lymphocytes are to <strong>eradicate infections by intracellular microbes</strong> and to <strong>activate other cells</strong>. Antigens are captured at the site of entry and concentrated in <strong>peripheral (secondary) lymphoid organs</strong>, through which naive T cells circulate constantly.</p>
+  <ul>
+    <li>Cells that capture antigens and display them to T cells are <strong>antigen-presenting cells (APCs)</strong>.</li>
+    <li>The display is done by <strong>MHC molecules</strong> on the surface of host cells, for both CD4⁺ and CD8⁺ T cells.</li>
+    <li>MHC molecules <strong>sort antigens</strong>: those taken up from outside and those made inside are shown to different T cell classes. The right T cell then meets the microbe it kills best.</li>
+  </ul>
+  <p>Example: a virus in the blood is fought by antibodies, and antibody production needs CD4⁺ helper T cells. When the same virus infects a tissue cell, antibodies cannot reach it, so <strong>CD8⁺ cytotoxic T lymphocytes (CTLs)</strong> must kill the infected cell.</p>
+  <h3>Signals to the T cell</h3>
+  <div class="lb-table-wrap"><table class="lb-table">
+    <thead><tr><th scope="col">Signal</th><th scope="col">What provides it</th><th scope="col">Notes</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Signal 1</th><td><strong>Peptide–MHC complex</strong></td><td>Antigen recognition</td></tr>
+      <tr><th scope="row">Signal 2</th><td><strong>Co-stimulators</strong> (membrane-bound molecules of the APC)</td><td>More important for <strong>naive</strong> T cells than for effector and memory cells</td></tr>
+      <tr><th scope="row">Cytokines</th><td>Secreted by the APC</td><td>Drive differentiation of naive T cells into effector cells</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section class="lb-section" id="apcs">
+  <h2>Dendritic cells and other APCs</h2>
+<div class="lb-figures" data-auto="sem34">
+  <figure class="lb-figure">
+    <img src="/guides/img/sem34/gct-3/immunology/lec08/dc-migration.jpg" width="596" height="788" loading="lazy" decoding="async" alt="A dendritic cell in the skin captures antigen and is activated, then migrates through the lymphatics to the T cell zone of a lymph node, where it presents the antigen to a naive T cell.">
+    <figcaption>A dendritic cell in the skin captures antigen and is activated, then migrates through the lymphatics to the T cell zone of a lymph node, where it presents the antigen to a naive T cell. <span class="lb-credit">Lecture slide 5</span></figcaption>
+  </figure>
+</div><!-- /sem34 -->
+  <h3>Dendritic cells (DCs)</h3>
+  <ul>
+    <li>Located at the <strong>common sites of microbe entry</strong> (epithelia) and in tissues that microbes may colonise.</li>
+    <li>Carry receptors that capture and respond to microbes.</li>
+    <li>Migrate <strong>through lymphatics into the T cell zones of lymph nodes</strong>, the same regions that naive T cells circulate through.</li>
+    <li>Mature DCs show <strong>high levels of peptide–MHC complexes, co-stimulators and cytokines</strong>: everything needed to activate naive T cells.</li>
+  </ul>
+  <h3>Other APCs</h3>
+  <div class="lb-table-wrap"><table class="lb-table">
+    <thead><tr><th scope="col">APC</th><th scope="col">What it presents and to whom</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Macrophages</th><td>Antigens of phagocytosed microbes to <strong>effector T cells</strong>, which activate the macrophage to kill the microbes (cell-mediated immunity)</td></tr>
+      <tr><th scope="row">B lymphocytes</th><td>Peptides from internalised protein antigens to <strong>helper T cells</strong>; essential for T-dependent antibody production (humoral immunity)</td></tr>
+      <tr><th scope="row">All nucleated cells</th><td>Peptides from <strong>cytosolic</strong> proteins to <strong>CD8⁺ CTLs</strong></td></tr>
+      <tr><th scope="row">Endothelial cells, some epithelial cells</th><td>Express class II and may present antigen to T cells; vascular endothelium may present to blood T cells that adhere to the vessel wall, helping to recruit and activate effector T cells</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section class="lb-section" id="mhc">
+  <h2>The MHC and its molecules</h2>
+<div class="lb-figures" data-auto="sem34">
+  <figure class="lb-figure">
+    <img src="/guides/img/sem34/gct-3/immunology/lec08/mhc-structure.jpg" width="850" height="670" loading="lazy" decoding="async" alt="MHC class I has one heavy alpha chain (alpha1 to alpha3) plus beta-2 microglobulin; MHC class II has one alpha and one beta chain. In both, the peptide-binding site is at the top, away from the membrane.">
+    <figcaption>MHC class I has one heavy alpha chain (alpha1 to alpha3) plus beta-2 microglobulin; MHC class II has one alpha and one beta chain. In both, the peptide-binding site is at the top, away from the membrane. <span class="lb-credit">Lecture slide 10</span></figcaption>
+  </figure>
+</div><!-- /sem34 -->
+  <h3>Genes</h3>
+  <ul>
+    <li>The MHC is a set of <strong>highly polymorphic genes on the short arm of chromosome 6</strong>. In humans the products are the <strong>human leukocyte antigens (HLA)</strong>.</li>
+    <li><strong>Class I</strong>: HLA-A, HLA-B, HLA-C.</li>
+    <li><strong>Class II</strong>: HLA-DM, HLA-DP, HLA-DQ, HLA-DR (as listed in the lecture).</li>
+  </ul>
+  <h3>Expression</h3>
+  <ul>
+    <li><strong>Class I</strong>: virtually <strong>all nucleated cells</strong>.</li>
+    <li><strong>Class II</strong>: only <strong>dendritic cells, B lymphocytes, macrophages, thymic epithelial cells</strong> and a few other cell types.</li>
+    <li>Expression of MHC molecules is <strong>increased by cytokines</strong> produced in innate and adaptive responses.</li>
+  </ul>
+  <h3>Structure</h3>
+  <div class="lb-table-wrap"><table class="lb-table">
+    <thead><tr><th scope="col"></th><th scope="col">Class I</th><th scope="col">Class II</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Chains</th><td>Heavy <strong>α chain</strong> (α1–α3) + <strong>β2-microglobulin</strong>, held by a noncovalent bond</td><td>One <strong>α</strong> chain (α1, α2) + one <strong>β</strong> chain (β1, β2), each anchored in the membrane</td></tr>
+      <tr><th scope="row">Peptide-binding site</th><td>Formed by the α chain</td><td>Formed by both chains together</td></tr>
+      <tr><th scope="row">Cleft and peptide length</th><td>Closed ends: peptides of <strong>8–11</strong> amino acids (cleft made by α1 and α2)</td><td>Open ends: peptides of <strong>10–30</strong> amino acids, trimmed after binding (cleft made by α1 and β1)</td></tr>
+      <tr><th scope="row">Co-receptor binding site</th><td><strong>CD8</strong> binds the nonpolymorphic <strong>α3</strong> domain</td><td><strong>CD4</strong> binds the nonpolymorphic α2 and β2 domains</td></tr>
+      <tr><th scope="row">Shows peptides from</th><td>Cytosol</td><td>Vesicles (endosomes, lysosomes)</td></tr>
+      <tr><th scope="row">Recognised by</th><td><strong>CD8⁺</strong> T cells</td><td><strong>CD4⁺</strong> T cells</td></tr>
+    </tbody>
+  </table></div>
+  <aside class="lb-box lb-key">
+    <span class="lb-box-title">From the book</span>
+    <ul>
+      <li><strong>β2-microglobulin</strong> is encoded outside the MHC and is the same in all class I molecules. Stable class I needs all three parts: α chain, β2-microglobulin and peptide (Abbas, pdf 398–400).</li>
+      <li>The polymorphic residues lie in and beside the cleft, so different alleles bind different peptides. Peptide residues that sit in the MHC pockets are <strong>anchor residues</strong> (pdf 408).</li>
+      <li>One MHC molecule binds many peptides, but one T cell recognises only one peptide–MHC complex (pdf 405).</li>
+      <li>A heterozygous person expresses <strong>six</strong> different class I molecules on every cell (pdf 400).</li>
+      <li><strong>CIITA</strong> is the master regulator of class II genes; its mutation causes bare lymphocyte syndrome (pdf 395).</li>
+    </ul>
+  </aside>
+<aside class="lb-box lb-video" data-auto="video">
+    <span class="lb-box-title">Watch: explains the section above</span>
+    <ul>
+    <li><a href="https://www.youtube.com/watch?v=7Zo2nv41pV4" target="_blank" rel="noopener">Osmosis from Elsevier · MHC class I and MHC class II molecules</a>
+      <span class="lb-when">Watch from 0:00 to 2:58: what MHC molecules are, their genes and where they are found.</span></li>
+    </ul>
+  </aside>
+</section>
+
+<section class="lb-section" id="class1">
+  <h2>Class I pathway</h2>
+<div class="lb-figures" data-auto="sem34">
+  <figure class="lb-figure">
+    <img src="/guides/img/sem34/gct-3/immunology/lec08/class-i-pathway.jpg" width="940" height="788" loading="lazy" decoding="async" alt="The class I pathway: the proteasome cuts cytosolic proteins into peptides, TAP carries them into the ER, and tapasin helps load them onto class I with beta-2 microglobulin. The complex goes through the Golgi to the surface for killer (CD8) T cells.">
+    <figcaption>The class I pathway: the proteasome cuts cytosolic proteins into peptides, TAP carries them into the ER, and tapasin helps load them onto class I with beta-2 microglobulin. The complex goes through the Golgi to the surface for killer (CD8) T cells. <span class="lb-credit">Lecture slide 14</span></figcaption>
+  </figure>
+</div><!-- /sem34 -->
+  <p>Proteasomes break down proteins present in the <strong>cytosol</strong>, and the peptides go onto class I molecules. Proteins taken in from outside and held in vesicles are broken down in lysosomes or late endosomes and go onto class II.</p>
+  <h3>Where the cytosolic proteins come from</h3>
+  <ul>
+    <li>Microbes, typically <strong>viruses</strong>, that replicate in the cytosol.</li>
+    <li><strong>Extracellular bacteria</strong> that inject proteins into the cytosol.</li>
+    <li>Ingested organisms or particles whose proteins are moved from vesicles into the cytosol, or that <strong>escape from phagosomes</strong> into the cytosol.</li>
+  </ul>
+  <h3>Steps</h3>
+  <ol>
+    <li><strong>Proteasome</strong>: a large multiprotein enzyme complex in the cytoplasm and nucleus of most cells. It degrades cytosolic proteins into peptides.</li>
+    <li><strong>TAP</strong> (transporter associated with antigen processing): a <strong>dimer in the ER membrane</strong> that moves the peptides into the ER.</li>
+    <li><strong>Tapasin</strong>: on the ER side, it binds TAP and also binds <strong>newly made, empty class I molecules</strong>, bringing them next to the transporter.</li>
+    <li>The peptide binds class I. A loaded class I no longer has affinity for tapasin, so it is <strong>released</strong>, leaves the ER and travels to the cell surface.</li>
+    <li>On the surface it is shown to <strong>CD8⁺ T cells</strong>.</li>
+  </ol>
+  <h3>Why ER peptides go to class I and not class II</h3>
+  <ul>
+    <li>New class I molecules sit at TAP and capture peptides at once.</li>
+    <li>The clefts of new class II molecules in the ER are <strong>blocked by the invariant chain</strong>.</li>
+  </ul>
+  <aside class="lb-box lb-key">
+    <span class="lb-box-title">From the book</span>
+    <ul>
+      <li>TAP is an ATP-dependent ABC transporter and moves peptides of about <strong>8–16 amino acids</strong> (Abbas, pdf 421).</li>
+      <li>The peptide-loading complex also contains <strong>ERp57</strong> and <strong>calreticulin</strong>. ERAP trims peptides to size. Empty class I molecules are unstable and are destroyed (pdf 422–423).</li>
+      <li><strong>Immunoproteasomes</strong> in APCs, induced by interferons, make peptides that bind class I well (pdf 420–421).</li>
+    </ul>
+  </aside>
+  <aside class="lb-box lb-clinic">
+    <span class="lb-box-title">In the clinic</span>
+    <p>A child with a <strong>TAP1 mutation</strong> cannot move cytosolic peptides into the ER. Class I molecules stay empty, are unstable and are degraded, so surface class I is low and CD8⁺ T cell responses are poor. The lecture links this to recurrent viral infections.</p>
+  </aside>
+<aside class="lb-box lb-video" data-auto="video">
+    <span class="lb-box-title">Watch: explains the section above</span>
+    <ul>
+    <li><a href="https://www.youtube.com/watch?v=7Zo2nv41pV4&amp;t=178s" target="_blank" rel="noopener">Osmosis from Elsevier · MHC class I and MHC class II molecules</a>
+      <span class="lb-when">Watch from 2:58 to 5:51: MHC class I and presenting antigens made inside the cell.</span></li>
+    <li><a href="https://www.youtube.com/watch?v=soWtpAO1Nr0" target="_blank" rel="noopener">Armando Hasudungan · Immunology - MHC I Processing</a>
+      <span class="lb-when">Watch from 0:00 to the end: proteasome, TAP, loading the peptide and the CD8 T cell.</span></li>
+    </ul>
+  </aside>
+</section>
+
+<section class="lb-section" id="class2">
+  <h2>Class II pathway</h2>
+<div class="lb-figures" data-auto="sem34">
+  <figure class="lb-figure">
+    <img src="/guides/img/sem34/gct-3/immunology/lec08/class-ii-pathway.jpg" width="1200" height="756" loading="lazy" decoding="async" alt="The class II pathway: class II is made in the ER with the invariant chain (Ii), which blocks its groove. In the acidic endosome Ii is cut to CLIP, HLA-DM swaps CLIP for the peptide, and the complex goes to the surface for CD4 T cells.">
+    <figcaption>The class II pathway: class II is made in the ER with the invariant chain (Ii), which blocks its groove. In the acidic endosome Ii is cut to CLIP, HLA-DM swaps CLIP for the peptide, and the complex goes to the surface for CD4 T cells. <span class="lb-credit">Lecture slide 21 (Abbas, Figure 6.15)</span></figcaption>
+  </figure>
+</div><!-- /sem34 -->
+  <p>Class II peptides come mostly from proteins digested in <strong>late endosomes and lysosomes</strong> of APCs. The proteases there work at <strong>acidic pH</strong>, and peptide loading also happens in this acidic compartment.</p>
+  <h3>Steps</h3>
+  <ol>
+    <li>Class II αβ dimers are made in the <strong>ER</strong> together with the <strong>invariant chain (Ii)</strong>, which sits in the peptide-binding cleft and blocks it. So class II cannot pick up peptides in the ER; those peptides go to class I instead.</li>
+    <li>Vesicles bud from the Golgi and carry class II–Ii to the <strong>endosomal and lysosomal compartment</strong>.</li>
+    <li>There, proteases such as <strong>cathepsins</strong> digest the ingested proteins and also cut Ii, leaving only a <strong>24-amino-acid remnant, CLIP</strong>, in the cleft.</li>
+    <li><strong>HLA-DM</strong>, found in the late endosome, <strong>exchanges CLIP for a peptide</strong> that binds with higher affinity.</li>
+    <li>The peptide–class II complex goes to the cell surface and is shown to <strong>CD4⁺ T cells</strong> with a matching TCR.</li>
+  </ol>
+  <p>If the class II molecule finds no peptide with higher affinity than CLIP, it is <strong>unstable and degraded</strong> and never reaches the surface.</p>
+  <aside class="lb-box lb-key">
+    <span class="lb-box-title">From the book</span>
+    <ul>
+      <li>Peptides on class II are usually <strong>10–30 amino acids</strong> long because the ends of the cleft are open (Abbas, pdf 430).</li>
+      <li><strong>HLA-DO</strong> binds and restrains HLA-DM until infection raises DM levels. HLA-DM is not polymorphic and is not expressed at the cell surface (pdf 429–430).</li>
+      <li>Cytosolic proteins can also reach class II by <strong>autophagy</strong>: autophagosomes fuse with lysosomes (pdf 426).</li>
+      <li>Mycobacteria and <em>Leishmania</em> can survive in phagosomes, a lasting source of class II antigen (pdf 426).</li>
+      <li>People respond only to peptides their own class II alleles can bind, which can explain non-response to a vaccine such as hepatitis B (pdf 435).</li>
+    </ul>
+  </aside>
+  <aside class="lb-box lb-clinic">
+    <span class="lb-box-title">In the clinic</span>
+    <p>A macrophage that ingests extracellular <em>Streptococcus pneumoniae</em> degrades it in a phagolysosome, loads peptides onto <strong>class II</strong> in acidified endosomes and activates <strong>CD4⁺ helper T cells</strong>. This route is key for immunity against extracellular bacteria.</p>
+  </aside>
+<aside class="lb-box lb-video" data-auto="video">
+    <span class="lb-box-title">Watch: explains the section above</span>
+    <ul>
+    <li><a href="https://www.youtube.com/watch?v=7Zo2nv41pV4&amp;t=351s" target="_blank" rel="noopener">Osmosis from Elsevier · MHC class I and MHC class II molecules</a>
+      <span class="lb-when">Watch from 5:51 to 8:11: MHC class II and presenting antigens taken up from outside.</span></li>
+    <li><a href="https://www.youtube.com/watch?v=TMnkihN6zVM&amp;t=8s" target="_blank" rel="noopener">Armando Hasudungan · Immunology - MHC II Processing</a>
+      <span class="lb-when">Watch from 0:08 to the end: endosome processing, the invariant chain and the CD4 T cell.</span></li>
+    </ul>
+  </aside>
+</section>
+
+<section class="lb-section" id="cross">
+  <h2>Cross-presentation</h2>
+<div class="lb-figures" data-auto="sem34">
+  <figure class="lb-figure">
+    <img src="/guides/img/sem34/gct-3/immunology/lec08/cross-presentation.jpg" width="775" height="356" loading="lazy" decoding="async" alt="Cross-presentation: a dendritic cell ingests a virally infected cell and shows its viral antigen on class I MHC, together with a costimulator, to a naive CD8 T cell.">
+    <figcaption>Cross-presentation: a dendritic cell ingests a virally infected cell and shows its viral antigen on class I MHC, together with a costimulator, to a naive CD8 T cell. <span class="lb-credit">Lecture slide 27</span></figcaption>
+  </figure>
+</div><!-- /sem34 -->
+  <p>Some dendritic cells ingest <strong>virus-infected cells or tumour cells</strong> and show their antigens to <strong>naive CD8⁺ T cells</strong>. One cell type (the DC) presents antigens of another cell and primes the T cells, so it is also called <strong>cross-priming</strong>.</p>
+  <ol>
+    <li>The ingested antigen is moved from the vesicle into the <strong>cytosol</strong>. The lecture describes <strong>phagosome–ER fusion</strong> as part of this.</li>
+    <li>The proteins are degraded by the <strong>proteasome</strong>.</li>
+    <li><strong>TAP</strong> carries the peptides back into the ER, where they meet newly made class I molecules, as in the normal class I pathway.</li>
+    <li>Peptide–class I complexes go to the surface and activate naive CD8⁺ T cells.</li>
+  </ol>
+  <aside class="lb-box lb-clinic">
+    <span class="lb-box-title">In the clinic</span>
+    <p>Cross-presentation matters for <strong>viruses that do not infect DCs</strong>, for <strong>tumour immunity</strong> and for starting a CTL response (CTL priming). The book names type 1 conventional DCs (cDC1) as especially efficient at moving ingested antigen to the cytosol.</p>
+  </aside>
+<aside class="lb-box lb-video" data-auto="video">
+    <span class="lb-box-title">Watch: explains the section above</span>
+    <ul>
+    <li><a href="https://www.youtube.com/watch?v=awmcGGJCNN0" target="_blank" rel="noopener">Animated biology With arpan · Cross-presentation of exogenous antigen (MHC cross-presentation by dendritic cells)</a>
+      <span class="lb-when">Watch from 0:00 to the end: how dendritic cells show outside antigen on MHC class I.</span></li>
+    </ul>
+  </aside>
+</section>
+
+<section class="lb-section" id="response">
+  <h2>Which T cell responds</h2>
+  <div class="lb-table-wrap"><table class="lb-table">
+    <thead><tr><th scope="col"></th><th scope="col">Class I pathway</th><th scope="col">Class II pathway</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Antigen source</th><td>Cytosol: viral and tumour proteins made inside the cell</td><td>Vesicles: extracellular antigens taken up by the APC</td></tr>
+      <tr><th scope="row">Degraded by</th><td>Proteasome</td><td>Acidic proteases in late endosomes and lysosomes</td></tr>
+      <tr><th scope="row">Loaded in</th><td>ER (TAP, tapasin)</td><td>Endosome/lysosome (Ii, CLIP, HLA-DM)</td></tr>
+      <tr><th scope="row">T cell</th><td><strong>CD8⁺ CTL</strong>: kills the cell that makes the antigen</td><td><strong>CD4⁺ helper T cell</strong></td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section class="lb-section" id="cases">
+  <h2>Worked cases</h2>
+  <div class="lb-table-wrap"><table class="lb-table">
+    <thead><tr><th scope="col">Situation</th><th scope="col">Answer and reason</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Influenza-infected cells show viral proteins to CD8⁺ T cells</th><td><strong>Cytosolic pathway with proteasomes.</strong> Peptides go through TAP to class I. The endosomal route and cross-presentation do not apply to ordinary infected cells.</td></tr>
+      <tr><th scope="row">TAP1 mutation and recurrent viral infections</th><td><strong>Peptide transport into the ER for class I loading is impaired.</strong> Class II loading and T-cell help for B cells are not directly affected.</td></tr>
+      <tr><th scope="row">Macrophage engulfs extracellular <em>S. pneumoniae</em></th><td><strong>Class II in acidified endosomes</strong>, then activation of CD4⁺ helper T cells (Th1 or Th17 are named in the lecture).</td></tr>
+      <tr><th scope="row">DC activates CD8⁺ T cells for a virus that never infected the DC</th><td><strong>Cross-presentation on class I.</strong> The class II route would activate CD4⁺ cells. CD1 presents lipids to NKT cells, not viral peptides.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section class="lb-section" id="numbers">
+  <h2>Numbers to remember</h2>
+  <div class="lb-table-wrap"><table class="lb-table">
+    <thead><tr><th scope="col">Number</th><th scope="col">Meaning</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Chromosome 6 (short arm)</th><td>Location of the MHC / HLA genes</td></tr>
+      <tr><th scope="row">8–11 amino acids</th><td>Peptide length in the closed class I cleft</td></tr>
+      <tr><th scope="row">10–30 amino acids</th><td>Peptide length in the open class II cleft</td></tr>
+      <tr><th scope="row">8–16 amino acids</th><td>Peptides TAP transports best</td></tr>
+      <tr><th scope="row">24 amino acids</th><td>Length of CLIP</td></tr>
+      <tr><th scope="row">Six</th><td>Class I molecules on each cell of a heterozygous person</td></tr>
+      <tr><th scope="row">β1, β2, β5</th><td>Catalytic subunits in the inner β rings of the proteasome</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section class="lb-section" id="confused">
+  <h2>Commonly confused</h2>
+  <div class="lb-table-wrap"><table class="lb-table">
+    <thead><tr><th scope="col">Pair</th><th scope="col">How to tell them apart</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">TAP vs tapasin</th><td>TAP is the <strong>transporter</strong> for peptides into the ER. Tapasin is the <strong>linker</strong> between TAP and empty class I.</td></tr>
+      <tr><th scope="row">Invariant chain vs CLIP</th><td>Ii is the whole blocking protein. CLIP is the <strong>24-amino-acid piece</strong> that remains in the cleft after Ii is cut.</td></tr>
+      <tr><th scope="row">HLA-DM vs TAP</th><td>HLA-DM works in <strong>endosomes</strong> on class II (swaps CLIP). TAP works in the <strong>ER</strong> for class I.</td></tr>
+      <tr><th scope="row">Proteasome vs lysosome</th><td>Proteasome: cytosolic proteins, class I. Lysosome: ingested proteins, class II.</td></tr>
+      <tr><th scope="row">Signal 1 vs signal 2</th><td>Signal 1 is peptide–MHC. Signal 2 is co-stimulators.</td></tr>
+      <tr><th scope="row">Class II vs class I α chain</th><td>Class I: one heavy α chain plus β2-microglobulin. Class II: α and β chains, both in the membrane.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section class="lb-section" id="traps">
+  <h2>Exam traps</h2>
+  <aside class="lb-box lb-trap">
+    <span class="lb-box-title">Exam traps</span>
+    <ul>
+      <li>Cytosolic or viral antigen means <strong>class I, CD8⁺</strong>. Vesicular or extracellular antigen means <strong>class II, CD4⁺</strong>.</li>
+      <li>An <strong>extracellular bacterium that injects proteins into the cytosol</strong> still feeds the <strong>class I</strong> pathway.</li>
+      <li>A DC that is <strong>not infected</strong> but activates CD8⁺ T cells is using <strong>cross-presentation</strong>.</li>
+      <li><strong>TAP deficiency</strong> affects class I only; class II is intact.</li>
+      <li>Class II molecules without a higher-affinity peptide are <strong>degraded</strong>, not sent to the surface with CLIP.</li>
+      <li>Cross-presentation is described for <strong>dendritic cells</strong>, not for ordinary infected cells.</li>
+    </ul>
+  </aside>
+  <aside class="lb-box lb-watch">
+    <span class="lb-box-title">Watch out</span>
+    <p>The lecture lists <strong>HLA-DM</strong> among the class II gene products, next to DP, DQ and DR. The book treats DM (and DO) as class II-like proteins that act in peptide loading. Use HLA-DM as the CLIP exchanger.</p>
+    <p>The lecture ties TAP deficiency to recurrent viral infections. The book notes that TAP-deficient patients mainly have necrotising skin lesions and bacterial respiratory infections, not viral ones (Abbas, immunodeficiency chapter). For the exam, remember the mechanism: low class I and weak CD8⁺ responses.</p>
+  </aside>
+</section>
+
+<section class="lb-card" id="terms" aria-labelledby="terms-title">
+  <h2 id="terms-title">Key terms</h2>
+  <p class="lb-terms"><strong>APC</strong>: antigen-presenting cell · <strong>MHC / HLA</strong>: molecules that display peptides to T cells · <strong>Co-stimulator</strong>: APC membrane molecule giving signal 2 · <strong>CTL</strong>: cytotoxic CD8⁺ T lymphocyte · <strong>β2-microglobulin</strong>: stabilising chain of class I · <strong>Proteasome</strong>: cytosolic protein-degrading complex · <strong>TAP</strong>: ER peptide transporter · <strong>Tapasin</strong>: links TAP to empty class I · <strong>Invariant chain (Ii)</strong>: blocks the class II cleft · <strong>CLIP</strong>: 24-amino-acid Ii remnant · <strong>HLA-DM</strong>: CLIP-to-peptide exchanger · <strong>Cathepsins</strong>: lysosomal proteases · <strong>Phagolysosome</strong>: phagosome fused with lysosome · <strong>Cross-presentation</strong>: ingested antigen shown on class I · <strong>Cross-priming</strong>: activation of naive CD8⁺ T cells by this route · <strong>MHC restriction</strong>: T cell recognises antigen only with the right MHC · <strong>Endogenous antigen</strong>: made inside the cell · <strong>Exogenous antigen</strong>: taken up from outside.</p>
+</section>
+
+<details class="lb-slidemap"><summary>Slide coverage</summary>
+  <ul>
+    <li data-slides="2-4">T cells, APCs and signals</li>
+    <li data-slides="5-7">Dendritic cells and other APCs</li>
+    <li data-slides="8-10">The MHC and its molecules</li>
+    <li data-slides="11-17">Class I pathway</li>
+    <li data-slides="18-24">Class II pathway</li>
+    <li data-slides="25-27">Cross-presentation</li>
+    <li data-slides="28-29">Which T cell responds</li>
+    <li data-slides="30-37">Worked cases</li>
+  </ul>
+</details>
+</article>

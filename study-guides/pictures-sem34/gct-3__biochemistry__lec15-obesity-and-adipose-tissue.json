@@ -1,0 +1,6 @@
+{
+ "depots": [["sem34/gct-3/biochemistry/lec15/apple-pear.jpg", "Two body shapes. Apple (upper body) obesity: fat in the trunk, waist-to-hip ratio above the cut-off, high metabolic risk. Pear (lower body) obesity: fat on the hips and thighs, much lower risk.", "Lecture slide 7"]],
+ "regulation": [["sem34/gct-3/biochemistry/lec15/appetite-signals.jpg", "Signals that control appetite. Leptin (fat), insulin (pancreas), CCK (small intestine) and PYY (large intestine) reach the hypothalamus and reduce hunger. Ghrelin (stomach, black line) increases hunger.", "Guyton and Hall, Figure 72-1"]],
+ "endocrine": [["sem34/gct-3/biochemistry/lec15/adipokines.jpg", "Adipose tissue as an endocrine organ. It releases many adipokines (for example leptin, adiponectin, IL-6, TNF-alpha) and other proteins that act on appetite, metabolism, inflammation and blood vessels.", "Lecture slide 14"]],
+ "nafld": [["sem34/gct-3/biochemistry/lec15/nafld-stages.jpg", "Progression of fatty liver disease: a normal liver, NASH (fat accumulation, inflammation, cell damage and fibrosis), and cirrhosis with a scarred liver and possible cancer.", "Lecture slide 31"]]
+}

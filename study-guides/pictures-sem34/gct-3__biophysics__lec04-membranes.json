@@ -1,0 +1,10 @@
+{
+ "lipids": [["sem34/gct-3/biophysics/lec04/phosphatidylcholine.jpg", "Phosphatidylcholine, the most common membrane phospholipid. The polar head (choline, phosphate, glycerol) is hydrophilic. The two hydrocarbon tails are hydrophobic, and one tail has a double bond that bends it.", "Lecture slide 7 (Molecular Biology of the Cell)"]],
+ "fluidity": [["sem34/gct-3/biophysics/lec04/saturated-vs-mixed.jpg", "Saturated tails are straight and pack tightly, so the bilayer is less fluid. A double bond kinks an unsaturated tail, which leaves gaps and makes the bilayer more fluid.", "Lecture slide 11"]],
+ "assembly": [
+  ["sem34/gct-3/biophysics/lec04/lipid-motion.jpg", "Movements of membrane lipids: sideways diffusion in the plane, rotation around the long axis, and flip-flop from one layer to the other (the slow one).", "Lecture slide 13"],
+  ["sem34/gct-3/biophysics/lec04/bilayer-liposome.jpg", "Two-chain phospholipids form a flat lipid bilayer, or close up into a liposome: a bilayer vesicle with water inside.", "Lecture slide 15"]
+ ],
+ "phases": [["sem34/gct-3/biophysics/lec04/lipid-phases.jpg", "Bilayer phases. Lc/Lb: ordered crystalline or gel phase. Lb': gel with tilted chains. Pb': ripple phase, partly melted. La: fluid phase with disordered chains.", "Lecture slide 16"]],
+ "proteins": [["sem34/gct-3/biophysics/lec04/membrane-proteins.jpg", "Top: functions of membrane proteins (transporters, anchors, receptors, enzymes). Bottom: the ways proteins attach to the bilayer: transmembrane, monolayer-associated, lipid-linked and protein-attached.", "Lecture slide 33"]]
+}

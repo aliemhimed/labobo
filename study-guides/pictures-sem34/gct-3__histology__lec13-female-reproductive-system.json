@@ -1,0 +1,8 @@
+{
+ "ovary": [["sem34/gct-3/histology/lec13/ovary-section.jpg", "A section of the ovary. Look at the outer cortex with follicles in order of growth (primordial, primary, secondary, Graafian), the corpus luteum and corpus albicans, and the inner medulla with large blood vessels. The tunica albuginea lies under the surface epithelium.", "Lecture slide 6"]],
+ "follicles": [
+  ["sem34/gct-3/histology/lec13/primary-follicle.jpg", "Early primary follicle. A single layer of cuboidal follicle cells (FC) surrounds the oocyte, and the zona pellucida is starting to form between them. Stromal cells lie outside.", "Lecture slide 10 (Junqueira, Figure 23-4)"],
+  ["sem34/gct-3/histology/lec13/late-primary-follicle.jpg", "Late primary follicle. Many layers of granulosa cells surround the oocyte and the zona pellucida. The outer layer rests on the basal lamina, and the theca folliculi lies outside it.", "Lecture slide 13 (Junqueira, Figure 23-5)"]
+ ],
+ "tube": [["sem34/gct-3/histology/lec13/tube-uterus-anatomy.jpg", "The uterine tube and uterus. From the ovary the tube has the infundibulum with fimbriae, the ampulla, the isthmus and the uterine part. The uterine wall has endometrium, myometrium and perimetrium, and the cervix opens into the vagina.", "Lecture slide 4"]]
+}

@@ -1,0 +1,8 @@
+{
+ "devices": [["sem34/clinical-4/clinical-skills/lec16/iud-types.jpg", "Three intrauterine devices. A is the copper T (ParaGard, TCu-380A). B is the levonorgestrel system (Mirena). C is the Lippes loop, used in some countries but not in the United States.", "Lecture slide 2 (Speroff, Figure 24-6)"]],
+ "moa": [["sem34/clinical-4/clinical-skills/lec16/mechanism.jpg", "How an IUD works inside the uterus: it thins the lining of the uterus, thickens the cervical mucus and stops sperm moving up toward the fallopian tubes.", "Lecture slide 3"]],
+ "proc": [
+  ["sem34/clinical-4/clinical-skills/lec16/insert-tube.jpg", "The loaded inserter tube is passed through the cervix into the uterine cavity. Insertion stops when the blue flange touches the cervix.", "Lecture slide 12"],
+  ["sem34/clinical-4/clinical-skills/lec16/strings.jpg", "The last step: the T is open at the top of the uterus and the inserter is being withdrawn. Only the strings are left coming out of the cervix, about 3 cm beyond the os.", "Lecture slide 15"]
+ ]
+}

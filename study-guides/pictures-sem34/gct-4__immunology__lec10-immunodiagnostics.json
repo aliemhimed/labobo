@@ -1,0 +1,5 @@
+{
+ "assays": [["sem34/gct-4/immunology/lec10/sandwich-elisa.jpg", "Sandwich ELISA or RIA. 1: capture antibody on the well. 2: add antigen. 3: wash. 4: add a labelled second antibody that binds a different epitope. 5: wash and measure. 6: more antigen means more bound label, which gives the standard curve.", "Abbas, Figure A.1"]],
+ "proteins": [["sem34/gct-4/immunology/lec10/immunoprecipitation.jpg", "A: immunoprecipitation. An antibody binds the antigen of interest in a mixture, the complex is collected and washed, then the antigen is released. B: affinity chromatography uses the same idea with antibody fixed to beads in a column, so unbound antigens wash away and pure antigen X is eluted.", "Abbas, Figure A.2"]],
+ "cells": [["sem34/gct-4/immunology/lec10/flow-cytometry.jpg", "Flow cytometry and cell sorting. Cells stained with fluorescent antibodies pass the laser one by one. Detectors read scatter and fluorescence, and the plot shows four groups: double negative, Fluor 1 positive, Fluor 2 positive and double positive. A sorter can deflect each group into its own tube.", "Abbas, Figure A.4"]]
+}

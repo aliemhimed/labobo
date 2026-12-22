@@ -1,0 +1,52 @@
+{
+ "loci": [
+  [
+   "h9mqsllg1Cs",
+   "Armando Hasudungan",
+   "Immunology - Antibody Somatic (VDJ) Recombination I",
+   "1:18",
+   "end",
+   "heavy and light chain gene rearrangement and V(D)J recombination"
+  ]
+ ],
+ "diversity": [
+  [
+   "1JpzY1oEDsw",
+   "Professor Dave Explains",
+   "T and B Cell Development: V(D)J Recombination",
+   "0:00",
+   "end",
+   "how V(D)J recombination makes receptor diversity"
+  ]
+ ],
+ "bcell": [
+  [
+   "1JpzY1oEDsw",
+   "Professor Dave Explains",
+   "T and B Cell Development: V(D)J Recombination",
+   "0:00",
+   "end",
+   "how B and T cells develop and rearrange their genes"
+  ]
+ ],
+ "tcell": [
+  [
+   "JeV-HuPq7CI",
+   "Ninja Nerd",
+   "Immunology | T- Cell Development",
+   "0:00",
+   "5:11",
+   "T-cell development and the thymus"
+  ]
+ ],
+ "selection": [
+  [
+   "JeV-HuPq7CI",
+   "Ninja Nerd",
+   "Immunology | T- Cell Development",
+   "5:11",
+   "14:42",
+   "positive and negative selection"
+  ]
+ ]
+}

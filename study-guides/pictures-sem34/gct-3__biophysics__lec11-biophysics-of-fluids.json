@@ -1,0 +1,6 @@
+{
+ "static": [["sem34/gct-3/biophysics/lec11/blood-pressure-posture.jpg", "Blood pressure and gravity. Lying down, the pressure is about the same everywhere and holds a blood column of 129 cm. Standing, the pressure is higher in the feet (259 cm column) and lower in the head (79 cm) because of the weight of the blood column.", "Davidovits, Figure 8.5"]],
+ "bernoulli": [["sem34/gct-3/biophysics/lec11/pipe-two-segments.jpg", "A pipe with a wide part (segment 1, area A1) and a narrow part (segment 2, area A2). The same volume per second must pass both, so the speed v2 is higher in the narrow part. By Bernoulli's equation the pressure there is lower.", "Davidovits, Figure 8.1"]],
+ "poiseuille": [["sem34/gct-3/biophysics/lec11/laminar-flow.jpg", "Laminar flow in a tube. The arrows show the speed of the fluid: fastest at the centre and zero at the wall, because of viscous friction. This parabola-shaped profile is the case Poiseuille's law describes.", "Davidovits, Figure 8.2"]],
+ "turbulence": [["sem34/gct-3/biophysics/lec11/turbulent-flow.jpg", "Turbulent flow. Above the critical speed (Reynolds number above about 3000) the smooth layers break up into eddies and whirls. Friction is larger, so it is harder to push the fluid through the tube.", "Davidovits, Figure 8.3"]]
+}

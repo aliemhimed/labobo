@@ -1,0 +1,7 @@
+{
+ "subsets": [["sem34/gct-3/immunology/lec11/th-subsets.jpg", "A naive Th0 cell becomes Th1, Th2 or Th17 depending on the infection and the cytokine present. Each subset has its own transcription factor (T-bet, GATA3, RORγt) and its own cytokines.", "Lecture slide 6"]],
+ "th1": [["sem34/gct-3/immunology/lec11/th1-macrophage.jpg", "A Th1 cell recognises the ingested microbe on the macrophage. CD40L binds CD40 and the Th1 cell releases IFN-γ. The activated macrophage kills the bacteria and makes TNF, IL-1 and IL-12.", "Lecture slide 10"]],
+ "ctl": [["sem34/gct-3/immunology/lec11/ctl-killing.jpg", "The CD8+ CTL binds the target cell (TCR, CD8, LFA-1 with ICAM-1). It releases perforin and granzymes. Perforin helps granzymes enter the cell, and granzymes start apoptosis.", "Lecture slide 23"]],
+ "nk": [["sem34/gct-3/immunology/lec11/nk-kir-kar.jpg", "Top: a normal cell shows HLA-E, KIR is engaged and the NK cell does not kill. Bottom: a virus-infected cell has lost HLA-E and shows a stress molecule, so KAR wins and the NK cell kills.", "Lecture slide 28 (Figure I-4-14)"]],
+ "adcc": [["sem34/gct-3/immunology/lec11/adcc.jpg", "IgG binds the tumour antigen with its Fab. The NK cell binds the IgG Fc tail through CD16 and releases perforins and granzymes, and the target cell dies by apoptosis.", "Lecture slide 31"]]
+}

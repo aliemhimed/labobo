@@ -55,9 +55,12 @@ const DECK_LOOK = {
   'body-systems-2': { glyph: '🫀', fill: 'mint', topics: ['Anatomy', 'Physiology', 'Medical Imaging'] },
   'clinical-2': { glyph: '💉', fill: 'coral', topics: ['Clinical procedures', 'Communication', 'Professional practice'] },
   'scientific-reasoning': { glyph: '🔬', fill: 'violet', topics: ['Health research process'] },
-  'gct-3': { glyph: '🧪', fill: 'orange', topics: ['Biochemistry', 'Immunology', 'Biophysics'] },
+  'gct-3': { glyph: '🧪', fill: 'orange', topics: ['Biochemistry', 'Immunology', 'Biophysics', 'Histology'] },
+  'body-systems-3': { glyph: '🫀', fill: 'mint', topics: ['Anatomy', 'Physiology', 'Medical Imaging'] },
+  'clinical-3': { glyph: '💉', fill: 'coral', topics: ['Cardiac examination', 'ECG', 'Airway management', 'Oxygen therapy'] },
   'gct-4': { glyph: '🦠', fill: 'violet', topics: ['Immunology', 'Microbiology'] },
   'body-systems-4': { glyph: '🫀', fill: 'mint', topics: ['Anatomy', 'Physiology', 'Medical Imaging'] },
+  'clinical-4': { glyph: '💉', fill: 'coral', topics: ['Feeding tubes', 'Urinary procedures', 'Gynaecological exam', 'Obstetric exam'] },
   'history-of-medicine': { glyph: '📜', fill: 'orange', topics: ['Prehistoric', 'Mesopotamia', 'Egypt', 'India', 'China', 'Greece'] },
 };
 const FALLBACK_FILLS = ['blue', 'mint', 'orange', 'violet', 'coral', 'yellow'];

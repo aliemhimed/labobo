@@ -1,0 +1,18 @@
+{
+ "structure": [
+  ["O1TetEto1Is","Osmosis from Elsevier","Viral Structure and Functions","0:00","5:29","what a virus is, capsids, envelopes and capsid symmetry"],
+  ["s8jhJXgC-bk","Armando Hasudungan","Microbiology - Viruses (Structure, Types and Bacteriophage Replication)","0:13","4:10","virus structure and how viruses are classified"]],
+ "replication": [["O1TetEto1Is","Osmosis from Elsevier","Viral Structure and Functions","4:07","end","viral genomes and the steps of replication"]],
+ "influenza": [
+  ["_otI7IrrHLo","Ninja Nerd","Influenza | Clinical Medicine","1:16","22:40","the influenza virus, HA and NA, antigenic drift and shift"],
+  ["_otI7IrrHLo","Ninja Nerd","Influenza | Clinical Medicine","38:16","78:19","pathophysiology, classic findings and complications such as Reye syndrome"]],
+ "paramyxo": [["UgP5EFvwcjk","Maureen Richards","Paramyxoviruses: RSV, Parainfluenza, Measles, and Mumps","0:00","end","RSV, parainfluenza and croup, measles and mumps"]],
+ "hepatitis": [
+  ["B0pFnLbo6eM","Ninja Nerd","Hepatitis | Diagnosis of Viral Hepatitis","0:00","20:31","hepatitis B antigens, antibodies, the window period and chronic infection"],
+  ["B0pFnLbo6eM","Ninja Nerd","Hepatitis | Diagnosis of Viral Hepatitis","20:31","end","diagnosing hepatitis C, D, A and E"]],
+ "hiv": [
+  ["yrUTuZFAi2k","Ninja Nerd","HIV/AIDS | Clinical Medicine","1:09","48:07","HIV-1 and HIV-2, structure, enzymes, genes, transmission and life cycle"],
+  ["yrUTuZFAi2k","Ninja Nerd","HIV/AIDS | Clinical Medicine","48:07","90:25","acute and chronic HIV, AIDS, opportunistic infections and testing"]],
+ "herpes": [["eHFN0exMetw","Medicosis Perfectionalis","Virology - DNA Viruses - HSV, VZV, EBV, CMV, Mononucleosis","9:47","22:05","HSV, VZV, EBV with mononucleosis, and CMV"]],
+ "prions": [["DNVy4tdExm0","Dirty Medicine","Creutzfeldt-Jakob Disease (CJD)","0:00","end","how prions cause disease, and the features and diagnosis of CJD"]]
+}

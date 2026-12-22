@@ -1,0 +1,8 @@
+{
+ "humoral": [["sem34/gct-3/immunology/lec10/effector-functions.jpg", "What antibodies do: neutralise microbes and toxins, opsonise them for phagocytes, drive killing by NK cells (ADCC), and activate complement (inflammation, phagocytosis with C3b, lysis).", "Lecture slide 8 (Abbas, Figure 13.1)"]],
+ "ig": [["sem34/gct-3/immunology/lec10/ig-structure.jpg", "An immunoglobulin: the Fab arms hold the variable regions (VH, VL) with the hypervariable regions that bind antigen, and the Fc stem is made of heavy-chain constant domains. The joint (hinge) region links the two parts.", "Lecture slide 5"]],
+ "switching": [["sem34/gct-3/immunology/lec10/class-switching.jpg", "Both panels use CD40L on a helper T cell binding CD40. Top: a Th1 cell activates a macrophage. Bottom: a Th2 cell, with cytokines, makes a B cell switch class (to IgG, IgA or IgE) and become a plasma cell or memory B cell.", "Lecture slide 13"]],
+ "igm": [["sem34/gct-3/immunology/lec10/igm-avidity.jpg", "Affinity is the strength of one binding site (IgG, left). Avidity is the combined strength of all sites; pentameric IgM can bind with many arms, so its avidity is the highest.", "Lecture slide 11"]],
+ "igg": [["sem34/gct-3/immunology/lec10/igg-opsonization.jpg", "IgG as an opsonin: IgG coats the microbe, the Fc part binds Fc receptors on a phagocyte, signals activate the phagocyte, and it ingests and kills the microbe.", "Lecture slide 16 (Abbas, Figure 13.4)"]],
+ "iga": [["sem34/gct-3/immunology/lec10/secretory-iga.jpg", "How secretory IgA reaches the mucosa: a plasma cell makes dimeric IgA joined by a J chain, it binds the poly-Ig receptor, crosses the epithelial cell, and is released with the secretory component.", "Lecture slide 25 (Figure I-7-5)"]]
+}

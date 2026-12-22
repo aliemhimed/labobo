@@ -1,0 +1,134 @@
+{
+ "techniques": [
+  [
+   "6V-aAFVfiJk",
+   "Dr. Sam's Imaging Library",
+   "Uterus & Ovaries Ultrasound Probe Positioning | Transducer Placement | Gynecological USG Scanning",
+   "0:00",
+   "end",
+   "how the ultrasound probe is placed to scan the uterus and ovaries"
+  ]
+ ],
+ "normal": [
+  [
+   "bvzfz63tNag",
+   "Dr. Sam's Imaging Library",
+   "Annotated Gynaecological Ultrasound Anatomy | Labelled Female Pelvic Images | Uterus & Ovary USG",
+   "0:00",
+   "end",
+   "normal uterus and ovary on transabdominal and transvaginal ultrasound"
+  ],
+  [
+   "sD-aFMQxT08",
+   "Radiology Education by Joseph W. Owen, MD",
+   "Gynecologic Radiology Anatomy",
+   "0:17",
+   "3:07",
+   "normal uterus layers on CT and MRI"
+  ]
+ ],
+ "anomalies": [
+  [
+   "uWZgQ8rR9_A",
+   "Dr. Sam's Imaging Library",
+   "Congenital Uterine Abnormalities Ultrasound Normal Vs Abnormal Image Appearances | Uterus USG Scan",
+   "0:08",
+   "end",
+   "didelphys, bicornuate, unicornuate, septate and arcuate uterus on ultrasound"
+  ],
+  [
+   "c-7hJ7tnC0c",
+   "Alaa Elsayed  , M.D.",
+   "Mullerian anomalies - an overview",
+   "2:27",
+   "end",
+   "Müllerian duct anomalies: agenesis, unicornuate, didelphys, bicornuate and septate uterus"
+  ]
+ ],
+ "benign": [
+  [
+   "KLIV1LAcuC0",
+   "Dr. Sam's Imaging Library",
+   "Uterus MRI Normal Vs Abnormal Images | Uterine & Cervix Pathologies | Cancer Staging | Gynecology",
+   "2:14",
+   "21:50",
+   "fibroids, their degeneration, and adenomyosis on MRI"
+  ],
+  [
+   "tWSRdLZj-6o",
+   "Dr. Sam's Imaging Library",
+   "Uterus Ultrasound Normal Vs Abnormal Image Appearances #2 | Gynaecological Uterine Pathologies USG",
+   "12:10",
+   "end",
+   "fibroids and adenomyosis on ultrasound"
+  ]
+ ],
+ "endometrial": [
+  [
+   "KLIV1LAcuC0",
+   "Dr. Sam's Imaging Library",
+   "Uterus MRI Normal Vs Abnormal Images | Uterine & Cervix Pathologies | Cancer Staging | Gynecology",
+   "31:33",
+   "end",
+   "endometrial carcinoma on MRI"
+  ]
+ ],
+ "cervix": [
+  [
+   "KLIV1LAcuC0",
+   "Dr. Sam's Imaging Library",
+   "Uterus MRI Normal Vs Abnormal Images | Uterine & Cervix Pathologies | Cancer Staging | Gynecology",
+   "26:14",
+   "31:33",
+   "cervical carcinoma on MRI and staging"
+  ]
+ ],
+ "ovarian-benign": [
+  [
+   "e3CBCdGGcRA",
+   "Dr. Sam's Imaging Library",
+   "Ovary Ultrasound Normal Vs Abnormal | Polycystic Ovary, Endometrioma, Torsion, Tumors & Other Cases",
+   "5:12",
+   "9:31",
+   "serous and mucinous cystadenoma, dermoid cyst, fibroma and thecoma"
+  ]
+ ],
+ "cysts": [
+  [
+   "e3CBCdGGcRA",
+   "Dr. Sam's Imaging Library",
+   "Ovary Ultrasound Normal Vs Abnormal | Polycystic Ovary, Endometrioma, Torsion, Tumors & Other Cases",
+   "0:00",
+   "5:12",
+   "follicular, corpus luteum, haemorrhagic and theca lutein cysts"
+  ],
+  [
+   "pYxEQSDsROw",
+   "Gynaecology Ultrasound",
+   "FIBROIDS AND ADENOMYOSIS",
+   "16:52",
+   "19:13",
+   "endometriosis on ultrasound"
+  ]
+ ],
+ "ovarian-ca": [
+  [
+   "Otf7OlBpZ70",
+   "InTheKnowMedicalImaging",
+   "Ovarian Cyst vs Cancer: Ultrasound, MRI & CT Findings Explained | O-RADS Imaging",
+   "0:00",
+   "end",
+   "how to tell a benign ovarian cyst from cancer on imaging"
+  ]
+ ],
+ "infection": [
+  [
+   "nnpASPO3WxQ",
+   "Radquarters",
+   "Imaging of Pelvic Inflammatory Disease, Part I",
+   "0:58",
+   "7:08",
+   "causes of pelvic inflammatory disease and its early and late imaging findings"
+  ]
+ ]
+}

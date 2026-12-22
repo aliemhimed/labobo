@@ -1,0 +1,68 @@
+{
+ "lineages": [
+  [
+   "4cpzrcp5M7Q",
+   "Armando Hasudungan",
+   "Immunology Map - Immune Cells",
+   "0:59",
+   "4:17",
+   "stem cells and blood cell lines in the bone marrow"
+  ]
+ ],
+ "thymus": [
+  [
+   "JeV-HuPq7CI",
+   "Ninja Nerd",
+   "Immunology | T- Cell Development",
+   "1:02",
+   "5:11",
+   "structure of the thymus"
+  ]
+ ],
+ "phagocytes": [
+  [
+   "9r0xzlpNjTw",
+   "Zero To Finals",
+   "Understanding the Cells of the Immune System",
+   "3:38",
+   "6:14",
+   "macrophages and neutrophils"
+  ]
+ ],
+ "granulocytes": [
+  [
+   "9r0xzlpNjTw",
+   "Zero To Finals",
+   "Understanding the Cells of the Immune System",
+   "6:14",
+   "8:21",
+   "eosinophils, mast cells and basophils"
+  ],
+  [
+   "9r0xzlpNjTw",
+   "Zero To Finals",
+   "Understanding the Cells of the Immune System",
+   "13:31",
+   "14:46",
+   "dendritic cells"
+  ]
+ ],
+ "lymphocytes": [
+  [
+   "9r0xzlpNjTw",
+   "Zero To Finals",
+   "Understanding the Cells of the Immune System",
+   "8:21",
+   "12:22",
+   "B and T lymphocytes"
+  ],
+  [
+   "9r0xzlpNjTw",
+   "Zero To Finals",
+   "Understanding the Cells of the Immune System",
+   "12:22",
+   "13:31",
+   "natural killer cells"
+  ]
+ ]
+}

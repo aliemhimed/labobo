@@ -59,7 +59,13 @@ const ALLOWED_TABLES = [
   'gct3_biochemistry',
   'gct3_immunology',
   'gct3_biophysics',
+  'gct3_histology',
+  'bs3_anatomy',
+  'bs3_physiology',
+  'bs3_imaging',
+  'clinical_skills_3',
   // Semester 4
+  'clinical_skills_4',
   'gct4_immunology',
   'gct4_microbiology',
   'bs4_anatomy',
@@ -84,7 +90,7 @@ const PAGE_SIZE = 1000;
 
 const BASE_COLS = 'id,ord,topic,q,options,answer,explanation,image,images,option_notes';
 // Only the clinical skills banks have a display_topic column; asking for it elsewhere 400s.
-const TABLES_WITH_DISPLAY_TOPIC = ['clinical_skills', 'clinical_skills_2'];
+const TABLES_WITH_DISPLAY_TOPIC = ['clinical_skills', 'clinical_skills_2', 'clinical_skills_3', 'clinical_skills_4'];
 
 function selectFor(table) {
   return TABLES_WITH_DISPLAY_TOPIC.includes(table) ? `${BASE_COLS},display_topic` : BASE_COLS;

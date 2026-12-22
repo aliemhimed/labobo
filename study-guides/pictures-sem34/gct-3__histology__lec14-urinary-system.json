@@ -1,0 +1,10 @@
+{
+ "nephron": [["sem34/gct-3/histology/lec14/nephron-parts.jpg", "One nephron drawn as a tube. The renal corpuscle sits in the cortex, followed by the proximal convoluted tubule, the nephron loop (loop of Henle) going down, and the distal convoluted tubule, which returns to touch the corpuscle. The collecting duct receives the filtrate.", "Lecture slide 16"]],
+ "corpuscle": [
+  ["sem34/gct-3/histology/lec14/renal-corpuscle.jpg", "The renal corpuscle. The drawing shows the glomerulus inside the capsule, with the capsular space, the parietal layer, podocytes with pedicels, and the vascular and tubular poles. The micrograph shows the glomerulus (G), the capsular space (CS), the parietal layer (PL) and the macula densa (MD).", "Lecture slide 8"],
+  ["sem34/gct-3/histology/lec14/filtration-barrier.jpg", "The glomerular filter. Blood cells and large proteins stay in the blood. Water, glucose, amino acids, ions and urea pass through the fenestrated endothelium, the basement membrane and the slits between pedicels into the filtrate.", "Lecture slide 10"]
+ ],
+ "tubules": [["sem34/gct-3/histology/lec14/pct-dct.jpg", "The renal cortex (H&E) with a renal corpuscle (RC), proximal tubules (PCT) and distal tubules (DCT). In the drawing below, the proximal cells have tall microvilli (brush border) and many mitochondria, while the distal cells have short, sparse microvilli.", "Lecture slide 16"]],
+ "jga": [["sem34/gct-3/histology/lec14/jga-micrograph.jpg", "The juxtaglomerular apparatus at the vascular pole. The macula densa (MD) of the distal tubule (D) touches the afferent arteriole (AA), whose wall holds the juxtaglomerular cells (JG). L marks lacis cells and EA the efferent arteriole; G is the glomerulus.", "Lecture slide 19"]],
+ "passages": [["sem34/gct-3/histology/lec14/bladder-wall.jpg", "The bladder wall and urothelium. Part a shows the layers: urothelium (U), lamina propria (LP), submucosa (S), three layers of smooth muscle (IL, ML, OL) and adventitia (A). The urothelium is thick with bulbous umbrella cells in an empty bladder (b) and thin with flat cells in a full bladder (c).", "Lecture slide 25 (Junqueira, Figure 19-17)"]]
+}

@@ -1,0 +1,30 @@
+{
+ "multiplier": [
+  [
+   "sem34/body-systems-4/physiology/lec13/countercurrent-multiplier.jpg",
+   "The countercurrent multiplier in 7 steps. The thick ascending limb pumps out solute (single effect of 200 mOsm/L), water leaves the descending limb, and repeating the steps builds up 1200 mOsm/L at the tip of the loop.",
+   "Guyton and Hall, Figure 29-4"
+  ]
+ ],
+ "concentrated": [
+  [
+   "sem34/body-systems-4/physiology/lec13/concentrated-urine.jpg",
+   "Concentrated urine when ADH is high. Fluid leaves the loop of Henle dilute (100), then water is reabsorbed in the distal tubule and collecting duct until the urine matches the medulla (1200 mOsm/L). Urea leaves the medullary collecting duct.",
+   "Guyton and Hall, Figure 29-5"
+  ]
+ ],
+ "vasa": [
+  [
+   "sem34/body-systems-4/physiology/lec13/vasa-recta.jpg",
+   "Countercurrent exchange in the vasa recta. Blood going down gains solute and loses water, and blood coming up does the opposite, so the medullary gradient is kept and not washed out.",
+   "Guyton and Hall, Figure 29-7"
+  ]
+ ],
+ "segments": [
+  [
+   "sem34/body-systems-4/physiology/lec13/osmolarity-along-nephron.jpg",
+   "Osmolarity of the tubular fluid along the nephron with high ADH. It is 300 in the proximal tubule, rises in the loop, is dilute at the end of the loop, and then ADH raises it to about 1200 in the urine.",
+   "Guyton and Hall, Figure 29-8"
+  ]
+ ]
+}

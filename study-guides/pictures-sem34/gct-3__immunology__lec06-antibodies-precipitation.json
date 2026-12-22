@@ -1,0 +1,6 @@
+{
+ "structure": [["sem34/gct-3/immunology/lec06/antibody-structure.jpg", "A Y-shaped antibody. The Fab arms (variable regions in purple, with the hypervariable loops marked) bind antigen; the Fc stem is made of heavy-chain constant regions and does the effector work. Disulfide bridges hold the chains together.", "Lecture slide 10"]],
+ "isotypes": [["sem34/gct-3/immunology/lec06/isotypes.jpg", "The five isotypes: IgG, IgD and IgE are monomers, secretory IgA is a dimer joined by a J chain, and IgM is a pentamer with a J chain. Light chains are pink and heavy chains are blue.", "Lecture slide 14"]],
+ "binding": [["sem34/gct-3/immunology/lec06/affinity-avidity.jpg", "Top: affinity is the strength of one binding site on one epitope. Bottom: avidity is the combined strength of all sites; pentameric IgM can bind with many arms at once, so its avidity is high.", "Lecture slide 21"]],
+ "precipitation": [["sem34/gct-3/immunology/lec06/zones.jpg", "Precipitate against antibody added: it is largest in the equivalence zone, where no free antigen or antibody is left. Too much antigen or too much antibody gives small complexes and less precipitate.", "Lecture slide 33 (Figure I-9-5)"]]
+}

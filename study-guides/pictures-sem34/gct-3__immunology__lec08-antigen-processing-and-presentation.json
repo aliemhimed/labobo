@@ -1,0 +1,7 @@
+{
+ "apcs": [["sem34/gct-3/immunology/lec08/dc-migration.jpg", "A dendritic cell in the skin captures antigen and is activated, then migrates through the lymphatics to the T cell zone of a lymph node, where it presents the antigen to a naive T cell.", "Lecture slide 5"]],
+ "mhc": [["sem34/gct-3/immunology/lec08/mhc-structure.jpg", "MHC class I has one heavy alpha chain (alpha1 to alpha3) plus beta-2 microglobulin; MHC class II has one alpha and one beta chain. In both, the peptide-binding site is at the top, away from the membrane.", "Lecture slide 10"]],
+ "class1": [["sem34/gct-3/immunology/lec08/class-i-pathway.jpg", "The class I pathway: the proteasome cuts cytosolic proteins into peptides, TAP carries them into the ER, and tapasin helps load them onto class I with beta-2 microglobulin. The complex goes through the Golgi to the surface for killer (CD8) T cells.", "Lecture slide 14"]],
+ "class2": [["sem34/gct-3/immunology/lec08/class-ii-pathway.jpg", "The class II pathway: class II is made in the ER with the invariant chain (Ii), which blocks its groove. In the acidic endosome Ii is cut to CLIP, HLA-DM swaps CLIP for the peptide, and the complex goes to the surface for CD4 T cells.", "Lecture slide 21 (Abbas, Figure 6.15)"]],
+ "cross": [["sem34/gct-3/immunology/lec08/cross-presentation.jpg", "Cross-presentation: a dendritic cell ingests a virally infected cell and shows its viral antigen on class I MHC, together with a costimulator, to a naive CD8 T cell.", "Lecture slide 27"]]
+}

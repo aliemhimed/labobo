@@ -1,0 +1,8 @@
+{
+ "landmarks": [
+  ["sem34/clinical-3/clinical-skills/lec12/anterior-landmarks.jpg", "The front of the chest with the lung lobes. The right lung has upper, middle and lower lobes and the left lung has upper and lower lobes only. Note the angle of Louis, the suprasternal notch, the trachea and the midclavicular line.", "Lecture slide 18"],
+  ["sem34/clinical-3/clinical-skills/lec12/posterior-landmarks.jpg", "The back of the chest. Use the spinal processes and the vertebral line as a guide, and the scapular line to the side. At the back the lower lobes cover most of the lung, and the upper lobes are small and lie near the top.", "Lecture slide 19"]
+ ],
+ "sites": [["sem34/clinical-3/clinical-skills/lec12/listening-pattern.jpg", "The ladder pattern for listening. On the front and on the back, move the stethoscope from side to side and down, so you compare the left and right at each level.", "Lecture slide 17"]],
+ "normal": [["sem34/clinical-3/clinical-skills/lec12/normal-sound-zones.jpg", "Where normal breath sounds are heard. Bronchial sounds (purple) are over the trachea, bronchovesicular sounds (blue) are over the main bronchi, and vesicular sounds (red) are over the rest of the lungs.", "Lecture slide 24"]]
+}

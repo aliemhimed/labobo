@@ -1,0 +1,30 @@
+{
+ "damping": [
+  [
+   "sem34/gct-3/biophysics/lec13/damped-oscillation.jpg",
+   "A damped oscillation. The period stays the same, but the amplitude shrinks step by step. The dashed lines (the envelope) show how the amplitude falls with time as energy is lost to friction.",
+   "Newman, Figure 10.2"
+  ]
+ ],
+ "waves": [
+  [
+   "sem34/gct-3/biophysics/lec13/transverse-longitudinal.jpg",
+   "Two types of wave travelling to the left. Top: a transverse wave on a string, where the string moves up and down at right angles to the direction of the wave. Bottom: a longitudinal wave on a spring, where the coils move back and forth along the direction of the wave.",
+   "Newman, Figure 10.8"
+  ]
+ ],
+ "string": [
+  [
+   "sem34/gct-3/biophysics/lec13/wave-wavelength.jpg",
+   "A snapshot of a wave on a string. The wavelength (lambda) is the distance between two neighbouring crests. The amplitude (A) is the largest height of the string above the middle line.",
+   "Newman, Figure 10.10"
+  ]
+ ],
+ "interference": [
+  [
+   "sem34/gct-3/biophysics/lec13/standing-waves.jpg",
+   "Standing waves on a string fixed at both ends: the fundamental (1 loop), the second harmonic (2 loops) and the fourth harmonic (4 loops). The points that never move are the nodes. Each higher harmonic adds one node and has a higher frequency.",
+   "Newman, Figure 10.17"
+  ]
+ ]
+}

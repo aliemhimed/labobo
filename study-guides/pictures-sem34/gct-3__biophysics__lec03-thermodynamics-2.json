@@ -1,0 +1,8 @@
+{
+ "engines": [["sem34/gct-3/biophysics/lec03/heat-engine-pump.jpg", "A heat engine takes heat Qh from the hot reservoir, does work W and gives heat Qc to the cold reservoir, so its efficiency is always less than 1. A heat pump runs the other way: work moves heat from cold to hot.", "Lecture slide 6"]],
+ "entropy": [["sem34/gct-3/biophysics/lec03/order-disorder.jpg", "Order and disorder. The forest and the fallen leaves are random (high entropy). The fruit garden and the leaves arranged into a picture are ordered (low entropy). Disordered arrangements are far more probable.", "Lecture slide 8"]],
+ "biology": [
+  ["sem34/gct-3/biophysics/lec03/atp-coupling.jpg", "Coupled reaction. Making glutamine from glutamic acid needs energy (+3.4 kcal/mol). ATP hydrolysis releases more (-7 kcal/mol), so the two reactions together are favourable.", "Lecture slide 13"],
+  ["sem34/gct-3/biophysics/lec03/helix-coil.jpg", "Heat denaturation: an ordered helix turns into a disordered coil when temperature rises. The coil has higher entropy, so the change is favourable only at high temperature.", "Lecture slide 15"]
+ ]
+}

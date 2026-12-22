@@ -1,0 +1,21 @@
+{
+ "k-renal": [
+  [
+   "sem34/body-systems-4/physiology/lec14/k-handling.jpg",
+   "Where K+ goes along the nephron: 65% is reabsorbed in the proximal tubule and 27% in the loop, only 8% reaches the distal tubule, and about 12% of the filtered K+ is excreted.",
+   "Guyton and Hall, Figure 30-2"
+  ],
+  [
+   "sem34/body-systems-4/physiology/lec14/principal-cell-k.jpg",
+   "K+ secretion by a principal cell. The Na+/K+-ATPase pumps K+ into the cell, and K+ leaves into the lumen through the BK and ROMK channels. Na+ enters through ENaC.",
+   "Guyton and Hall, Figure 30-3"
+  ]
+ ],
+ "feedback": [
+  [
+   "sem34/body-systems-4/physiology/lec14/renal-body-feedback.jpg",
+   "The renal-body fluid feedback loop. Extra fluid raises blood volume, filling pressure, venous return, cardiac output and arterial pressure, and the higher pressure makes the kidney excrete more fluid until intake and output match.",
+   "Guyton and Hall, Figure 30-14"
+  ]
+ ]
+}

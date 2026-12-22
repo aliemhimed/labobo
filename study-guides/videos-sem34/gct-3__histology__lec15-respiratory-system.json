@@ -1,0 +1,118 @@
+{
+ "nose": [
+  [
+   "XQfKyuFQh74",
+   "DaVinci Academy",
+   "Upper Respiratory Tract Histology [Respiratory 1 of 2]",
+   "9:18",
+   "13:18",
+   "the nasal cavity and conchae"
+  ]
+ ],
+ "re": [
+  [
+   "XQfKyuFQh74",
+   "DaVinci Academy",
+   "Upper Respiratory Tract Histology [Respiratory 1 of 2]",
+   "5:19",
+   "9:18",
+   "general respiratory histology and the respiratory epithelium"
+  ]
+ ],
+ "olf": [
+  [
+   "XQfKyuFQh74",
+   "DaVinci Academy",
+   "Upper Respiratory Tract Histology [Respiratory 1 of 2]",
+   "13:18",
+   "16:17",
+   "the olfactory epithelium"
+  ]
+ ],
+ "pharynx": [
+  [
+   "XQfKyuFQh74",
+   "DaVinci Academy",
+   "Upper Respiratory Tract Histology [Respiratory 1 of 2]",
+   "16:17",
+   "29:52",
+   "the pharynx, larynx, epiglottis and vocal folds"
+  ]
+ ],
+ "trachea": [
+  [
+   "uYw0Pktu1o4",
+   "Sam Webster",
+   "Histology of the airway and lungs",
+   "2:36",
+   "17:05",
+   "histology of the trachea"
+  ]
+ ],
+ "bronchi": [
+  [
+   "O6Hf86XxLGc",
+   "Down The Scope Microscopy",
+   "Lung (Respiratory) Histology - Take a Deep Breath, It'll Be Okay",
+   "0:49",
+   "3:32",
+   "the structure of a bronchus"
+  ]
+ ],
+ "bronchioles": [
+  [
+   "O6Hf86XxLGc",
+   "Down The Scope Microscopy",
+   "Lung (Respiratory) Histology - Take a Deep Breath, It'll Be Okay",
+   "3:32",
+   "5:06",
+   "bronchus compared with bronchiole"
+  ],
+  [
+   "uYw0Pktu1o4",
+   "Sam Webster",
+   "Histology of the airway and lungs",
+   "24:35",
+   "30:29",
+   "bronchioles and smooth muscle"
+  ]
+ ],
+ "resp": [
+  [
+   "O6Hf86XxLGc",
+   "Down The Scope Microscopy",
+   "Lung (Respiratory) Histology - Take a Deep Breath, It'll Be Okay",
+   "5:06",
+   "6:12",
+   "terminal and respiratory bronchioles and alveolar ducts"
+  ]
+ ],
+ "cells": [
+  [
+   "O6Hf86XxLGc",
+   "Down The Scope Microscopy",
+   "Lung (Respiratory) Histology - Take a Deep Breath, It'll Be Okay",
+   "6:12",
+   "9:05",
+   "alveolar structure, type I and type II cells"
+  ],
+  [
+   "uYw0Pktu1o4",
+   "Sam Webster",
+   "Histology of the airway and lungs",
+   "30:29",
+   "37:43",
+   "alveoli and gas exchange"
+  ]
+ ],
+ "macro": [
+  [
+   "O6Hf86XxLGc",
+   "Down The Scope Microscopy",
+   "Lung (Respiratory) Histology - Take a Deep Breath, It'll Be Okay",
+   "9:05",
+   "end",
+   "alveolar macrophages"
+  ]
+ ]
+}

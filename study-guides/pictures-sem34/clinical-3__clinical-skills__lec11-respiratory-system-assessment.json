@@ -1,0 +1,8 @@
+{
+ "anatomy": [["sem34/clinical-3/clinical-skills/lec11/chest-landmarks.jpg", "The front of the chest with the lung lobes drawn on it. Find the angle of Louis (where the 2nd rib joins), the suprasternal notch, the trachea, and the vertical lines (midsternal, midclavicular, anterior axillary). The right lung has 3 lobes and the left lung has 2.", "Lecture slide 2"]],
+ "inspection": [["sem34/clinical-3/clinical-skills/lec11/thorax-deformities.jpg", "Chest shapes seen from above (left drawing in each pair) and from the side. A normal chest is wider than it is deep. Barrel chest has a larger front-to-back size. Funnel chest has a pushed-in lower sternum, and pigeon chest has a sternum that sticks out. Flail chest moves inward on inspiration.", "Bates' Guide to Physical Examination, Table 8-5"]],
+ "percussion": [
+  ["sem34/clinical-3/clinical-skills/lec11/percussion-ladder.jpg", "The ladder pattern on the back. Percuss one side, then the same level on the other side, and compare. Go down in steps from 1 to 7 and skip the area over the shoulder blades.", "Bates' Guide to Physical Examination, Figure 8-19"],
+  ["sem34/clinical-3/clinical-skills/lec11/diaphragm-excursion.jpg", "Finding the level of the diaphragm on the back. Percuss downward in steps until the note changes from resonant (lung) to dull (below the diaphragm).", "Bates' Guide to Physical Examination, Figure 8-20"]
+ ]
+}

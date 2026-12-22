@@ -1,0 +1,9 @@
+{
+ "separation": [
+  ["lU8gHrA5QCQ","Professor Dave Explains","Gel Electrophoresis","0:00","end","how an electric field separates molecules by size in a gel"],
+  ["qrUaZWUM9uw","Animated biology With arpan","Gel filtration chromatography in 5 minutes | Size Exclusion Chromatography | Lab Procedure","0:00","end","how size exclusion chromatography lets large molecules come out first"]],
+ "absorption": [["zuUvQN8KXOk","Professor Dave Explains","Spectrophotometry and Beer's Law","1:09","3:41","how absorbance relates to concentration and path length"]],
+ "structure": [["x9etx9Y-Kv8","Chemistry with Dr. Amy Parente","Protein Structure Determination by X Ray and NMR Spectroscopy","0:00","end","how X-ray crystallography and NMR give protein structures"]],
+ "microscopy": [["a0G7iyz4McM","Professor Dave Explains","Electron Microscopy (TEM and SEM)","0:32","6:57","how TEM and SEM work and how they differ"]],
+ "clamps": [["CvfXjGVNbmw","Animated biology With arpan","Patch clamp | Electrophysiology | Patch clamp method | Voltage clamp | whole cell recording","1:40","5:49","the patch clamp setup, making a seal and the recording modes"]]
+}
