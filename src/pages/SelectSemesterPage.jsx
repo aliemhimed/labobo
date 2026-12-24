@@ -1,17 +1,21 @@
 import { useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useSetSemester } from '../hooks/useProfile.js';
+import { SUBJECTS, inSemester } from '../lib/subjects.js';
 
 const SEMESTERS = [
-  { id: '1', label: 'Semester 1', fill: 'blue', tilt: -1.4,
-    desc: 'GCT I, Body Systems, Medical Chemistry, Medical Physics, Clinical & Professional Skills 1, Medicine & Art, History of Medicine' },
-  { id: '2', label: 'Semester 2', fill: 'mint', tilt: 1.3,
-    desc: 'GCT II, Body Systems II, Clinical & Professional Skills 2, Scientific Reasoning, History of Medicine' },
-  { id: '3', label: 'Semester 3', fill: 'orange', tilt: 1.2,
-    desc: 'GCT III (Biochemistry, Immunology & Biophysics)' },
-  { id: '4', label: 'Semester 4', fill: 'violet', tilt: -1.1,
-    desc: 'GCT IV (Immunology & Microbiology), Body Systems IV (Anatomy, Physiology & Medical Imaging)' },
+  { id: '1', label: 'Semester 1', fill: 'blue', tilt: -1.4 },
+  { id: '2', label: 'Semester 2', fill: 'mint', tilt: 1.3 },
+  { id: '3', label: 'Semester 3', fill: 'orange', tilt: 1.2 },
+  { id: '4', label: 'Semester 4', fill: 'violet', tilt: -1.1 },
 ];
+
+/** The semester's subjects by name, from the same list the home page uses,
+    so a new subject shows up here by itself. */
+const subjectNames = (semester) => Object.values(SUBJECTS)
+  .filter((s) => inSemester(s, semester))
+  .map((s) => s.title.replace(/ MCQ$/, ''))
+  .join(', ');
 
 /** Shown once, right after signup/first login, until a semester is chosen.
     Reachable again any time from the home page to switch. */
@@ -44,7 +48,7 @@ export default function SelectSemesterPage() {
                   style={{ '--tilt': s.tilt + 'deg', '--i': i }}
                   disabled={setSemester.isPending} onClick={() => choose(s.id)}>
             <span className="so-name">{s.label}</span>
-            <span className="so-subjects">{s.desc}</span>
+            <span className="so-subjects">{subjectNames(s.id)}</span>
           </button>
         ))}
       </div>

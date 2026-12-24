@@ -30,8 +30,12 @@ const SUBJECTS = [
   'Clinical & Professional Skills II',
   'Scientific Reasoning',
   'History of Medicine',
+  'GCT III',
+  'Body Systems III',
+  'Clinical & Professional Skills III',
   'GCT IV',
   'Body Systems IV',
+  'Clinical & Professional Skills IV',
 ];
 const EXAM_QUESTIONS = 30;
 
