@@ -1,0 +1,5 @@
+{
+ "ct-pancreas": [["sem34/body-systems-3/imaging/lec15/normal-abdomen-ct-us.jpg", "Normal anatomy at the level of the pancreas. A is a CT with contrast: find the pancreas, the splenic and portal veins, the aorta, the IVC and both kidneys. B is an ultrasound of the same region, which the report describes by echotexture.", "Gray's Anatomy for Students, Figure 4.108"]],
+ "ct-pelvis": [["sem34/body-systems-3/imaging/lec15/ascites-coronal-ct.jpg", "Coronal CT with free fluid (ascites) in the abdominal cavity. The fluid is grey and surrounds the bowel loops. A normal report says no free fluid is seen.", "Gray's Anatomy for Students, Figure 4.56"]],
+ "us": [["sem34/body-systems-3/imaging/lec15/gallstones-ultrasound.jpg", "Ultrasound of the gallbladder. The dark bag is the gallbladder, and the bright spots with dark shadows behind them are gallstones. A normal report says no stones are seen.", "Gray's Anatomy for Students, Figure 4.117"]]
+}

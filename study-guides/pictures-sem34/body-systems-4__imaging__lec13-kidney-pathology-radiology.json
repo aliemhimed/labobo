@@ -1,0 +1,28 @@
+{
+ "malignant": [
+  [
+   "sem34/body-systems-4/imaging/lec13/rcc-duodenum-ct.jpg",
+   "CT of a large right renal cell carcinoma growing toward the duodenum. Contrast CT is used to stage the tumour.",
+   "Gray's Anatomy for Students, Figure 4.157"
+  ],
+  [
+   "sem34/body-systems-4/imaging/lec13/rcc-renal-vein-ct.jpg",
+   "CT showing a right kidney tumour that has spread into the right renal vein. Check the renal vein and the inferior vena cava for tumour thrombus, because it changes the surgery.",
+   "Gray's Anatomy for Students, Figure 4.158"
+  ]
+ ],
+ "stones": [
+  [
+   "sem34/body-systems-4/imaging/lec13/ct-kub-renal-stone.jpg",
+   "Low-dose CT (CT KUB) with a stone in the left renal pelvis, seen as a small bright dot.",
+   "Gray's Anatomy for Students, Figure 4.156"
+  ]
+ ],
+ "obstruction": [
+  [
+   "sem34/body-systems-4/imaging/lec13/ivu-ureteric-stone.jpg",
+   "Intravenous urogram with a stone in the lower ureter. On the plain film (A) the stone is the small dense dot. After contrast (B) the calices and ureter above the stone are dilated, so the kidney is obstructed.",
+   "Gray's Anatomy for Students, Figure 5.43"
+  ]
+ ]
+}

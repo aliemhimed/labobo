@@ -1,0 +1,5 @@
+{
+ "temperature": [["sem34/gct-3/biophysics/lec02/zeroth-law.jpg", "The zeroth law. A thermometer reaches the same temperature as the pot, and also as the teapot. So when the pot and the teapot are in thermal equilibrium with the thermometer, they have the same temperature as each other.", "Lecture slide 3"]],
+ "systems": [["sem34/gct-3/biophysics/lec02/system-types.jpg", "Three kinds of system. An isolated system exchanges no energy and no matter. A closed system exchanges energy only. An open system, like a living cell, exchanges both energy and matter.", "Lecture slide 5"]],
+ "kinetic": [["sem34/gct-3/biophysics/lec02/speed-distribution.jpg", "Speed distribution of hydrogen molecules. At 70 K (orange) most molecules are slow. At 300 K (black) the peak moves to higher speeds and the curve is wider, because temperature measures the average kinetic energy.", "Lecture slide 6"]]
+}

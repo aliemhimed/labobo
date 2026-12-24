@@ -1,0 +1,412 @@
+<article class="lb-guide" lang="en" dir="ltr"
+         data-subject="gct-3" data-part="Biophysics" data-type="lecture"
+         data-lectures="11" data-topic="Biophys Lec 11: Biophysics of Fluids"
+         data-language="EN" data-version="1">
+
+<header class="lb-head">
+  <p class="lb-kicker">GCT III · Biophysics · Lecture 11</p>
+  <h1>Biophysics of fluids: pressure, flow, viscosity and turbulence</h1>
+  <p class="lb-lede">How fluids at rest and in motion behave, and how this explains blood pressure, blood flow and common vascular problems. It covers hydrostatic pressure, Bernoulli's and Poiseuille's equations, viscosity and the flow of blood (including the Fahraeus-Lindqvist effect), Stokes' law, the Reynolds number, and laminar versus turbulent flow. Written from Goldfarb (Biophysics Demystified), Davidovits (Physics in Biology and Medicine, 5th ed.) and Newman (Physics of the Life Sciences); no deck for this week.</p>
+  <span class="lb-topic-name">Labobo topic: Biophys Lec 11: Biophysics of Fluids</span>
+</header>
+
+<section class="lb-card" aria-labelledby="sixty">
+  <h2 id="sixty">In 60 seconds</h2>
+  <ul>
+    <li><strong>Bernoulli</strong> = conservation of energy for an ideal fluid (incompressible, no friction). Where the vessel narrows, speed goes <strong>up</strong> and pressure goes <strong>down</strong>.</li>
+    <li><strong>Continuity</strong>: A₁v₁ = A₂v₂. Halve the radius and the area falls to one quarter, so the speed is four times higher.</li>
+    <li><strong>Poiseuille</strong>: laminar flow Q = πR⁴(P₁ − P₂)/(8ηL). Flow depends on the <strong>fourth power</strong> of the radius. Double R and Q rises 16 times.</li>
+    <li>At constant flow, the viscous pressure drop is proportional to <strong>1/R⁴</strong>. Small arteriole changes control flow and resistance.</li>
+    <li><strong>Blood is non-Newtonian</strong>: its viscosity falls as the shear rate rises (rouleaux break up). Whole blood is about <strong>four times</strong> as viscous as water.</li>
+    <li><strong>Reynolds number</strong> Re = ρvL/η. Below about <strong>2000</strong> the flow is laminar; above about <strong>3000</strong> it is turbulent.</li>
+    <li>Turbulence makes noise (bruit, Korotkoff sounds), wastes energy and can dislodge plaque. A narrowing above <strong>80%</strong> of the area is critical stenosis.</li>
+  </ul>
+</section>
+
+<section class="lb-card" aria-labelledby="objectives">
+  <h2 id="objectives">Learning objectives</h2>
+  <p>Syllabus week XII: basic properties of fluids; Bernoulli's and Poiseuille's equations and Stokes' law; the Fahraeus-Lindqvist effect, Reynolds number, viscosity of biological fluids, laminar and turbulent flow. Books: Goldfarb pp. 299-306, Davidovits pp. 103-116, Newman (reserve) pp. 49-52, 206-240. By the end you can:</p>
+  <ul>
+    <li>state what an ideal fluid is and apply Pascal's principle and P = ρgh to the body;</li>
+    <li>use the continuity equation and Bernoulli's equation to predict speed and pressure changes in stenosis and aneurysm;</li>
+    <li>use Poiseuille's law to predict how radius, length, viscosity and pressure change the flow;</li>
+    <li>describe viscosity, Newtonian and non-Newtonian fluids, and the behaviour of blood in vessels of different size;</li>
+    <li>use Stokes' law and the Reynolds number, and explain the clinical effects of laminar and turbulent flow.</li>
+  </ul>
+</section>
+
+<nav class="lb-toc" aria-labelledby="toc-title">
+  <h2 id="toc-title">Contents</h2>
+  <ol>
+    <li><a href="#basic">Basic properties of fluids</a></li>
+    <li><a href="#static">Fluids at rest: pressure and buoyancy</a></li>
+    <li><a href="#bernoulli">Continuity and Bernoulli's equation</a></li>
+    <li><a href="#poiseuille">Viscosity and Poiseuille's law</a></li>
+    <li><a href="#blood">Viscosity of blood and biological fluids</a></li>
+    <li><a href="#stokes">Stokes' law</a></li>
+    <li><a href="#turbulence">Reynolds number, laminar and turbulent flow</a></li>
+    <li><a href="#heart">Work of the heart</a></li>
+    <li><a href="#numbers">Numbers to remember</a></li>
+    <li><a href="#confused">Commonly confused</a></li>
+    <li><a href="#traps">Exam traps</a></li>
+    <li><a href="#terms">Key terms</a></li>
+  </ol>
+</nav>
+
+<section class="lb-section" id="basic">
+  <h2>Basic properties of fluids</h2>
+  <p>A <strong>fluid</strong> is a liquid or a gas. It has no fixed shape and flows when a force acts on it. Simple models make the physics easier.</p>
+  <ul>
+    <li>An <strong>ideal fluid</strong> is <strong>incompressible</strong> (constant density) and has <strong>no viscous friction</strong>. Bernoulli's equation is written for this fluid.</li>
+    <li>Incompressibility is a good approximation for liquids such as blood. It is a poor one for gases, such as the air moving in and out of the lungs.</li>
+    <li>The <strong>flow rate</strong> Q is the volume passing a point per unit time. Q = cross-sectional area × average velocity (Q = A·v).</li>
+    <li>A fluid at rest pushes on the wall of its container with a force that is always <strong>perpendicular</strong> to the wall. A parallel force would cause flow.</li>
+  </ul>
+</section>
+
+<section class="lb-section" id="static">
+  <h2>Fluids at rest: pressure and buoyancy</h2>
+<div class="lb-figures" data-auto="sem34">
+  <figure class="lb-figure">
+    <img src="/guides/img/sem34/gct-3/biophysics/lec11/blood-pressure-posture.jpg" width="1040" height="770" loading="lazy" decoding="async" alt="Blood pressure and gravity. Lying down, the pressure is about the same everywhere and holds a blood column of 129 cm. Standing, the pressure is higher in the feet (259 cm column) and lower in the head (79 cm) because of the weight of the blood column.">
+    <figcaption>Blood pressure and gravity. Lying down, the pressure is about the same everywhere and holds a blood column of 129 cm. Standing, the pressure is higher in the feet (259 cm column) and lower in the head (79 cm) because of the weight of the blood column. <span class="lb-credit">Davidovits, Figure 8.5</span></figcaption>
+  </figure>
+</div><!-- /sem34 -->
+  <h3>Pascal's principle</h3>
+  <p>Pressure applied to a confined fluid is <strong>transmitted undiminished</strong> to every part of the fluid. This is how a hydraulic lift works: the pressure is the same on both pistons, so F<sub>out</sub> = F<sub>in</sub> × (A<sub>out</sub>/A<sub>in</sub>). A 50 N push on a 2 cm² piston gives 500 N on a 20 cm² piston.</p>
+  <h3>Hydrostatic pressure</h3>
+  <p>In a fluid at rest, the pressure rises with depth h by <strong>P = ρgh</strong> (ρ is density, g is gravitational acceleration). Blood has ρ of about 1060 kg/m³.</p>
+  <ul>
+    <li>Pressure depends only on <strong>height</strong>, not on the width of the container. Two blood-filled tubes of equal height, one twice as wide, have equal pressure at the bottom.</li>
+    <li>A mean arterial pressure of about 100 torr can support a blood column about <strong>129 cm</strong> high.</li>
+  </ul>
+  <h3>Hydrostatic effects of posture</h3>
+  <ul>
+    <li>In a standing person, pressure at heart level is about 100 torr. About 130 cm <strong>below</strong> the heart (feet) it is about <strong>200 torr</strong>. About 50 cm <strong>above</strong> the heart (head) it falls to about <strong>61 torr</strong>.</li>
+    <li>The <strong>giraffe</strong> has a systolic pressure of about 240 torr (dog and cat about 120) because its head is very far above its heart.</li>
+    <li>For measuring blood pressure, the cuff must be at heart level. An arm held above the heart gives a falsely <strong>low</strong> reading (lower by about ρgh).</li>
+  </ul>
+  <aside class="lb-box lb-clinic">
+    <span class="lb-box-title">In the clinic</span>
+    <p>Jumping up quickly can cause brief dizziness: pressure in the head falls by ρgh and flow control needs a few seconds to adjust. Standing still for hours raises venous and capillary pressure in the legs; without muscle pumping, venous return is poor and the <strong>ankles swell</strong>.</p>
+  </aside>
+  <h3>Buoyancy</h3>
+  <p><strong>Archimedes' principle</strong>: the buoyant force on an immersed body equals the <strong>weight of the fluid it displaces</strong>, whatever the body is made of.</p>
+<aside class="lb-box lb-video" data-auto="video">
+    <span class="lb-box-title">Watch: explains the section above</span>
+    <ul>
+    <li><a href="https://www.youtube.com/watch?v=p_WLHzF1SdI&amp;t=583s" target="_blank" rel="noopener">Khan Academy · Fluid pressure | AP Physics | Khan Academy</a>
+      <span class="lb-when">Watch from 9:43 to 13:02: pressure at a depth in a fluid.</span></li>
+    <li><a href="https://www.youtube.com/watch?v=MZ6GCH2nLy0" target="_blank" rel="noopener">The Organic Chemistry Tutor · Pascal's Principle, Hydraulic Lift System, Pascal's Law of Pressure, Fluid Mechanics Problems</a>
+      <span class="lb-when">Watch from 0:00 to 4:54: Pascal's principle and the hydraulic lift.</span></li>
+    </ul>
+  </aside>
+</section>
+
+<section class="lb-section" id="bernoulli">
+  <h2>Continuity and Bernoulli's equation</h2>
+<div class="lb-figures" data-auto="sem34">
+  <figure class="lb-figure">
+    <img src="/guides/img/sem34/gct-3/biophysics/lec11/pipe-two-segments.jpg" width="910" height="235" loading="lazy" decoding="async" alt="A pipe with a wide part (segment 1, area A1) and a narrow part (segment 2, area A2). The same volume per second must pass both, so the speed v2 is higher in the narrow part. By Bernoulli's equation the pressure there is lower.">
+    <figcaption>A pipe with a wide part (segment 1, area A1) and a narrow part (segment 2, area A2). The same volume per second must pass both, so the speed v2 is higher in the narrow part. By Bernoulli's equation the pressure there is lower. <span class="lb-credit">Davidovits, Figure 8.1</span></figcaption>
+  </figure>
+</div><!-- /sem34 -->
+  <h3>Continuity equation</h3>
+  <p>An incompressible fluid cannot pile up. The same volume per second passes every cross-section, so <strong>A₁v₁ = A₂v₂</strong>. The equation follows from conservation of <strong>mass</strong>.</p>
+  <ul>
+    <li>A narrow part has a small area, so the speed is high.</li>
+    <li>Area scales with r². A radius reduced to one third gives one ninth of the area and a <strong>ninefold</strong> speed. A radius reduced by 50% gives one quarter of the area and a <strong>fourfold</strong> speed (kinetic energy 16 times higher).</li>
+  </ul>
+  <h3>Bernoulli's equation</h3>
+  <p>Bernoulli's equation is <strong>conservation of energy</strong> per unit volume for a frictionless, incompressible fluid:</p>
+  <ul>
+    <li>P + ½ρv² + ρgh = constant along the flow.</li>
+    <li>The terms are pressure energy, kinetic energy and gravitational potential energy.</li>
+    <li>For a horizontal tube the height term drops out. Where the fluid speeds up, <strong>pressure falls</strong>, because kinetic energy rises at the expense of pressure energy.</li>
+  </ul>
+  <div class="lb-table-wrap"><table class="lb-table">
+    <thead><tr><th scope="col">Situation</th><th scope="col">Speed</th><th scope="col">Pressure</th><th scope="col">Consequence</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Stenosis (narrowing)</th><td>Increases</td><td>Falls</td><td>Pressure inside can fall so far that the artery collapses and flow stops</td></tr>
+      <tr><th scope="row">Aneurysm (widening)</th><td>Falls</td><td>Rises</td><td>Higher pressure acts on an already weak wall</td></tr>
+      <tr><th scope="row">Venturi meter</th><td>Calculated from the pressure difference between a wide and a narrow section</td><td>Measured</td><td>Used to find flow velocity</td></tr>
+    </tbody>
+  </table></div>
+  <aside class="lb-box lb-clinic">
+    <span class="lb-box-title">In the clinic</span>
+    <p>In a coronary artery with a large plaque, blood speeds up through the narrowing and the local pressure drops. External pressure may then close the vessel and cut off the blood supply to heart muscle. In an <strong>aneurysm</strong> the flow slows and pressure rises, which further stresses the weakened wall.</p>
+  </aside>
+  <h3>When is Bernoulli valid for blood?</h3>
+  <p>Blood is viscous, but the viscous pressure drop falls with <strong>1/R⁴</strong>. In a wide vessel such as the aorta (radius about 1 cm) the friction loss is very small, so the frictionless equation works with little error.</p>
+<aside class="lb-box lb-video" data-auto="video">
+    <span class="lb-box-title">Watch: explains the section above</span>
+    <ul>
+    <li><a href="https://www.youtube.com/watch?v=xTAfyc06ZxQ" target="_blank" rel="noopener">The Organic Chemistry Tutor · Bernoulli's Equation Example Problems, Fluid Mechanics - Physics</a>
+      <span class="lb-when">Watch from 0:00 to 10:01: the continuity equation and Bernoulli's equation.</span></li>
+    <li><a href="https://www.youtube.com/watch?v=MxIP73frBZk" target="_blank" rel="noopener">Physics with Professor Matt Anderson · Bernoulli's Equation</a>
+      <span class="lb-when">Watch from 0:00 to the end: where Bernoulli's equation comes from (energy conservation).</span></li>
+    </ul>
+  </aside>
+</section>
+
+<section class="lb-section" id="poiseuille">
+  <h2>Viscosity and Poiseuille's law</h2>
+<div class="lb-figures" data-auto="sem34">
+  <figure class="lb-figure">
+    <img src="/guides/img/sem34/gct-3/biophysics/lec11/laminar-flow.jpg" width="1030" height="370" loading="lazy" decoding="async" alt="Laminar flow in a tube. The arrows show the speed of the fluid: fastest at the centre and zero at the wall, because of viscous friction. This parabola-shaped profile is the case Poiseuille's law describes.">
+    <figcaption>Laminar flow in a tube. The arrows show the speed of the fluid: fastest at the centre and zero at the wall, because of viscous friction. This parabola-shaped profile is the case Poiseuille's law describes. <span class="lb-credit">Davidovits, Figure 8.2</span></figcaption>
+  </figure>
+</div><!-- /sem34 -->
+  <h3>Viscosity</h3>
+  <p><strong>Viscosity</strong> (η) is internal friction between fluid layers, caused by molecular attractions. Newton's definition is F/A = η·Δv/Δy: the shear stress is proportional to the <strong>rate of strain</strong> (velocity gradient). In a solid, stress is proportional to the strain itself.</p>
+  <ul>
+    <li>Viscosity of a liquid <strong>falls as temperature rises</strong>. Water is about 1.8 × 10⁻³ Pa·s at 0 °C and 0.7 × 10⁻³ Pa·s at 37 °C. Cooling the blood (for example in cardiac surgery) raises viscosity and resistance.</li>
+    <li>A <strong>capillary viscometer</strong> times a fixed volume of liquid flowing through a fine tube. For equal densities, viscosity is proportional to the flow time (120 s against 60 s for water means twice the viscosity).</li>
+  </ul>
+  <h3>Laminar flow</h3>
+  <p>In <strong>laminar flow</strong> the fluid moves in smooth layers. The speed is <strong>zero at the wall</strong> and <strong>highest at the centre</strong>, giving a parabolic profile.</p>
+  <h3>Poiseuille's law</h3>
+  <p>For laminar flow of a viscous fluid in a cylindrical tube of radius R and length L:</p>
+  <ul>
+    <li><strong>Q = πR⁴(P₁ − P₂) / (8ηL)</strong></li>
+    <li>Flow rises with the pressure drop and the <strong>fourth power</strong> of the radius. It falls with viscosity and length.</li>
+    <li>Rearranged, the pressure drop at constant flow is ΔP = 8ηLQ/(πR⁴). Resistance = 8ηL/(πR⁴).</li>
+    <li>A frictionless fluid needs no pressure drop to keep flowing. A viscous fluid always needs one, because pressure energy is used up against friction (and becomes heat).</li>
+  </ul>
+  <div class="lb-table-wrap"><table class="lb-table">
+    <thead><tr><th scope="col">Change (others constant)</th><th scope="col">Effect on flow Q</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Radius × 2</th><td>16 times higher</td></tr>
+      <tr><th scope="row">Radius × 0.8 (20% narrower)</th><td>About 0.41 of the original (0.8⁴)</td></tr>
+      <tr><th scope="row">Length × 2</th><td>Halved</td></tr>
+      <tr><th scope="row">Viscosity × 2</th><td>Halved</td></tr>
+      <tr><th scope="row">Pressure drop × 2</th><td>Doubled</td></tr>
+    </tbody>
+  </table></div>
+  <p>At constant flow, <strong>halving the radius makes the viscous pressure drop 16 times larger</strong> (2⁴).</p>
+  <h3>Poiseuille's law in the body</h3>
+  <ul>
+    <li>Large arteries lose little pressure (about 10%). The biggest fall (about 60 torr) occurs across the <strong>arterioles</strong>, so capillary pressure is only about 30 torr.</li>
+    <li>Arterioles (average diameter about 0.1 mm) have smooth muscle in their walls. Because their radius is small, constriction is very effective at <strong>controlling regional blood flow</strong>.</li>
+    <li>A rapid infusion through an IV cannula is best increased by using a cannula of <strong>larger radius</strong>: doubling the radius gives 16 times the flow.</li>
+  </ul>
+  <aside class="lb-box lb-clinic">
+    <span class="lb-box-title">In the clinic</span>
+    <p>In <strong>hypertension</strong> with narrowed arterioles, a small fall in radius raises resistance steeply because resistance is proportional to 1/R⁴. In <strong>peripheral artery disease</strong>, plaque that halves the radius raises the viscous pressure drop 16-fold at the same flow.</p>
+  </aside>
+<aside class="lb-box lb-video" data-auto="video">
+    <span class="lb-box-title">Watch: explains the section above</span>
+    <ul>
+    <li><a href="https://www.youtube.com/watch?v=G3bO8RcRgxQ&amp;t=79s" target="_blank" rel="noopener">khanacademymedicine · Viscosity and Poiseuille flow | Fluids | Physics | Khan Academy</a>
+      <span class="lb-when">Watch from 1:19 to the end: viscosity, velocity gradient and laminar flow in a tube.</span></li>
+    <li><a href="https://www.youtube.com/watch?v=UeQu19VChjE&amp;t=56s" target="_blank" rel="noopener">The Organic Chemistry Tutor · Poiseuille's Law - Pressure Difference, Volume Flow Rate, Fluid Power Physics Problems</a>
+      <span class="lb-when">Watch from 0:56 to 4:37: Poiseuille's law and the effect of radius and viscosity.</span></li>
+    </ul>
+  </aside>
+</section>
+
+<section class="lb-section" id="blood">
+  <h2>Viscosity of blood and biological fluids</h2>
+  <h3>Newtonian and non-Newtonian fluids</h3>
+  <p>A <strong>Newtonian</strong> fluid has a viscosity that does not change with shear rate: water, salt solutions and plasma. Whole blood is <strong>non-Newtonian</strong>: its viscosity varies with shear rate, mainly because of its red cells.</p>
+  <div class="lb-table-wrap"><table class="lb-table">
+    <thead><tr><th scope="col">Fluid</th><th scope="col">Type</th><th scope="col">Note</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Water, saline, plasma</th><td>Newtonian</td><td>Constant viscosity. Water about 1 × 10⁻³ Pa·s at 20 °C</td></tr>
+      <tr><th scope="row">Whole blood</th><td>Non-Newtonian</td><td>About 4 × 10⁻³ Pa·s at 37 °C, about four times that of water</td></tr>
+    </tbody>
+  </table></div>
+  <h3>Red blood cells and viscosity</h3>
+  <ul>
+    <li>A normal red cell is a biconcave disc, about <strong>8 µm</strong> across. Its elastic membrane and shape let it deform greatly and squeeze through vessels as narrow as itself.</li>
+    <li>At low shear the cells stack like coins: <strong>rouleaux formation</strong>. As the shear rate rises, rouleaux break up and the viscosity of blood <strong>decreases</strong>.</li>
+    <li>Viscosity rises strongly with red cell content (haematocrit). In Poiseuille's law Q is inversely proportional to η, so a higher viscosity needs a higher pressure for the same flow.</li>
+    <li>Einstein's relation for a dilute suspension of spheres: η = η₀(1 + 2.5Φ), where Φ is the volume fraction. For Φ = 0.04 the viscosity is 1.10 times that of the solvent. It does not depend on the sphere radius.</li>
+  </ul>
+  <aside class="lb-box lb-clinic">
+    <span class="lb-box-title">In the clinic</span>
+    <p>In <strong>polycythaemia</strong> (haematocrit about 65%) blood viscosity is high, so a higher pressure is needed to drive the normal flow. In <strong>sickle cell disease</strong> the stiffened, deformed cells lose their elasticity and clog small vessels.</p>
+  </aside>
+  <h3>Fahraeus-Lindqvist effect</h3>
+  <p>In narrow vessels the <strong>apparent viscosity of blood falls</strong> as the vessel diameter decreases. Red cells crowd towards the axis, leaving a thin <strong>cell-poor plasma layer</strong> at the wall that acts as a lubricating layer.</p>
+  <h3>Flow in the capillaries</h3>
+  <ul>
+    <li>Capillary diameter is similar to red cell size, so cells move in single file with small plasma eddies between them: <strong>bolus flow</strong>.</li>
+    <li>Blood is slowest in the capillaries because of the continuity equation: the <strong>total</strong> cross-sectional area of all capillaries is much larger than that of the aorta.</li>
+  </ul>
+  <aside class="lb-box lb-watch">
+    <span class="lb-box-title">Watch out</span>
+    <p>The Fahraeus-Lindqvist effect is a syllabus topic, but the three named books do not describe it in detail. Learn only the standard qualitative statement above (no numbers). Capillary blood speed is given differently by different books, so do not memorise a value. Newman gives 1 P = 10 Pa·s; this is a misprint, since 1 poise = 0.1 Pa·s.</p>
+  </aside>
+<aside class="lb-box lb-video" data-auto="video">
+    <span class="lb-box-title">Watch: explains the section above</span>
+    <ul>
+    <li><a href="https://www.youtube.com/watch?v=BBWrf3ONRRE&amp;t=208s" target="_blank" rel="noopener">Osmosis from Elsevier · Laminar flow, turbulence, and Reynolds number</a>
+      <span class="lb-when">Watch from 3:28 to the end: shear rate and the viscosity of blood.</span></li>
+    </ul>
+  </aside>
+</section>
+
+<section class="lb-section" id="stokes">
+  <h2>Stokes' law</h2>
+  <p>A small sphere moving slowly through a viscous fluid feels a drag force:</p>
+  <ul>
+    <li><strong>F = 6πηrv</strong>, directly proportional to the radius, speed and viscosity. Doubling the radius at the same speed doubles the drag.</li>
+    <li>It holds when the flow around the sphere is smooth (laminar), with a Reynolds number of about <strong>1 or less</strong>.</li>
+  </ul>
+  <h3>Terminal velocity</h3>
+  <p>A sphere sinking at constant speed has zero net force: <strong>weight = buoyant force + viscous drag</strong> (mg − F<sub>B</sub> − 6πηrv = 0).</p>
+  <ul>
+    <li>The net downward force scales with r³ and the drag with r, so the terminal speed scales with <strong>r²</strong>. A sphere of twice the radius settles four times faster.</li>
+    <li>This is the basis of sedimentation (for example of red cells and in centrifuges).</li>
+  </ul>
+</section>
+
+<section class="lb-section" id="turbulence">
+  <h2>Reynolds number, laminar and turbulent flow</h2>
+<div class="lb-figures" data-auto="sem34">
+  <figure class="lb-figure">
+    <img src="/guides/img/sem34/gct-3/biophysics/lec11/turbulent-flow.jpg" width="780" height="350" loading="lazy" decoding="async" alt="Turbulent flow. Above the critical speed (Reynolds number above about 3000) the smooth layers break up into eddies and whirls. Friction is larger, so it is harder to push the fluid through the tube.">
+    <figcaption>Turbulent flow. Above the critical speed (Reynolds number above about 3000) the smooth layers break up into eddies and whirls. Friction is larger, so it is harder to push the fluid through the tube. <span class="lb-credit">Davidovits, Figure 8.3</span></figcaption>
+  </figure>
+</div><!-- /sem34 -->
+  <h3>Reynolds number</h3>
+  <p>The <strong>Reynolds number</strong> is dimensionless: <strong>Re = ρvL/η</strong> (L is a characteristic length, such as the tube diameter). It compares inertial effects with viscous effects. A large Re favours turbulence.</p>
+  <div class="lb-table-wrap"><table class="lb-table">
+    <thead><tr><th scope="col">Reynolds number (long pipe)</th><th scope="col">Flow</th></tr></thead>
+    <tbody>
+      <tr><td>Below about 2000</td><td>Laminar</td></tr>
+      <tr><td>About 2000 to 3000</td><td>Unstable, in between</td></tr>
+      <tr><td>Above about 3000</td><td>Turbulent</td></tr>
+    </tbody>
+  </table></div>
+  <h3>Critical velocity</h3>
+  <p>The speed at which laminar flow changes to turbulent is the <strong>critical velocity</strong>: v<sub>c</sub> = N<sub>R</sub>η/(2ρR) (Goldfarb, with radius R) or R·η/(ρD) with the Reynolds number built in (Davidovits, with diameter D). They are the same relation.</p>
+  <ul>
+    <li>It <strong>rises with viscosity</strong>: a more viscous fluid is harder to make turbulent.</li>
+    <li>It <strong>falls with density and with radius</strong>: a wider tube or a denser fluid becomes turbulent at a lower speed.</li>
+    <li>So if blood becomes turbulent, it is most likely in the <strong>large vessels</strong>.</li>
+  </ul>
+  <h3>Turbulence in the healthy body</h3>
+  <ul>
+    <li>Flow is laminar in most of the circulation. Only in the <strong>aorta</strong> does it occasionally become turbulent.</li>
+    <li>At rest the mean aortic velocity (about 26.5 cm/s) is below the critical velocity (about 38 cm/s). In intense exercise the flow may reach about 25 L/min, the velocity exceeds the critical value and flow becomes turbulent.</li>
+  </ul>
+  <h3>Consequences of turbulence</h3>
+  <ul>
+    <li><strong>Sound</strong>: turbulence vibrates surrounding tissue. A whoosh heard over a narrowed artery is a <strong>bruit</strong>. The tapping <strong>Korotkoff sounds</strong> of blood pressure measurement come from turbulent flow past the partly compressed artery.</li>
+    <li><strong>Energy loss</strong>: eddies dissipate extra energy, so more pressure is needed for the same flow and the heart works harder.</li>
+    <li><strong>Clotting</strong>: turbulence from a jagged wound shears platelets and helps start clot formation, so such wounds clot faster than a clean cut.</li>
+  </ul>
+  <h3>Stenosis</h3>
+  <ul>
+    <li>Narrowing of the cross-sectional area: <strong>50%</strong> moderate, <strong>60-70%</strong> severe, <strong>above 80% critical</strong>.</li>
+    <li>In a narrowing the flow speeds up (kinetic energy rises with the square of the speed) and the pressure falls. For a narrowing by a factor of 9 in area, a velocity of 50 cm/s becomes 450 cm/s and the pressure falls by about 80 torr.</li>
+    <li>Above 80% the flow usually becomes turbulent, so the pressure drop is <strong>larger than Bernoulli's equation predicts</strong>.</li>
+    <li>Turbulence directs blood towards the wall, which may dislodge plaque that blocks a narrower artery downstream.</li>
+    <li>Plaque adds mass and reduces elasticity. It lowers the artery's natural vibration frequency (from 1-2 kHz to a few hundred Hz), close to the pulse components near 450 Hz, so <strong>resonant vibration</strong> may damage the wall or dislodge plaque.</li>
+  </ul>
+  <aside class="lb-box lb-clinic">
+    <span class="lb-box-title">In the clinic</span>
+    <p>A 66-year-old smoker with a whooshing sound over the carotid artery has turbulent flow in a narrowed segment. If plaque breaks away from such a stenosis, it can lodge in a narrower artery downstream and cause a transient ischaemic attack or ischaemic stroke.</p>
+  </aside>
+<aside class="lb-box lb-video" data-auto="video">
+    <span class="lb-box-title">Watch: explains the section above</span>
+    <ul>
+    <li><a href="https://www.youtube.com/watch?v=BBWrf3ONRRE" target="_blank" rel="noopener">Osmosis from Elsevier · Laminar flow, turbulence, and Reynolds number</a>
+      <span class="lb-when">Watch from 0:00 to 3:28: laminar and turbulent flow and the Reynolds number.</span></li>
+    </ul>
+  </aside>
+</section>
+
+<section class="lb-section" id="heart">
+  <h2>Work of the heart</h2>
+  <ul>
+    <li>Power of the heart = pressure × flow rate (plus a small kinetic-energy term).</li>
+    <li>The right ventricle pumps the same flow as the left at about <strong>one sixth</strong> of the pressure, so its power is about one sixth.</li>
+    <li>Kinetic energy per unit volume (½ρv²) rises with v². If flow rises fivefold, speed rises fivefold and kinetic energy <strong>25-fold</strong>.</li>
+    <li>Kinetic power varies as <strong>Q³</strong>. A sevenfold rise in flow in strenuous exercise raises it about 340 times (7³ = 343).</li>
+  </ul>
+</section>
+
+<section class="lb-section" id="numbers">
+  <h2>Numbers to remember</h2>
+  <div class="lb-table-wrap"><table class="lb-table">
+    <thead><tr><th scope="col">Value</th><th scope="col">What it is</th></tr></thead>
+    <tbody>
+      <tr><td>1060 kg/m³</td><td>Density of blood</td></tr>
+      <tr><td>100 torr = 129 cm</td><td>Height of blood column supported by a mean arterial pressure of 100 torr</td></tr>
+      <tr><td>200 / 61 torr</td><td>Mean arterial pressure at feet / head in a standing person (heart level 100)</td></tr>
+      <tr><td>240 vs 120 torr</td><td>Systolic pressure of giraffe vs dog or cat</td></tr>
+      <tr><td>R⁴, 1/R⁴</td><td>Dependence of flow (Poiseuille) and of viscous pressure drop on radius</td></tr>
+      <tr><td>16 times</td><td>Change in flow if radius is doubled; pressure drop if radius is halved</td></tr>
+      <tr><td>0.8⁴ ≈ 0.41</td><td>Flow after a 20% decrease in radius</td></tr>
+      <tr><td>about 0.1 mm</td><td>Average arteriole diameter</td></tr>
+      <tr><td>about 60 torr; about 30 torr</td><td>Pressure fall across arterioles; capillary pressure</td></tr>
+      <tr><td>about 4 × 10⁻³ Pa·s</td><td>Viscosity of whole blood at 37 °C (water at 20 °C about 1 × 10⁻³)</td></tr>
+      <tr><td>1.8 / 0.7 × 10⁻³ Pa·s</td><td>Viscosity of water at 0 °C / 37 °C</td></tr>
+      <tr><td>8 µm</td><td>Diameter of a red blood cell</td></tr>
+      <tr><td>η = η₀(1 + 2.5Φ)</td><td>Einstein relation for a dilute suspension</td></tr>
+      <tr><td>6πηrv</td><td>Stokes drag on a small sphere</td></tr>
+      <tr><td>Re below 2000 / above 3000</td><td>Laminar / turbulent flow in a long pipe</td></tr>
+      <tr><td>26.5 / 38 cm/s</td><td>Mean aortic velocity at rest / critical velocity</td></tr>
+      <tr><td>5 / 25 L/min</td><td>Cardiac output at rest / in intense exercise</td></tr>
+      <tr><td>50 / 60-70 / above 80%</td><td>Moderate / severe / critical stenosis</td></tr>
+      <tr><td>1/6</td><td>Right ventricle pressure and power compared with the left</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section class="lb-section" id="confused">
+  <h2>Commonly confused</h2>
+  <div class="lb-table-wrap"><table class="lb-table">
+    <thead><tr><th scope="col">Pair</th><th scope="col">How to tell them apart</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Bernoulli vs Poiseuille</th><td>Bernoulli: ideal fluid, no friction, energy conserved. Poiseuille: viscous laminar flow, pressure falls along the tube</td></tr>
+      <tr><th scope="row">Continuity vs Bernoulli</th><td>Continuity (mass): A₁v₁ = A₂v₂ gives the speed. Bernoulli (energy) then gives the pressure</td></tr>
+      <tr><th scope="row">Stenosis vs aneurysm</th><td>Stenosis: fast, low pressure. Aneurysm: slow, high pressure</td></tr>
+      <tr><th scope="row">Flow rate vs velocity</th><td>Flow rate Q is volume per time (Q = A·v). Velocity is distance per time</td></tr>
+      <tr><th scope="row">Newtonian vs non-Newtonian</th><td>Newtonian: constant viscosity (water, plasma). Non-Newtonian: viscosity changes with shear rate (whole blood)</td></tr>
+      <tr><th scope="row">Laminar vs turbulent</th><td>Laminar: smooth layers, silent, Re below 2000. Turbulent: eddies, noise, more energy lost, Re above 3000</td></tr>
+      <tr><th scope="row">Fahraeus-Lindqvist vs shear thinning</th><td>Fahraeus-Lindqvist: apparent viscosity falls in narrow vessels (cell-poor wall layer). Shear thinning: viscosity falls as shear rate rises (rouleaux break up)</td></tr>
+      <tr><th scope="row">Pascal vs Archimedes</th><td>Pascal: pressure transmitted undiminished in a confined fluid. Archimedes: buoyant force = weight of fluid displaced</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section class="lb-section" id="traps">
+  <h2>Exam traps</h2>
+  <aside class="lb-box lb-trap">
+    <span class="lb-box-title">Exam traps</span>
+    <ul>
+      <li>Hydrostatic pressure depends on <strong>height</strong>, not on the width of the tube.</li>
+      <li>Poiseuille: <strong>R to the fourth power</strong> (not squared). Doubling R gives 16, not 4. Flow is <strong>inversely</strong> proportional to length and viscosity.</li>
+      <li>Constant flow, radius halved: speed is <strong>4 times</strong> higher (area ∝ r²), but the viscous pressure drop is <strong>16 times</strong> larger (∝ 1/R⁴).</li>
+      <li>Narrow part: <strong>higher speed, lower pressure</strong>. Wide part (aneurysm): lower speed, higher pressure.</li>
+      <li>Higher viscosity makes turbulence <strong>less</strong> likely. A larger radius or higher density makes it <strong>more</strong> likely.</li>
+      <li>Viscosity <strong>falls</strong> as temperature rises and as the shear rate rises (blood).</li>
+      <li>Stokes' law: drag is proportional to <strong>r</strong>, but terminal speed is proportional to <strong>r²</strong>.</li>
+      <li>Blood is slowest in the capillaries because of their huge <strong>total</strong> area, not because one capillary is wide.</li>
+      <li>Main pressure drop is in the <strong>arterioles</strong>, not in the large arteries or the capillaries.</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="lb-card" id="terms" aria-labelledby="terms-title">
+  <h2 id="terms-title">Key terms</h2>
+  <p class="lb-terms"><strong>Ideal fluid</strong>: incompressible and frictionless · <strong>Flow rate (Q)</strong>: volume per unit time, A·v · <strong>Pascal's principle</strong>: pressure transmitted undiminished in a confined fluid · <strong>Hydrostatic pressure</strong>: ρgh · <strong>Archimedes' principle</strong>: buoyant force equals weight of displaced fluid · <strong>Continuity equation</strong>: A₁v₁ = A₂v₂ · <strong>Bernoulli's equation</strong>: energy conservation in an ideal fluid · <strong>Venturi meter</strong>: finds speed from a pressure difference · <strong>Viscosity (η)</strong>: internal friction of a fluid · <strong>Laminar flow</strong>: smooth layered flow, fastest at the centre · <strong>Poiseuille's law</strong>: Q = πR⁴ΔP/(8ηL) · <strong>Newtonian fluid</strong>: viscosity independent of shear rate · <strong>Shear rate</strong>: velocity gradient between layers · <strong>Rouleaux</strong>: stacks of red cells · <strong>Haematocrit</strong>: fraction of blood volume made of red cells · <strong>Fahraeus-Lindqvist effect</strong>: lower apparent blood viscosity in narrow vessels · <strong>Bolus flow</strong>: red cells in single file in capillaries · <strong>Stokes' law</strong>: F = 6πηrv · <strong>Terminal velocity</strong>: constant sinking speed when forces balance · <strong>Reynolds number</strong>: ρvL/η · <strong>Critical velocity</strong>: speed at which flow becomes turbulent · <strong>Turbulent flow</strong>: eddying flow with extra energy loss · <strong>Bruit</strong>: sound from turbulent flow in a narrowed artery · <strong>Korotkoff sounds</strong>: sounds heard when measuring blood pressure · <strong>Stenosis</strong>: narrowing of a vessel · <strong>Aneurysm</strong>: local widening of a vessel wall.</p>
+</section>
+
+<details class="lb-slidemap"><summary>Book coverage (no deck)</summary>
+  <ul>
+    <li data-pages="299">Basic properties of fluids (Goldfarb); Newman 207-208, 206-210</li>
+    <li data-pages="208-209">Pascal's principle and hydrostatic pressure (Newman); Davidovits 109-110</li>
+    <li data-pages="299-302">Continuity and Bernoulli's equation (Goldfarb); Davidovits 103-104, 111-112; Newman 215</li>
+    <li data-pages="301-303">Viscosity and Poiseuille's law (Goldfarb); Davidovits 104-106, 109-110; Newman 232-234</li>
+    <li data-pages="237-240">Viscosity of blood, red cells and capillary flow (Newman 232-240)</li>
+    <li data-pages="52">Stokes' law and terminal velocity (Newman 52, 235)</li>
+    <li data-pages="304-306">Reynolds number, laminar and turbulent flow (Goldfarb); Davidovits 106, 111-113, 116; Newman 49</li>
+    <li data-pages="114">Work of the heart (Davidovits 114; Newman 239)</li>
+  </ul>
+</details>
+</article>

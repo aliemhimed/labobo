@@ -1,0 +1,44 @@
+{
+ "lineages": [
+  [
+   "sem34/gct-3/immunology/lec02/haematopoiesis-tree.jpg",
+   "All immune cells come from the pluripotent stem cell. The lymphoid stem cell (IL-7) gives NK cells, T cells and B cells (plasma cells). The myeloid stem cell gives monocytes and macrophages, dendritic cells, neutrophils, eosinophils, basophils and mast cells.",
+   "Lecture slide 4"
+  ]
+ ],
+ "marrow": [
+  [
+   "sem34/gct-3/immunology/lec02/bone-marrow.jpg",
+   "A long bone: red marrow in spongy bone makes the blood cells (blood stem cell, red cells, white cells, platelets). Yellow marrow in the shaft is mostly fat.",
+   "Lecture slide 9"
+  ]
+ ],
+ "thymus": [
+  [
+   "sem34/gct-3/immunology/lec02/thymus-structure.jpg",
+   "The thymus has an outer capsule, a dark cortex full of thymocytes, and a paler medulla. Trabeculae divide it into lobules. Look for cortical and medullary epithelial cells, dendritic cells and macrophages.",
+   "Lecture slide 18 (Figure I-3-9)"
+  ]
+ ],
+ "phagocytes": [
+  [
+   "sem34/gct-3/immunology/lec02/phagocytosis.jpg",
+   "Steps of phagocytosis in a macrophage: the pseudopod wraps around the particle (Fc receptor binds it), the phagosome closes, a lysosome fuses with it to form a phagolysosome, and the microbe is digested.",
+   "Lecture slide 34"
+  ]
+ ],
+ "granulocytes": [
+  [
+   "sem34/gct-3/immunology/lec02/granulocytes.jpg",
+   "Light micrographs of granulocytes. A: neutrophil with a multilobed nucleus and faint granules. B: mast cell (arrow) beside a small blood vessel, with purple granules. C: basophil packed with dark blue granules. D: eosinophil with a two-lobed nucleus and red-orange granules.",
+   "Abbas, Figure 2.1"
+  ]
+ ],
+ "lymphocytes": [
+  [
+   "sem34/gct-3/immunology/lec02/lymphocyte-receptors.jpg",
+   "Antigen receptors of mature lymphocytes. A naive B cell has two membrane antibodies, IgM and IgD. A naive T cell has one T-cell receptor (TCR) made of an alpha and a beta chain.",
+   "Lecture slide 44 (Figure I-3-1)"
+  ]
+ ]
+}

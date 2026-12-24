@@ -1,0 +1,12 @@
+{
+ "bernoulli": [
+  ["DxX6XLEdcAw","The Organic Chemistry Tutor","Continuity Equation, Volume Flow Rate & Mass Flow Rate Physics Problems","2:16","6:25","flow speed when the tube area changes"],
+  ["gYpokkRFvO8","khanacademymedicine","Bernoulli's equation of total energy | Circulatory system physiology | NCLEX-RN | Khan Academy","1:33","end","Bernoulli's equation applied to blood"]],
+ "poiseuille": [["UeQu19VChjE","The Organic Chemistry Tutor","Poiseuille's Law - Pressure Difference, Volume Flow Rate, Fluid Power Physics Problems","0:56","4:37","Poiseuille's law and the effect of radius and viscosity"]],
+ "turbulence": [["BBWrf3ONRRE","Osmosis from Elsevier","Laminar flow, turbulence, and Reynolds number","0:00","3:28","laminar and turbulent flow and the Reynolds number"]],
+ "pressure": [
+  ["IawtlWzN84Y","Dr Matt & Dr Mike","Systolic, Diastolic and Pulse Pressure | Cardiovascular Physiology | Dr Matt & Dr Mike","0:00","end","systolic, diastolic and pulse pressure"],
+  ["F2uzWHppVrk","khanacademymedicine","Putting it all together: Pressure, flow, and resistance | NCLEX-RN | Khan Academy","1:41","4:15","how pressure falls along the circulation"]],
+ "measure": [["HMSTSZVWhMI","Geeky Medics","Blood Pressure Measurement | Manual Blood Pressure | OSCE Guide | UKMLA | CPSA | PLAB 2","0:00","end","how to measure blood pressure with a cuff"]],
+ "blood": [["BBWrf3ONRRE","Osmosis from Elsevier","Laminar flow, turbulence, and Reynolds number","3:28","end","shear rate and the viscosity of blood"]]
+}

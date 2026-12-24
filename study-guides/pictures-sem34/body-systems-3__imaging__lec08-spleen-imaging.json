@@ -1,0 +1,7 @@
+{
+ "anatomy": [["sem34/body-systems-3/imaging/lec08/spleen-anatomy.jpg", "The spleen from outside and in cross-section. Outside: the diaphragmatic, gastric and renal surfaces, and the splenic hilum where the splenic artery and vein enter. Inside: white pulp (immune part) and red pulp (filter and blood store).", "Lecture slide 4"]],
+ "modalities": [["sem34/body-systems-3/imaging/lec08/spleen-ultrasound.jpg", "A normal spleen on ultrasound. It is smooth and homogeneous, lies under the diaphragm, and the splenic vein runs at the hilum beside the tail of the pancreas.", "Lecture slide 7"]],
+ "enhance": [["sem34/body-systems-3/imaging/lec08/spleen-enhancement.jpg", "Two contrast CT scans. In A (arrows) the spleen is patchy and uneven, a normal early-phase pattern. In B (circle) it is even. There is no fluid or blood around the spleen, so this is not an injury.", "Lecture slide 20"]],
+ "variants": [["sem34/body-systems-3/imaging/lec08/accessory-spleen.jpg", "An accessory spleen (splenunculus): the arrow shows a small round nodule near the splenic hilum with the same density as the main spleen.", "Lecture slide 31"]],
+ "lesions": [["sem34/body-systems-3/imaging/lec08/splenic-cysts.jpg", "Splenic cysts on coronal CT (red arrows): round, fluid-dark lesions with thin smooth walls and no enhancement. Usually an incidental finding.", "Lecture slide 41"]]
+}

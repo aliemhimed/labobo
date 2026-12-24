@@ -1,0 +1,13 @@
+{
+ "types": [["sem34/gct-3/biophysics/lec05/transport-types.jpg", "Five ways to cross a membrane: I simple diffusion, II diffusion of charged particles, III osmosis, IV facilitated diffusion through a carrier, V active transport using ATP against the gradient.", "Lecture slide 4"]],
+ "aquaporins": [["sem34/gct-3/biophysics/lec05/aquaporin.jpg", "Model of an aquaporin water channel in the lipid bilayer. The protein crosses the membrane with six helical domains and makes a pore for water.", "Lecture slide 8"]],
+ "osmosis": [["sem34/gct-3/biophysics/lec05/hemolysis-curve.jpg", "Red cells in solutions of different osmolarity. In dilute (hypoosmotic) solutions water enters, the cells swell and burst (hemolysis near 100%). Near the normal 300 mOsm there is almost no hemolysis.", "Lecture slide 10"]],
+ "facilitated": [
+  ["sem34/gct-3/biophysics/lec05/glucose-transporter.jpg", "The glucose transporter is a protein with many helices crossing the membrane. It lets D-glucose through, down its gradient, without energy.", "Lecture slide 12"],
+  ["sem34/gct-3/biophysics/lec05/glucose-saturation.jpg", "Glucose uptake by the carrier (purple) is much faster than simple diffusion (black) but levels off at Vmax, because the carriers saturate. Km is the concentration at half of Vmax.", "Lecture slide 12"]
+ ],
+ "active": [
+  ["sem34/gct-3/biophysics/lec05/na-k-atpase.jpg", "The Na+/K+ ATPase cycle: 1 Na+ and ATP bind inside, 2 phosphorylation changes the shape, 3 Na+ goes out and K+ binds, 4 K+ is released inside.", "Lecture slide 27"],
+  ["sem34/gct-3/biophysics/lec05/glucose-cotransport.jpg", "Secondary active transport in the gut. The Na+/K+ pump keeps Na+ low in the cell. Sodium flowing in through the apical carrier brings glucose with it, against its gradient.", "Lecture slide 31"]
+ ]
+}

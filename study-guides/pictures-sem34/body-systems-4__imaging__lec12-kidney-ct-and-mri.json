@@ -1,0 +1,28 @@
+{
+ "rcc": [
+  [
+   "sem34/body-systems-4/imaging/lec12/rcc-duodenum-ct.jpg",
+   "CT of a large right renal cell carcinoma. The tumour is a big mass in the right kidney that grows toward the duodenum. Compare it with the normal left kidney.",
+   "Gray's Anatomy for Students, Figure 4.157"
+  ],
+  [
+   "sem34/body-systems-4/imaging/lec12/rcc-renal-vein-ct.jpg",
+   "CT of a right kidney tumour spreading into the right renal vein. Venous spread like this is typical of renal cell carcinoma. Look at the right renal vein and the inferior vena cava.",
+   "Gray's Anatomy for Students, Figure 4.158"
+  ]
+ ],
+ "tcc": [
+  [
+   "sem34/body-systems-4/imaging/lec12/tcc-renal-pelvis-ct.jpg",
+   "Coronal CT of a transitional cell carcinoma in the pelvis of the right kidney. The tumour sits in the renal pelvis and is a soft-tissue filling defect. The left kidney is normal for comparison.",
+   "Gray's Anatomy for Students, Figure 4.159"
+  ]
+ ],
+ "stones": [
+  [
+   "sem34/body-systems-4/imaging/lec12/ct-kub-renal-stone.jpg",
+   "Low-dose CT of the urinary tract (CT KUB). The small bright dot in the left renal pelvis is a stone. Non-enhanced CT finds almost all stones.",
+   "Gray's Anatomy for Students, Figure 4.156"
+  ]
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "cmi": [
+  [
+   "7_hiaCq2rew",
+   "Ninja Nerd",
+   "Immunology | Adaptive Immunity",
+   "29:23",
+   "36:31",
+   "cell-mediated immunity and the T cells that carry it out"
+  ]
+ ],
+ "subsets": [
+  [
+   "za-6Oa3m3Y4",
+   "Professor Dave Explains",
+   "CD4+ T Cells",
+   "0:00",
+   "end",
+   "helper T cells and the types they turn into"
+  ],
+  [
+   "fmq8zHEhUOg",
+   "Animated biology With arpan",
+   "T cell subtypes | Th1, Th2, Treg, Th17 | Cytotoxic T cells | exhausted T cells",
+   "4:44",
+   "7:59",
+   "how helper T cells split into different subsets"
+  ]
+ ],
+ "ctl": [
+  [
+   "KDnWla0k5us",
+   "Professor Dave Explains",
+   "CD8+ T Cells",
+   "0:00",
+   "end",
+   "how cytotoxic T cells find and kill infected cells"
+  ],
+  [
+   "fmq8zHEhUOg",
+   "Animated biology With arpan",
+   "T cell subtypes | Th1, Th2, Treg, Th17 | Cytotoxic T cells | exhausted T cells",
+   "15:13",
+   "17:31",
+   "how cytotoxic T cells work"
+  ]
+ ],
+ "nk": [
+  [
+   "7_hiaCq2rew",
+   "Ninja Nerd",
+   "Immunology | Adaptive Immunity",
+   "36:31",
+   "end",
+   "natural killer cells and a short recap"
+  ],
+  [
+   "iATp8DO3RA8",
+   "Professor Dave Explains",
+   "Natural Killer Cells: The Tumor Killers",
+   "0:00",
+   "end",
+   "what NK cells are and how they kill abnormal cells"
+  ]
+ ],
+ "th1": [
+  [
+   "fmq8zHEhUOg",
+   "Animated biology With arpan",
+   "T cell subtypes | Th1, Th2, Treg, Th17 | Cytotoxic T cells | exhausted T cells",
+   "7:59",
+   "10:43",
+   "Th1 and Th2 cells and their cytokines"
+  ]
+ ],
+ "th2": [
+  [
+   "fmq8zHEhUOg",
+   "Animated biology With arpan",
+   "T cell subtypes | Th1, Th2, Treg, Th17 | Cytotoxic T cells | exhausted T cells",
+   "7:59",
+   "10:43",
+   "Th1 and Th2 cells and their cytokines"
+  ]
+ ],
+ "th17": [
+  [
+   "fmq8zHEhUOg",
+   "Animated biology With arpan",
+   "T cell subtypes | Th1, Th2, Treg, Th17 | Cytotoxic T cells | exhausted T cells",
+   "10:43",
+   "13:21",
+   "Th17 cells and regulatory T cells"
+  ]
+ ],
+ "adcc": [
+  [
+   "H3I0GcsP4h4",
+   "Animated biology With arpan",
+   "Antibody Dependent Cell Mediated Cytotoxicity (ADCC) | Effector cells in ADCC response",
+   "0:00",
+   "end",
+   "how antibodies guide killer cells to their target"
+  ]
+ ]
+}

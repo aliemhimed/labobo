@@ -1,0 +1,13 @@
+{
+ "filtrate": [["SVqSqPOcahY","Ninja Nerd","Renal | Glomerular Filtration","24:12","27:16","what glomerular filtration rate is"]],
+ "barrier": [["SVqSqPOcahY","Ninja Nerd","Renal | Glomerular Filtration","1:14","17:31","the glomerulus, the basement membrane and what can be filtered"]],
+ "forces": [["SVqSqPOcahY","Ninja Nerd","Renal | Glomerular Filtration","27:16","34:43","net filtration pressure and the forces that set GFR"]],
+ "arterioles": [["SVqSqPOcahY","Ninja Nerd","Renal | Glomerular Filtration","34:43","39:00","what changes GFR, including afferent and efferent arterioles"]],
+ "rbf": [["dFnLbgPjiUw","Osmosis from Elsevier","Regulation of Renal Blood Flow","0:00","2:42","how blood flows through the kidney and the nephron"]],
+ "control": [
+  ["dFnLbgPjiUw","Osmosis from Elsevier","Regulation of Renal Blood Flow","3:10","6:52","hormones such as angiotensin II that control renal blood flow"],
+  ["2HMPe3799QI","Ninja Nerd","Renal | Autoregulation (Updated)","23:38","end","sympathetic nerves, RAAS and ADH acting on the kidney"]],
+ "autoreg": [["dFnLbgPjiUw","Osmosis from Elsevier","Regulation of Renal Blood Flow","6:52","end","how the kidney keeps its own blood flow and GFR steady"]],
+ "tgf": [["2HMPe3799QI","Ninja Nerd","Renal | Autoregulation (Updated)","11:34","23:38","how the macula densa adjusts GFR (tubuloglomerular feedback)"]],
+ "myogenic": [["2HMPe3799QI","Ninja Nerd","Renal | Autoregulation (Updated)","3:09","11:34","the myogenic response of the afferent arteriole"]]
+}

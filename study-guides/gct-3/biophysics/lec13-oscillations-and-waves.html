@@ -1,0 +1,405 @@
+<article class="lb-guide" lang="en" dir="ltr"
+         data-subject="gct-3" data-part="Biophysics" data-type="lecture"
+         data-lectures="13" data-topic="Biophys Lec 13: Oscillations and Waves"
+         data-language="EN" data-version="1">
+
+<header class="lb-head">
+  <p class="lb-kicker">GCT III · Biophysics · Lecture 13</p>
+  <h1>Oscillations and waves</h1>
+  <p class="lb-lede">How things vibrate and how vibration travels: period, frequency and phase, simple harmonic motion, damping and resonance, then mechanical and electromagnetic waves and what they do when they meet (interference, coherence), pass an obstacle (diffraction) or cross a boundary (reflection and refraction). Written from Newman, Davidovits and Goldfarb (no deck for this week).</p>
+  <span class="lb-topic-name">Labobo topic: Biophys Lec 13: Oscillations and Waves</span>
+</header>
+
+<section class="lb-card" aria-labelledby="sixty">
+  <h2 id="sixty">In 60 seconds</h2>
+  <ul>
+    <li><strong>Period</strong> T is the time for one cycle; <strong>frequency</strong> f is cycles per second (Hz); <strong>T = 1/f</strong>.</li>
+    <li>Simple harmonic motion needs a <strong>restoring force proportional to displacement</strong>. A simple pendulum (small angle, below about 10°) depends on its length, <strong>not its mass</strong>.</li>
+    <li><strong>Damping</strong> makes the amplitude fall exponentially. A driven oscillator <strong>resonates</strong> when the driving frequency is close to its natural frequency.</li>
+    <li>A wave carries <strong>energy, not matter</strong>. For every wave, <strong>v = λf</strong>. Mechanical waves need a medium; electromagnetic waves do not.</li>
+    <li>Waves that meet <strong>add</strong> (superposition): in phase gives constructive, 180° out of phase gives destructive interference. Stable fringes need <strong>coherent</strong> waves.</li>
+    <li><strong>Diffraction</strong> is strongest when the opening or obstacle is similar to or smaller than the wavelength. <strong>Refraction</strong> happens because the speed changes at a boundary; the frequency does not.</li>
+  </ul>
+</section>
+
+<section class="lb-card" aria-labelledby="objectives">
+  <h2 id="objectives">Learning objectives</h2>
+  <p>Syllabus week XIV: mechanical oscillations and periodic vibration (circadian rhythms); frequency, period, wavelength, speed and phase; mechanical and electromagnetic waves, coherence, interference, diffraction, refraction and reflection. Sources: Newman chapters 10 and 22, Davidovits chapters 4, 12 and Appendix C, Goldfarb chapter 3. By the end you can:</p>
+  <ul>
+    <li>define period, frequency, amplitude and phase, and solve simple problems with T = 1/f and v = λf;</li>
+    <li>explain simple harmonic motion, damping, driving force and resonance, with examples;</li>
+    <li>separate transverse from longitudinal waves, and mechanical from electromagnetic waves;</li>
+    <li>explain superposition, interference, beats, standing waves and coherence;</li>
+    <li>explain diffraction, reflection and refraction and what controls each.</li>
+  </ul>
+</section>
+
+<nav class="lb-toc" aria-labelledby="toc-title">
+  <h2 id="toc-title">Contents</h2>
+  <ol>
+    <li><a href="#oscillation">Oscillations and simple harmonic motion</a></li>
+    <li><a href="#damping">Damping, driving force and resonance</a></li>
+    <li><a href="#waves">Waves: types and basic quantities</a></li>
+    <li><a href="#string">Waves on a string</a></li>
+    <li><a href="#interference">Superposition, interference and standing waves</a></li>
+    <li><a href="#coherence">Coherence</a></li>
+    <li><a href="#diffraction">Diffraction</a></li>
+    <li><a href="#boundary">Reflection and refraction</a></li>
+    <li><a href="#em">Electromagnetic waves</a></li>
+    <li><a href="#rhythm">Biological rhythms</a></li>
+    <li><a href="#numbers">Numbers to remember</a></li>
+    <li><a href="#confused">Commonly confused</a></li>
+    <li><a href="#clinic">In the clinic</a></li>
+    <li><a href="#traps">Exam traps</a></li>
+    <li><a href="#terms">Key terms</a></li>
+  </ol>
+</nav>
+
+<section class="lb-section" id="oscillation">
+  <h2>Oscillations and simple harmonic motion</h2>
+  <p>An <strong>oscillation</strong> is a motion that repeats. A pendulum swinging back and forth is the standard example.</p>
+  <div class="lb-table-wrap"><table class="lb-table">
+    <thead><tr><th scope="col">Quantity</th><th scope="col">Meaning</th><th scope="col">Unit</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Period T</th><td>Time for one complete cycle</td><td>s</td></tr>
+      <tr><th scope="row">Frequency f</th><td>Number of cycles per second; f = 1/T</td><td>Hz (1 Hz = 1 cycle/s)</td></tr>
+      <tr><th scope="row">Amplitude</th><td>Maximum displacement from equilibrium</td><td>m (or other)</td></tr>
+      <tr><th scope="row">Phase</th><td>Position within the cycle; used to compare two oscillations or waves</td><td>degrees or radians</td></tr>
+      <tr><th scope="row">Angular frequency ω</th><td>ω = 2πf</td><td>rad/s</td></tr>
+    </tbody>
+  </table></div>
+  <h3>Simple harmonic motion (SHM)</h3>
+  <ul>
+    <li>SHM comes from a <strong>linear restoring force</strong>, for example the spring force F = -kx. The position varies as x(t) = A cos(ω₀t).</li>
+    <li>For a mass on a spring, ω₀ = √(k/m). A stiffer spring raises the frequency; a heavier mass lowers it.</li>
+    <li>The <strong>natural frequency</strong> is the frequency of the isolated system when released and left alone. Energy swaps between kinetic and potential and the total stays constant.</li>
+    <li>Amplitude does not change the frequency of SHM.</li>
+  </ul>
+  <h3>The simple pendulum</h3>
+  <ul>
+    <li>A point mass on a light string of length L. For a small angle (<strong>below about 10°</strong>) the angle follows SHM with ω₀ = √(g/L).</li>
+    <li>The motion depends on the <strong>length only, not the mass</strong>.</li>
+  </ul>
+  <h3>Pendulum model of walking</h3>
+  <ul>
+    <li>Each step is treated as a <strong>half-swing</strong> of the leg, so the time for one step is half the period. A 90 cm leg has a period of about 1.6 s.</li>
+    <li>Walking at the natural frequency is the most effortless. The natural walking speed rises with the <strong>square root of leg length</strong>, so a small animal walks more slowly than a large one.</li>
+  </ul>
+<aside class="lb-box lb-video" data-auto="video">
+    <span class="lb-box-title">Watch: explains the section above</span>
+    <ul>
+    <li><a href="https://www.youtube.com/watch?v=gZ_KnZHCn4M" target="_blank" rel="noopener">Professor Dave Explains · Simple Harmonic Motion: Hooke's Law</a>
+      <span class="lb-when">Watch from 0:00 to the end: simple harmonic motion with springs and pendulums.</span></li>
+    <li><a href="https://www.youtube.com/watch?v=sBepgeA5VO0&amp;t=85s" target="_blank" rel="noopener">Dan the Tutor · Pendulums and Simple Harmonic Motion (Physics)</a>
+      <span class="lb-when">Watch from 1:25 to 4:42: the pendulum equations and what changes its period.</span></li>
+    </ul>
+  </aside>
+</section>
+
+<section class="lb-section" id="damping">
+  <h2>Damping, driving force and resonance</h2>
+<div class="lb-figures" data-auto="sem34">
+  <figure class="lb-figure">
+    <img src="/guides/img/sem34/gct-3/biophysics/lec13/damped-oscillation.jpg" width="680" height="250" loading="lazy" decoding="async" alt="A damped oscillation. The period stays the same, but the amplitude shrinks step by step. The dashed lines (the envelope) show how the amplitude falls with time as energy is lost to friction.">
+    <figcaption>A damped oscillation. The period stays the same, but the amplitude shrinks step by step. The dashed lines (the envelope) show how the amplitude falls with time as energy is lost to friction. <span class="lb-credit">Newman, Figure 10.2</span></figcaption>
+  </figure>
+</div><!-- /sem34 -->
+  <h3>Damping</h3>
+  <p>Real oscillators lose energy to friction. The damping force is modelled as proportional to the velocity and opposite to it: F = -kx - bv.</p>
+  <ul>
+    <li>The amplitude falls <strong>exponentially</strong>; the dashed curve around the oscillation is called the <strong>envelope</strong>.</li>
+    <li>For light damping the <strong>period is almost unchanged</strong>.</li>
+    <li>Energy is proportional to amplitude², so it also falls exponentially, at twice the rate. If the amplitude halves in 13.9 s, the energy halves in about 6.9 s.</li>
+  </ul>
+  <h3>Driving force and resonance</h3>
+  <ul>
+    <li>An external sinusoidal force adds energy. In the steady state the oscillator moves at the <strong>driving frequency</strong>, with a phase shift.</li>
+    <li>In the steady state the energy added per cycle equals the energy lost to damping per cycle.</li>
+    <li><strong>Resonance</strong>: the amplitude becomes large when the driving frequency is <strong>close to the natural frequency</strong>, because force and velocity then stay in step and the energy input is greatest.</li>
+    <li>Examples: hikers marching in step on a suspended bridge; wind or earthquake energy matching a bridge or highway (the 1989 San Francisco earthquake collapse); musical instruments.</li>
+  </ul>
+<aside class="lb-box lb-video" data-auto="video">
+    <span class="lb-box-title">Watch: explains the section above</span>
+    <ul>
+    <li><a href="https://www.youtube.com/watch?v=y0YFw9ZzSyM" target="_blank" rel="noopener">Science Shorts · Damping &amp; Resonance - A-level Physics</a>
+      <span class="lb-when">Watch from 0:00 to the end: light, heavy and critical damping, and resonance.</span></li>
+    </ul>
+  </aside>
+</section>
+
+<section class="lb-section" id="waves">
+  <h2>Waves: types and basic quantities</h2>
+<div class="lb-figures" data-auto="sem34">
+  <figure class="lb-figure">
+    <img src="/guides/img/sem34/gct-3/biophysics/lec13/transverse-longitudinal.jpg" width="690" height="165" loading="lazy" decoding="async" alt="Two types of wave travelling to the left. Top: a transverse wave on a string, where the string moves up and down at right angles to the direction of the wave. Bottom: a longitudinal wave on a spring, where the coils move back and forth along the direction of the wave.">
+    <figcaption>Two types of wave travelling to the left. Top: a transverse wave on a string, where the string moves up and down at right angles to the direction of the wave. Bottom: a longitudinal wave on a spring, where the coils move back and forth along the direction of the wave. <span class="lb-credit">Newman, Figure 10.8</span></figcaption>
+  </figure>
+</div><!-- /sem34 -->
+  <p>A <strong>mechanical wave</strong> is a disturbance that travels through a material medium (string, water, air, rock). The particles only oscillate about their place. What moves along is <strong>energy</strong>, not matter. <strong>Electromagnetic waves</strong> need no medium and travel through a vacuum.</p>
+  <div class="lb-table-wrap"><table class="lb-table">
+    <thead><tr><th scope="col">Type</th><th scope="col">Medium moves</th><th scope="col">Examples</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Transverse</th><td>Perpendicular to the direction of travel</td><td>Wave on a string; electromagnetic waves; seismic waves in solids</td></tr>
+      <tr><th scope="row">Longitudinal</th><td>Parallel to the direction of travel</td><td>Waves on a coiled spring; sound in air or water; seismic waves in solids</td></tr>
+      <tr><th scope="row">Combined</th><td>Rolling, elliptical path</td><td>Water waves</td></tr>
+    </tbody>
+  </table></div>
+  <ul>
+    <li><strong>Sound</strong> is a series of compressions and rarefactions (density or pressure variations). In <strong>fluids</strong> it is only longitudinal; in <strong>solids</strong> it can be both.</li>
+    <li>A <strong>pure tone</strong> is a sinusoidal vibration, for example a tuning fork.</li>
+    <li><strong>Wavelength λ</strong> is the distance between nearest equal points (crest to crest, trough to trough).</li>
+    <li>For every type of wave: <strong>v = λf</strong>. In one period the wave moves one wavelength.</li>
+    <li>The wave number is <strong>k = 2π/λ</strong>. Sound intensity I = P₀²/(2ρv): doubling the pressure amplitude P₀ gives four times the intensity.</li>
+    <li>Energy carried by a harmonic wave is proportional to the <strong>square of its amplitude</strong>.</li>
+  </ul>
+</section>
+
+<section class="lb-section" id="string">
+  <h2>Waves on a string</h2>
+<div class="lb-figures" data-auto="sem34">
+  <figure class="lb-figure">
+    <img src="/guides/img/sem34/gct-3/biophysics/lec13/wave-wavelength.jpg" width="340" height="310" loading="lazy" decoding="async" alt="A snapshot of a wave on a string. The wavelength (lambda) is the distance between two neighbouring crests. The amplitude (A) is the largest height of the string above the middle line.">
+    <figcaption>A snapshot of a wave on a string. The wavelength (lambda) is the distance between two neighbouring crests. The amplitude (A) is the largest height of the string above the middle line. <span class="lb-credit">Newman, Figure 10.10</span></figcaption>
+  </figure>
+</div><!-- /sem34 -->
+  <ul>
+    <li>A travelling harmonic wave: y(x,t) = A sin(kx - ωt). A fixed point moves up and down; the shape moves along.</li>
+    <li>Speed on a string = √(tension / mass per unit length). More tension gives a faster wave and, at the same frequency, a longer wavelength. A heavier string gives a slower wave and a shorter wavelength.</li>
+    <li>The frequency is set by the source; the wavelength then follows from λ = v/f.</li>
+  </ul>
+  <aside class="lb-box lb-key">
+    <span class="lb-box-title">Worked example</span>
+    <p>y = 0.025 sin(1.5x - 200t): amplitude 0.025 m; k = 1.5 per m, so λ = 2π/1.5 = <strong>4.2 m</strong>; ω = 200 rad/s, so f = <strong>31.8 Hz</strong> and T = 0.031 s.</p>
+  </aside>
+</section>
+
+<section class="lb-section" id="interference">
+  <h2>Superposition, interference and standing waves</h2>
+<div class="lb-figures" data-auto="sem34">
+  <figure class="lb-figure">
+    <img src="/guides/img/sem34/gct-3/biophysics/lec13/standing-waves.jpg" width="850" height="160" loading="lazy" decoding="async" alt="Standing waves on a string fixed at both ends: the fundamental (1 loop), the second harmonic (2 loops) and the fourth harmonic (4 loops). The points that never move are the nodes. Each higher harmonic adds one node and has a higher frequency.">
+    <figcaption>Standing waves on a string fixed at both ends: the fundamental (1 loop), the second harmonic (2 loops) and the fourth harmonic (4 loops). The points that never move are the nodes. Each higher harmonic adds one node and has a higher frequency. <span class="lb-credit">Newman, Figure 10.17</span></figcaption>
+  </figure>
+</div><!-- /sem34 -->
+  <p>When two or more waves are in the same place, the total disturbance is the <strong>sum</strong> of the separate disturbances (<strong>superposition</strong>). The result is called <strong>interference</strong>.</p>
+  <div class="lb-table-wrap"><table class="lb-table">
+    <thead><tr><th scope="col">Case</th><th scope="col">Result</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">In phase</th><td>Constructive: amplitudes add (two equal waves give 2A; intensity four times one wave)</td></tr>
+      <tr><th scope="row">180° out of phase, equal amplitude</th><td>Destructive: complete cancellation</td></tr>
+      <tr><th scope="row">180° out of phase, unequal amplitude</th><td>Partial cancellation: amplitude |A₁ - A₂|</td></tr>
+      <tr><th scope="row">Slightly different frequencies</th><td>Beats: slow variation at the <strong>difference</strong> frequency</td></tr>
+    </tbody>
+  </table></div>
+  <h3>Standing waves and resonant frequencies</h3>
+  <ul>
+    <li>Two waves with the same frequency and amplitude travelling in <strong>opposite directions</strong> make a <strong>standing wave</strong>: the pattern does not travel. Points that never move are <strong>nodes</strong>.</li>
+    <li>A string fixed at both ends supports standing waves only at <strong>resonant frequencies</strong>: λₙ = 2L/n and fₙ = n·f₁ (n = 1, 2, 3 …).</li>
+    <li>n = 1 is the <strong>fundamental</strong> (first harmonic). The second harmonic is the first overtone, the third harmonic the second overtone.</li>
+    <li>Hollow pipes such as a flute also have standing sound waves at resonant frequencies.</li>
+  </ul>
+  <aside class="lb-box lb-key">
+    <span class="lb-box-title">Worked example</span>
+    <p>Guitar string, 0.7 m between fixed points, fundamental 330 Hz: λ = 2 × 0.7 = 1.4 m, so v = λf = 1.4 × 330 = <strong>462 m/s</strong>.</p>
+  </aside>
+<aside class="lb-box lb-video" data-auto="video">
+    <span class="lb-box-title">Watch: explains the section above</span>
+    <ul>
+    <li><a href="https://www.youtube.com/watch?v=eW5VGGJuWtQ&amp;t=60s" target="_blank" rel="noopener">Professor Dave Explains · Interference, Reflection, and Diffraction</a>
+      <span class="lb-when">Watch from 1:00 to 4:09: how waves add up and make interference patterns.</span></li>
+    <li><a href="https://www.youtube.com/watch?v=0Rfushlee0U&amp;t=56s" target="_blank" rel="noopener">Professor Dave Explains · Standing Waves and Harmonics</a>
+      <span class="lb-when">Watch from 0:56 to 2:02: standing waves, nodes and antinodes.</span></li>
+    </ul>
+  </aside>
+</section>
+
+<section class="lb-section" id="coherence">
+  <h2>Coherence</h2>
+  <p>For waves to give a stable interference pattern, their phase difference must be well defined in time and space. Such waves are <strong>coherent</strong>.</p>
+  <ul>
+    <li><strong>Incoherent</strong> beams have no definite phase relation: there are no fringes and the intensities simply add (I = I₁ + I₂).</li>
+    <li><strong>Spatial coherence</strong>: fixed phase across the width of the beam. <strong>Temporal coherence</strong>: fixed phase along the direction of travel, over the coherence time.</li>
+    <li>A laser beam approaches a coherent plane wave. Light from an incandescent filament is incoherent.</li>
+  </ul>
+  <h3>Young's double-slit experiment</h3>
+  <ul>
+    <li>Light from two close slits overlaps on a screen. Bright fringes appear where the path difference is a whole number of wavelengths: <strong>d sin θ = mλ</strong> (m = 0 is the central maximum, with zero path difference).</li>
+    <li>Dark fringes occur at odd multiples of half a wavelength.</li>
+  </ul>
+  <h3>Thin-film interference</h3>
+  <ul>
+    <li>Light reflected from the top and bottom of a thin film (oil on water) has a path difference of about 2nt, so some colours reinforce and others cancel.</li>
+    <li>Optical path = sum of n × d. In a medium the wavelength is λ = c/(nf).</li>
+  </ul>
+</section>
+
+<section class="lb-section" id="diffraction">
+  <h2>Diffraction</h2>
+  <p><strong>Diffraction</strong> is the spreading of a wave around an obstacle or through an opening.</p>
+  <ul>
+    <li>The <strong>longer the wavelength</strong>, the more the wave spreads.</li>
+    <li>Strong spreading needs an opening or obstacle <strong>comparable to or smaller than the wavelength</strong>. A large opening lets a plane wave pass almost unchanged.</li>
+    <li>Sound (long wavelength) bends round a pillar; light (about 500 nm) does not. So you can hear but not see behind a pillar.</li>
+    <li>Objects smaller than the wavelength give almost no reflection: the wave diffracts around them.</li>
+    <li>Focusing: the focused spot cannot be smaller than about <strong>λ/2</strong>.</li>
+  </ul>
+  <h3>Resolution</h3>
+  <ul>
+    <li>A point source viewed through an aperture gives a bright disk with rings. Two points are resolvable if their separation angle is at least <strong>θ = 1.22 λ/d</strong> (d = aperture diameter).</li>
+    <li>Green light (500 nm) and a 0.5 cm iris: 1.22 × 10⁻⁴ rad. Most people only resolve about 5 × 10⁻⁴ rad, because of lens imperfections and the retinal structure.</li>
+  </ul>
+  <h3>X-ray diffraction</h3>
+  <ul>
+    <li>Atoms in a crystal scatter X-rays. The scattered waves interfere constructively in some directions and destructively in others. The pattern gives the distances between atoms.</li>
+    <li>This is how Rosalind Franklin's data led to the 1953 DNA double helix.</li>
+  </ul>
+<aside class="lb-box lb-video" data-auto="video">
+    <span class="lb-box-title">Watch: explains the section above</span>
+    <ul>
+    <li><a href="https://www.youtube.com/watch?v=1bHipDSHVG4" target="_blank" rel="noopener">Bozeman Science · Wave Diffraction</a>
+      <span class="lb-when">Watch from 0:00 to 2:15: how waves spread around obstacles and through slits.</span></li>
+    </ul>
+  </aside>
+</section>
+
+<section class="lb-section" id="boundary">
+  <h2>Reflection and refraction</h2>
+  <p>When a wave reaches the boundary between two media, part is reflected and part enters the second medium.</p>
+  <h3>Reflection</h3>
+  <ul>
+    <li>The <strong>angle of reflection equals the angle of incidence</strong>.</li>
+    <li><strong>Specular</strong> (mirror-like) if the surface irregularities are smaller than λ; <strong>diffuse</strong> if they are larger (light from paper).</li>
+  </ul>
+  <h3>Refraction</h3>
+  <ul>
+    <li>An oblique wave changes direction in the new medium because its <strong>speed changes</strong>. The <strong>frequency stays the same</strong>; the wavelength changes (λ = v/f).</li>
+    <li>Refractive index: <strong>n = c/v</strong>, always greater than 1 in a material. Snell's law: sin θ₁ / sin θ₂ = n₂ / n₁.</li>
+    <li>Entering a higher index (air to glass): slower light, smaller angle of refraction, ray bends <strong>towards the normal</strong>.</li>
+    <li>Sound: from air to water at a right angle only about <strong>0.1%</strong> of the energy enters; 99.9% is reflected. Water is a good barrier to sound.</li>
+  </ul>
+<aside class="lb-box lb-video" data-auto="video">
+    <span class="lb-box-title">Watch: explains the section above</span>
+    <ul>
+    <li><a href="https://www.youtube.com/watch?v=y55tzg_jW9I&amp;t=26s" target="_blank" rel="noopener">Khan Academy · Refraction and Snell's law | Geometric optics | Physics | Khan Academy</a>
+      <span class="lb-when">Watch from 0:26 to 8:55: refraction and Snell's law.</span></li>
+    </ul>
+  </aside>
+</section>
+
+<section class="lb-section" id="em">
+  <h2>Electromagnetic waves</h2>
+  <ul>
+    <li>Produced by <strong>accelerating electric charges</strong>. They are transverse and need no medium; speed in vacuum <strong>c = 3 × 10⁸ m/s</strong>.</li>
+    <li>For all of them c = fλ, so frequency and wavelength are <strong>inversely proportional</strong>. Photon energy rises with frequency (E = hf).</li>
+    <li>Order from low to high frequency: radio waves, microwaves, infrared, visible light, ultraviolet, X-rays, gamma rays.</li>
+    <li>Visible light is a narrow window, about <strong>400-700 nm</strong>.</li>
+  </ul>
+  <aside class="lb-box lb-watch">
+    <span class="lb-box-title">Watch out</span>
+    <p>The visible range is given as about 400-700 nm by Davidovits and 380-750 nm by Goldfarb. Both are approximate; use 400-700 nm if asked for a single figure.</p>
+  </aside>
+</section>
+
+<section class="lb-section" id="rhythm">
+  <h2>Biological rhythms</h2>
+  <ul>
+    <li>Periodic vibration also occurs in biology. <strong>Circadian rhythms</strong> are the wake-sleep and other time rhythms of the body, following the night-day cycle (about 24 hours).</li>
+    <li>Light entering the eye gives the brain the information that sets these rhythms.</li>
+  </ul>
+</section>
+
+<section class="lb-section" id="numbers">
+  <h2>Numbers to remember</h2>
+  <div class="lb-table-wrap"><table class="lb-table">
+    <thead><tr><th scope="col">Number</th><th scope="col">Meaning</th></tr></thead>
+    <tbody>
+      <tr><td>T = 1/f; 1 Hz = 1 cycle/s</td><td>Period and frequency</td></tr>
+      <tr><td>below about 10°</td><td>Small-angle limit for a simple pendulum as SHM</td></tr>
+      <tr><td>1.6 s</td><td>Period of a 90 cm leg as a pendulum</td></tr>
+      <tr><td>v = λf</td><td>All waves</td></tr>
+      <tr><td>about 3.3 × 10⁴ cm/s; 1.4 × 10⁵ cm/s</td><td>Speed of sound in air at 20 °C; in water</td></tr>
+      <tr><td>3 × 10⁸ m/s</td><td>Speed of light in vacuum</td></tr>
+      <tr><td>n = c/v</td><td>Refractive index</td></tr>
+      <tr><td>0.1%</td><td>Share of sound energy entering water from air (right angle)</td></tr>
+      <tr><td>2L/n; n·f₁</td><td>Wavelength and frequency of the nth harmonic on a fixed string</td></tr>
+      <tr><td>λ/2</td><td>Smallest focused spot</td></tr>
+      <tr><td>1.22 λ/d</td><td>Diffraction-limited resolvable angle</td></tr>
+      <tr><td>400-700 nm</td><td>Visible light</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section class="lb-section" id="confused">
+  <h2>Commonly confused</h2>
+  <div class="lb-table-wrap"><table class="lb-table">
+    <thead><tr><th scope="col">Pair</th><th scope="col">How to tell them apart</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Period vs frequency</th><td>Period is seconds per cycle; frequency is cycles per second; they are inverses</td></tr>
+      <tr><th scope="row">Natural vs driving frequency</th><td>Natural belongs to the system; driving belongs to the outside force. Resonance needs them close</td></tr>
+      <tr><th scope="row">Restoring vs damping force</th><td>Restoring pulls to equilibrium (proportional to displacement); damping opposes velocity</td></tr>
+      <tr><th scope="row">Transverse vs longitudinal</th><td>Perpendicular vs parallel to the direction of travel</td></tr>
+      <tr><th scope="row">Mechanical vs electromagnetic</th><td>Mechanical needs a medium (sound, string); electromagnetic does not</td></tr>
+      <tr><th scope="row">Interference vs diffraction</th><td>Interference: waves add. Diffraction: one wave spreads at an edge or opening</td></tr>
+      <tr><th scope="row">Reflection vs refraction</th><td>Reflection returns the wave (angle in = angle out); refraction bends the transmitted wave because the speed changes</td></tr>
+      <tr><th scope="row">Beats vs standing waves</th><td>Beats: two nearby frequencies, same direction. Standing wave: same frequency, opposite directions</td></tr>
+      <tr><th scope="row">Spatial vs temporal coherence</th><td>Spatial: phase across the beam. Temporal: phase along the beam over time</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section class="lb-section" id="clinic">
+  <h2>In the clinic</h2>
+  <aside class="lb-box lb-clinic">
+    <span class="lb-box-title">In the clinic</span>
+    <p><strong>Night-shift work.</strong> A circadian rhythm out of step with the night-day cycle is linked to more cardiovascular and gastrointestinal problems, metabolic syndrome and some cancers in night-shift workers.</p>
+  </aside>
+  <aside class="lb-box lb-clinic">
+    <span class="lb-box-title">In the clinic</span>
+    <p><strong>Seeing detail.</strong> Diffraction would let the eye resolve about 1.2 × 10⁻⁴ rad, yet most people manage about 5 × 10⁻⁴ rad. Lens imperfections and the structure of the retina limit real vision more than diffraction does.</p>
+  </aside>
+  <aside class="lb-box lb-clinic">
+    <span class="lb-box-title">In the clinic</span>
+    <p><strong>X-ray crystallography.</strong> Diffraction of X-rays by a crystal of a biomolecule gives a pattern of constructive and destructive interference from which atomic distances are calculated.</p>
+  </aside>
+</section>
+
+<section class="lb-section" id="traps">
+  <h2>Exam traps</h2>
+  <aside class="lb-box lb-trap">
+    <span class="lb-box-title">Exam traps</span>
+    <ul>
+      <li>0.5 Hz means a period of <strong>2 s</strong> (T = 1/f), not 0.5 s.</li>
+      <li>A pendulum's period does not depend on the <strong>mass</strong> of the bob.</li>
+      <li>Damping does not change the period much; it reduces the <strong>amplitude and energy</strong>.</li>
+      <li>Sound is not electromagnetic. Sound in air or water is <strong>longitudinal only</strong>.</li>
+      <li>At a boundary the <strong>frequency</strong> stays constant; speed and wavelength change.</li>
+      <li>Doubling the amplitude gives <strong>four times</strong> the energy or intensity.</li>
+      <li>Beat frequency is the <strong>difference</strong>, not the sum.</li>
+      <li>EM radiation: higher frequency means <strong>shorter</strong> wavelength and more energy.</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="lb-card" id="terms" aria-labelledby="terms-title">
+  <h2 id="terms-title">Key terms</h2>
+  <p class="lb-terms"><strong>Period</strong>: time for one cycle · <strong>Frequency</strong>: cycles per second (Hz) · <strong>Amplitude</strong>: maximum displacement · <strong>Phase</strong>: position within a cycle · <strong>Simple harmonic motion</strong>: motion under a linear restoring force · <strong>Natural frequency</strong>: frequency of a free system · <strong>Damping</strong>: energy loss by friction · <strong>Resonance</strong>: large amplitude when driving frequency is near natural frequency · <strong>Wavelength</strong>: distance between equal points of a wave · <strong>Transverse wave</strong>: medium moves perpendicular to travel · <strong>Longitudinal wave</strong>: medium moves along the direction of travel · <strong>Superposition</strong>: waves add at each point · <strong>Interference</strong>: result of overlapping waves · <strong>Beats</strong>: slow variation from two close frequencies · <strong>Standing wave</strong>: stationary pattern from opposite waves · <strong>Node</strong>: point of zero amplitude · <strong>Harmonic</strong>: resonant frequency n × f₁ · <strong>Coherent</strong>: fixed phase relation · <strong>Diffraction</strong>: spreading around edges and openings · <strong>Reflection</strong>: wave returned from a boundary · <strong>Refraction</strong>: change of direction due to change of speed · <strong>Refractive index</strong>: n = c/v · <strong>Circadian rhythm</strong>: roughly 24 hour body cycle.</p>
+</section>
+
+<details class="lb-slidemap"><summary>Book coverage (no deck)</summary>
+  <ul>
+    <li data-pages="249-250">Oscillations and simple harmonic motion (Newman)</li>
+    <li data-pages="48-50">Pendulum model of walking (Davidovits)</li>
+    <li data-pages="250-254">Damping, driving force and resonance (Newman)</li>
+    <li data-pages="173-175">Waves, sound, v = λf (Davidovits)</li>
+    <li data-pages="254-258">Wave concepts and waves on a string (Newman)</li>
+    <li data-pages="258-263">Superposition, interference, beats, standing waves (Newman)</li>
+    <li data-pages="543-549">Coherence, double slit, thin films (Newman)</li>
+    <li data-pages="176-178">Reflection, refraction, interference, diffraction (Davidovits)</li>
+    <li data-pages="240-241">Diffraction and resolution of the eye (Davidovits)</li>
+    <li data-pages="327">Snell's law and refractive index (Davidovits)</li>
+    <li data-pages="488-489">Electromagnetic waves and spectrum (Newman)</li>
+    <li data-pages="43-44">X-ray diffraction (Goldfarb)</li>
+    <li data-pages="252">Circadian rhythms (Davidovits)</li>
+  </ul>
+</details>
+</article>

@@ -1,0 +1,11 @@
+{
+ "oscillation": [
+  ["gZ_KnZHCn4M","Professor Dave Explains","Simple Harmonic Motion: Hooke's Law","0:00","end","simple harmonic motion with springs and pendulums"],
+  ["sBepgeA5VO0","Dan the Tutor","Pendulums and Simple Harmonic Motion (Physics)","1:25","4:42","the pendulum equations and what changes its period"]],
+ "damping": [["y0YFw9ZzSyM","Science Shorts","Damping & Resonance - A-level Physics","0:00","end","light, heavy and critical damping, and resonance"]],
+ "interference": [
+  ["eW5VGGJuWtQ","Professor Dave Explains","Interference, Reflection, and Diffraction","1:00","4:09","how waves add up and make interference patterns"],
+  ["0Rfushlee0U","Professor Dave Explains","Standing Waves and Harmonics","0:56","2:02","standing waves, nodes and antinodes"]],
+ "diffraction": [["1bHipDSHVG4","Bozeman Science","Wave Diffraction","0:00","2:15","how waves spread around obstacles and through slits"]],
+ "boundary": [["y55tzg_jW9I","Khan Academy","Refraction and Snell's law | Geometric optics | Physics | Khan Academy","0:26","8:55","refraction and Snell's law"]]
+}

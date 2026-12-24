@@ -1,0 +1,35 @@
+{
+ "four": [
+  [
+   "sem34/body-systems-3/physiology/lec12/clotting-process-steps.jpg",
+   "Clotting in a cut blood vessel, in five steps: the vessel is severed, platelets stick together, fibrin appears, a fibrin clot forms, and the clot retracts.",
+   "Lecture slide 9 (Guyton and Hall, Figure 37-1)"
+  ]
+ ],
+ "platelets": [
+  [
+   "sem34/body-systems-3/physiology/lec12/platelet-plug.jpg",
+   "How a platelet plug forms. Platelets stick to the damaged wall through von Willebrand factor (vWF) and GpIb, change shape, release ADP, PAF and thromboxane A2, and recruit more platelets, which clump together (aggregation).",
+   "Guyton and Hall, Figure 37-1"
+  ]
+ ],
+ "clotting": [
+  [
+   "sem34/body-systems-3/physiology/lec12/prothrombin-to-fibrin.jpg",
+   "Prothrombin activator turns prothrombin into thrombin (with Ca2+). Thrombin turns fibrinogen into fibrin monomer, which forms fibrin fibres. Thrombin also activates fibrin-stabilizing factor, which cross-links the fibres into a strong clot.",
+   "Lecture slide 13 (Guyton and Hall, Figure 37-2)"
+  ]
+ ],
+ "pathways": [
+  [
+   "sem34/body-systems-3/physiology/lec12/extrinsic-pathway.jpg",
+   "The extrinsic pathway. Tissue trauma releases tissue factor, which with factor VII activates factor X. Activated X plus factor V forms prothrombin activator, which makes thrombin. Thrombin feeds back to activate factor V.",
+   "Lecture slide 22 (Guyton and Hall, Figure 37-3)"
+  ],
+  [
+   "sem34/body-systems-3/physiology/lec12/intrinsic-pathway.jpg",
+   "The intrinsic pathway. Blood trauma or collagen contact activates factor XII, then XI, then IX. With factor VIII it activates factor X, and the path joins the common step that forms prothrombin activator.",
+   "Lecture slide 25 (Guyton and Hall, Figure 37-4)"
+  ]
+ ]
+}

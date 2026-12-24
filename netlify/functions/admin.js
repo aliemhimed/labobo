@@ -68,9 +68,12 @@ const BANKS = [
   { subject: 'Clinical & Professional Skills II', semester: '2', tables: ['clinical_skills_2'] },
   { subject: 'Scientific Reasoning', semester: '2', tables: ['scientific_reasoning'] },
   { subject: 'History of Medicine', semester: '1 & 2', tables: ['history_of_medicine'] },
-  { subject: 'GCT III', semester: '3', tables: ['gct3_biochemistry', 'gct3_immunology', 'gct3_biophysics'] },
+  { subject: 'GCT III', semester: '3', tables: ['gct3_biochemistry', 'gct3_immunology', 'gct3_biophysics', 'gct3_histology'] },
+  { subject: 'Body Systems III', semester: '3', tables: ['bs3_anatomy', 'bs3_physiology', 'bs3_imaging'] },
+  { subject: 'Clinical & Professional Skills III', semester: '3', tables: ['clinical_skills_3'] },
   { subject: 'GCT IV', semester: '4', tables: ['gct4_immunology', 'gct4_microbiology'] },
   { subject: 'Body Systems IV', semester: '4', tables: ['bs4_anatomy', 'bs4_physiology', 'bs4_imaging'] },
+  { subject: 'Clinical & Professional Skills IV', semester: '4', tables: ['clinical_skills_4'] },
 ];
 
 const BANK_TABLES = new Set(BANKS.flatMap((b) => b.tables));
@@ -82,7 +85,8 @@ const TABLE_PART = {
   gct2_biochemistry: 'Biochemistry', gct2_genetics: 'Genetics', gct2_molecular_biology: 'Molecular Biology', gct2_histology: 'Histology',
   bs_anatomy: 'Anatomy', bs_physiology: 'Physiology', bs_imaging: 'Imaging',
   bs2_anatomy: 'Anatomy', bs2_physiology: 'Physiology', bs2_imaging: 'Imaging',
-  gct3_biochemistry: 'Biochemistry', gct3_immunology: 'Immunology', gct3_biophysics: 'Biophysics',
+  gct3_biochemistry: 'Biochemistry', gct3_immunology: 'Immunology', gct3_biophysics: 'Biophysics', gct3_histology: 'Histology',
+  bs3_anatomy: 'Anatomy', bs3_physiology: 'Physiology', bs3_imaging: 'Imaging',
   gct4_immunology: 'Immunology', gct4_microbiology: 'Microbiology',
   bs4_anatomy: 'Anatomy', bs4_physiology: 'Physiology', bs4_imaging: 'Imaging',
 };
@@ -776,7 +780,7 @@ async function bankTopicsView(table) {
   return { topics };
 }
 
-const WITH_DISPLAY_TOPIC = ['clinical_skills', 'clinical_skills_2'];
+const WITH_DISPLAY_TOPIC = ['clinical_skills', 'clinical_skills_2', 'clinical_skills_3', 'clinical_skills_4'];
 
 /* Copies a shared question into a bank lecture, so every student can practise it. */
 async function approveShared(body, caller) {

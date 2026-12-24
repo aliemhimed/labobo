@@ -252,12 +252,47 @@ export const SUBJECTS = {
     sessionSubject: 'GCT III',
     semester: '3',
     examLengths: [30, 60, 90, 120, 150, 180, 210],
-    // Exam weighting (points): Immunology 6, Biophysics 6, Biochemistry 4 (Histology 4, not yet added).
-    ratio: { Immunology: 3, Biophysics: 3, Biochemistry: 2 },
+    // Exam weighting (points): Immunology 6, Biophysics 6, Biochemistry 4, Histology 4.
+    ratio: { Immunology: 3, Biophysics: 3, Biochemistry: 2, Histology: 2 },
     sources: [
       { table: 'gct3_biochemistry', subject: 'Biochemistry' },
       { table: 'gct3_immunology', subject: 'Immunology' },
       { table: 'gct3_biophysics', subject: 'Biophysics' },
+      { table: 'gct3_histology', subject: 'Histology' },
+    ],
+  },
+
+  'body-systems-3': {
+    path: 'body-systems-3',
+    title: 'Body Systems III MCQ',
+    description: 'Digestive System, Blood & Lymphatics — Anatomy, Physiology & Medical Imaging',
+    docTitle: 'Body Systems III — Studywith Labobo',
+    storagePrefix: 'bs3',
+    leaderboardSubject: 'Body Systems III',
+    sessionSubject: 'Body Systems III',
+    semester: '3',
+    examLengths: [30, 60, 90, 120, 150, 180, 210],
+    ratio: { Anatomy: 2, Physiology: 2, 'Medical Imaging': 1 },
+    sources: [
+      { table: 'bs3_anatomy', subject: 'Anatomy' },
+      { table: 'bs3_physiology', subject: 'Physiology' },
+      { table: 'bs3_imaging', subject: 'Medical Imaging' },
+    ],
+  },
+
+  'clinical-3': {
+    path: 'clinical-3',
+    title: 'Clinical & Professional Skills 3',
+    description: 'Cardiovascular & respiratory examination, ECG, airway & emergency procedures',
+    docTitle: 'Clinical & Professional Skills III — Studywith Labobo',
+    storagePrefix: 'clin3',
+    leaderboardSubject: 'Clinical & Professional Skills III',
+    sessionSubject: 'Clinical & Professional Skills III',
+    semester: '3',
+    examLengths: [10, 20, 30, 45, 60, 75, 90, 120, 180],
+    ratio: { 'Clinical & Professional Skills III': 1 },
+    sources: [
+      { table: 'clinical_skills_3', subject: 'Clinical & Professional Skills III', displayTopic: true },
     ],
   },
 
@@ -293,6 +328,22 @@ export const SUBJECTS = {
       { table: 'bs4_anatomy', subject: 'Anatomy' },
       { table: 'bs4_physiology', subject: 'Physiology' },
       { table: 'bs4_imaging', subject: 'Medical Imaging' },
+    ],
+  },
+
+  'clinical-4': {
+    path: 'clinical-4',
+    title: 'Clinical & Professional Skills 4',
+    description: 'Feeding tubes, urinary procedures, gynaecological & obstetric examination',
+    docTitle: 'Clinical & Professional Skills IV — Studywith Labobo',
+    storagePrefix: 'clin4',
+    leaderboardSubject: 'Clinical & Professional Skills IV',
+    sessionSubject: 'Clinical & Professional Skills IV',
+    semester: '4',
+    examLengths: [10, 20, 30, 45, 60, 75, 90, 120, 180],
+    ratio: { 'Clinical & Professional Skills IV': 1 },
+    sources: [
+      { table: 'clinical_skills_4', subject: 'Clinical & Professional Skills IV', displayTopic: true },
     ],
   },
 

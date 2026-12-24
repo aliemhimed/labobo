@@ -1,0 +1,8 @@
+{
+ "innate": [["sem34/gct-3/immunology/lec01/timeline.jpg", "Time after infection. Innate defences (epithelial barriers, phagocytes, mast cells, complement, dendritic cells, NK cells) act within hours. Adaptive immunity (B cells making antibodies, T cells becoming effector T cells) takes days.", "Lecture slide 5"]],
+ "adaptive": [["sem34/gct-3/immunology/lec01/clonal-selection.jpg", "Clonal selection: many lymphocyte clones, each with its own receptor, already exist before any infection. Antigen X selects only the matching clone, which multiplies and makes anti-X antibody.", "Lecture slide 16"]],
+ "types": [["sem34/gct-3/immunology/lec01/humoral-cell.jpg", "Humoral immunity: B cells make antibodies against extracellular microbes. Cell-mediated immunity: helper T cells activate phagocytes, and cytotoxic T cells kill infected cells.", "Lecture slide 25"]],
+ "activepassive": [["sem34/gct-3/immunology/lec01/active-passive.jpg", "Active immunity comes from the person's own response to a microbe or vaccine and gives specificity and memory. Passive immunity (transferred serum antibodies) is specific but gives no memory.", "Lecture slide 29"]],
+ "phases": [["sem34/gct-3/immunology/lec01/phases.jpg", "Phases of the adaptive response over about 21 days: antigen recognition, lymphocyte activation (clonal expansion and differentiation), antigen elimination, contraction by apoptosis, and memory cells.", "Lecture slide 31"]],
+ "antibodies": [["sem34/gct-3/immunology/lec01/antibody-functions.jpg", "Three ways antibodies protect: neutralization (blocks microbe attachment to cells), opsonization (promotes phagocytosis) and complement activation (C3b and the membrane attack complex).", "Lecture slide 40"]]
+}

@@ -184,7 +184,7 @@ function shuffled(question) {
 // ── Teacher: question bank and quizzes ─────────────────────────────────
 
 const BANK_COLS = 'id,ord,topic,q,options,answer,explanation,image,images';
-const WITH_DISPLAY_TOPIC = ['clinical_skills', 'clinical_skills_2'];
+const WITH_DISPLAY_TOPIC = ['clinical_skills', 'clinical_skills_2', 'clinical_skills_3', 'clinical_skills_4'];
 
 async function bankView(raw, teacher) {
   const tables = [...new Set(String(raw || '').split(',').map((t) => t.trim()).filter(Boolean))];

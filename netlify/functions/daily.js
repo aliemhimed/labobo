@@ -43,14 +43,17 @@ const SUBJECT_TABLES = {
   'body-systems-2': ['bs2_anatomy', 'bs2_physiology', 'bs2_imaging'],
   'clinical-2': ['clinical_skills_2'],
   'scientific-reasoning': ['scientific_reasoning'],
-  'gct-3': ['gct3_biochemistry', 'gct3_immunology', 'gct3_biophysics'],
+  'gct-3': ['gct3_biochemistry', 'gct3_immunology', 'gct3_biophysics', 'gct3_histology'],
+  'body-systems-3': ['bs3_anatomy', 'bs3_physiology', 'bs3_imaging'],
+  'clinical-3': ['clinical_skills_3'],
   'gct-4': ['gct4_immunology', 'gct4_microbiology'],
   'body-systems-4': ['bs4_anatomy', 'bs4_physiology', 'bs4_imaging'],
+  'clinical-4': ['clinical_skills_4'],
   'history-of-medicine': ['history_of_medicine'],
 };
 
 const BASE_COLS = 'id,ord,topic,q,options,answer,explanation,image,images,option_notes';
-const TABLES_WITH_DISPLAY_TOPIC = ['clinical_skills', 'clinical_skills_2'];
+const TABLES_WITH_DISPLAY_TOPIC = ['clinical_skills', 'clinical_skills_2', 'clinical_skills_3', 'clinical_skills_4'];
 const selectFor = (t) => (TABLES_WITH_DISPLAY_TOPIC.includes(t) ? `${BASE_COLS},display_topic` : BASE_COLS);
 const topicOf = (row) => row.display_topic || row.topic || '';
 

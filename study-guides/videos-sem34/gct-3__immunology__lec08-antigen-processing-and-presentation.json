@@ -1,0 +1,10 @@
+{
+ "mhc": [["7Zo2nv41pV4","Osmosis from Elsevier","MHC class I and MHC class II molecules","0:00","2:58","what MHC molecules are, their genes and where they are found"]],
+ "class1": [
+  ["7Zo2nv41pV4","Osmosis from Elsevier","MHC class I and MHC class II molecules","2:58","5:51","MHC class I and presenting antigens made inside the cell"],
+  ["soWtpAO1Nr0","Armando Hasudungan","Immunology - MHC I Processing","0:00","end","proteasome, TAP, loading the peptide and the CD8 T cell"]],
+ "class2": [
+  ["7Zo2nv41pV4","Osmosis from Elsevier","MHC class I and MHC class II molecules","5:51","8:11","MHC class II and presenting antigens taken up from outside"],
+  ["TMnkihN6zVM","Armando Hasudungan","Immunology - MHC II Processing","0:08","end","endosome processing, the invariant chain and the CD4 T cell"]],
+ "cross": [["awmcGGJCNN0","Animated biology With arpan","Cross-presentation of exogenous antigen (MHC cross-presentation by dendritic cells)","0:00","end","how dendritic cells show outside antigen on MHC class I"]]
+}

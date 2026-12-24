@@ -1,0 +1,6 @@
+{
+ "dipole": [["sem34/gct-3/biophysics/lec14/water-dipole.jpg", "A water molecule is a permanent dipole. The oxygen (red) carries a partial negative charge and the two hydrogens (blue) each carry a partial positive charge, so the centres of positive and negative charge are apart.", "Newman, Figure 15.7"]],
+ "hbond": [["sem34/gct-3/biophysics/lec14/water-hbond-cluster.jpg", "A cluster of water molecules joined by hydrogen bonds (dotted lines). Each water has two hydrogens, so it can make two hydrogen bonds. These bonds are weak and keep breaking and re-forming.", "Newman, Figure 13.5"]],
+ "aromatic": [["sem34/gct-3/biophysics/lec14/lennard-jones-curve.jpg", "The Lennard-Jones potential energy (PE) between two neutral atoms as the distance r changes. At very short distance the energy rises steeply (steric repulsion). The minimum is the equilibrium distance. Beyond it the weak dispersion attraction fades to zero.", "Newman, Figure 15.12"]],
+ "hydro": [["sem34/gct-3/biophysics/lec14/lipid-bilayer-models.jpg", "Two models of a lipid bilayer. The polar heads (red and purple) face the water on both surfaces and the hydrocarbon tails are buried inside, away from water. The right model also shows a helical protein crossing the membrane. This is the hydrophobic effect at work.", "Newman, Figure 15.18"]]
+}

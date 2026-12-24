@@ -1,0 +1,7 @@
+{
+ "resting": [["sem34/gct-3/biophysics/lec06/polarisation.jpg", "A microelectrode inside the cell measures the membrane potential. At rest it reads about -60 mV (inside negative). A more negative reading (-90 mV) is hyperpolarization; a less negative reading (-30 mV) is depolarization.", "Lecture slide 7"]],
+ "ap": [["sem34/gct-3/biophysics/lec06/ap-permeability.jpg", "The action potential (blue) with the sodium permeability (red) and potassium permeability (green). Na+ permeability rises first and drives the upstroke; K+ permeability rises later and drives repolarization and the dip below rest.", "Lecture slide 20"]],
+ "sarcomere": [["sem34/gct-3/biophysics/lec06/sarcomere.jpg", "From muscle fascicle to fibre, myofibril and sarcomere. Look at the Z disks (ends of the sarcomere), the A band (thick filaments), the I band (thin filaments only), the H band and the M line.", "Lecture slide 29"]],
+ "contraction": [["sem34/gct-3/biophysics/lec06/cross-bridge.jpg", "The cross-bridge cycle in four steps: ATP is split and the myosin head is cocked (1-2), Pi is released and the head binds actin tightly (3), the power stroke moves the actin filament and ADP leaves (4), and new ATP binds to start again.", "Lecture slide 39"],
+  ["sem34/gct-3/biophysics/lec06/calcium-switch.jpg", "How Ca2+ switches contraction on. In relaxed muscle (A) tropomyosin blocks the actin. When Ca2+ binds troponin (B, C) tropomyosin moves away and the myosin head can bind actin.", "Lecture slide 40"]]
+}

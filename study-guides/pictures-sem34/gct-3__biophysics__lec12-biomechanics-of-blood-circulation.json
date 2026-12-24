@@ -1,0 +1,37 @@
+{
+ "bernoulli": [
+  [
+   "sem34/gct-3/biophysics/lec12/area-change-flow.jpg",
+   "Fluid flows through a pipe that gets narrower. The area A2 of segment 2 is smaller than A1 of segment 1, so the velocity v2 is greater than v1 (A1 v1 = A2 v2). By Bernoulli, the pressure in the narrow part is lower.",
+   "Davidovits, Figure 8.1"
+  ]
+ ],
+ "poiseuille": [
+  [
+   "sem34/gct-3/biophysics/lec12/laminar-profile.jpg",
+   "Laminar flow in a tube. The arrows show the velocity: zero at the wall, longest in the centre. This curved (parabolic) profile is caused by viscous friction.",
+   "Davidovits, Figure 8.2"
+  ]
+ ],
+ "circuit": [
+  [
+   "sem34/gct-3/biophysics/lec12/circulation-routes.jpg",
+   "The circulation. The right heart sends blood to the lungs (pulmonary artery and vein). The left heart sends blood through the aorta to the head and arms, the abdominal organs and the legs, and it returns to the right atrium. Dark red shows vessels leaving the heart (arteries), pink shows vessels returning to it (veins).",
+   "Davidovits, Figure 8.4"
+  ]
+ ],
+ "gravity": [
+  [
+   "sem34/gct-3/biophysics/lec12/pressure-lying-standing.jpg",
+   "Blood pressure lying down and standing. Lying, the pressure is the same everywhere and supports a blood column of about 129 cm. Standing, the column is higher at the feet (259 cm) and lower at the head (79 cm) because of the weight of the blood.",
+   "Davidovits, Figure 8.5"
+  ]
+ ],
+ "disease": [
+  [
+   "sem34/gct-3/biophysics/lec12/atherosclerosis-artery.jpg",
+   "A small artery blocked by atherosclerosis (H&E). The pale plaque, rich in cholesterol, fills most of the wall and leaves only a small open channel (lumen). In the narrow part the blood speeds up and the pressure falls.",
+   "Newman, Figure 8.13"
+  ]
+ ]
+}

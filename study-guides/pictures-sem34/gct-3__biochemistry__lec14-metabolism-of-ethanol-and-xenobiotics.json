@@ -1,0 +1,7 @@
+{
+ "overview": [["sem34/gct-3/biochemistry/lec14/ethanol-pathway.jpg", "The main route of ethanol in the liver: ethanol becomes acetaldehyde (toxic) with alcohol dehydrogenase, then acetate with acetaldehyde dehydrogenase. Both steps use NAD and make NADH.", "Lecture slide 4"]],
+ "acetate": [["sem34/gct-3/biochemistry/lec14/acetate-fate.jpg", "What happens to acetate. The liver makes acetate from ethanol (ADH, then ALDH) and releases it into the blood. Muscle takes it up, ACS turns it into acetyl CoA, and the TCA cycle oxidises it to CO2.", "Lecture slide 8"]],
+ "meos": [["sem34/gct-3/biochemistry/lec14/meos.jpg", "The MEOS in the smooth ER. This system (CYP2E1) uses NADPH, H+ and O2 to oxidise ethanol to acetaldehyde, making NADP+ and water.", "Lecture slide 9"]],
+ "nadh": [["sem34/gct-3/biochemistry/lec14/nadh-effects.jpg", "How a high NADH/NAD+ ratio (grey box, from ethanol breakdown) changes liver metabolism: lactic acidosis, hypoglycaemia (no oxaloacetate for gluconeogenesis), ketoacidosis, and more fatty acids and triglycerides (fatty liver).", "Lecture slide 20"]],
+ "cirrhosis": [["sem34/gct-3/biochemistry/lec14/cirrhosis.jpg", "A healthy liver compared with compensated and decompensated cirrhosis. The cirrhotic liver is full of scar tissue and nodules, and the lost liver function is what causes the problems listed in the table.", "Lecture slide 25 (Cleveland Clinic)"]]
+}

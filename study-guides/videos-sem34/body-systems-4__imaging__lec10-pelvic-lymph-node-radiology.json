@@ -1,0 +1,14 @@
+{
+ "criteria": [
+  ["WSHBYGy59Zc","Radiology interesting","Morphological assessment of lymph nodes","0:00","end","size, shape and other signs that make a lymph node look abnormal"],
+  ["PTBLRNiECYw","Medical Basics","Abdominal CT Lymph Node Stations - How to read a CT","2:44","end","how to find retroperitoneal and pelvic lymph nodes on CT"]],
+ "bladder": [["VpVbCFtINas","ISMRM-ISMRT","ISMRM MR Academy - Bladder CA Staging","7:54","12:05","how MRI is used to stage bladder cancer"]],
+ "cervix": [["KLIV1LAcuC0","Dr. Sam's Imaging Library","Uterus MRI Normal Vs Abnormal Images | Uterine & Cervix Pathologies | Cancer Staging | Gynecology","26:14","31:33","cervical carcinoma on MRI and staging"]],
+ "endometrium": [["KLIV1LAcuC0","Dr. Sam's Imaging Library","Uterus MRI Normal Vs Abnormal Images | Uterine & Cervix Pathologies | Cancer Staging | Gynecology","31:33","end","endometrial carcinoma on MRI"]],
+ "vulva": [["YjX5pF5LhTA","Anatomy with Dr. Nikki","Lymphatic drainage of the female reproductive tract","1:12","2:44","inguinal lymph nodes and the areas they drain"]],
+ "testis": [["wqdXSSdkXXg","Sam Webster","Pelvic lymph nodes","8:55","10:16","why the testis drains to the para-aortic nodes"]],
+ "rectum": [
+  ["bp9rQv0BClA","Navigating Radiology","Rectal MRI: Intro to Expert, Rectal Cancer Staging","12:08","19:13","rectal anatomy and the mesorectal fascia on MRI"],
+  ["bp9rQv0BClA","Navigating Radiology","Rectal MRI: Intro to Expert, Rectal Cancer Staging","36:19","39:39","how lymph nodes are staged on rectal MRI"]],
+ "drainage": [["YjX5pF5LhTA","Anatomy with Dr. Nikki","Lymphatic drainage of the female reproductive tract","2:44","7:16","iliac and para-aortic lymph node drainage of the pelvic organs"]]
+}

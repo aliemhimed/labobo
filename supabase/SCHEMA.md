@@ -1,15 +1,15 @@
 # Live database schema (Supabase `boukmowybmtfqkinuvqj`, `public`)
 
-Snapshot taken 2026-11-24 from the live database; client_errors, push_subscriptions, option_notes and the Labobo Live tables added 2026-11-26. Read this instead of calling `list_tables`. To refresh it, run `supabase/schema-snapshot.sql` with the Supabase `execute_sql` tool and replace everything below this header with the `md` value it returns. Refresh after every migration.
+Snapshot taken 2026-11-24 from the live database; client_errors, push_subscriptions, option_notes and the Labobo Live tables added 2026-11-26, the Semester 3 and 4 banks added 2026-12-22. Read this instead of calling `list_tables`. To refresh it, run `supabase/schema-snapshot.sql` with the Supabase `execute_sql` tool and replace everything below this header with the `md` value it returns. Refresh after every migration.
 
 ## Tables
 Column notation: `name type`, `!` not null, `=default`. Tables with the same columns share a line.
 
 ### Question banks
-- **gct2_biochemistry, gct2_genetics, gct2_histology, gct2_molecular_biology, gct3_biochemistry, gct3_biophysics, gct3_immunology, gct4_immunology, gct4_microbiology, gct_biochemistry, gct_genetics, gct_histology, gct_molecular_biology**: id bigint!, ord integer!, topic text, q text!, options jsonb!, answer integer!, explanation text='', image text='', images jsonb='[]', created_at timestamptz=now()
-- **bs2_anatomy, bs2_imaging, bs2_physiology, bs4_anatomy, bs4_imaging, bs4_physiology, bs_anatomy, bs_imaging, bs_physiology, medicine_art**: same, but topic text!
+- **gct2_biochemistry, gct2_genetics, gct2_histology, gct2_molecular_biology, gct3_biochemistry, gct3_biophysics, gct3_histology, gct3_immunology, gct4_immunology, gct4_microbiology, gct_biochemistry, gct_genetics, gct_histology, gct_molecular_biology**: id bigint!, ord integer!, topic text, q text!, options jsonb!, answer integer!, explanation text='', image text='', images jsonb='[]', created_at timestamptz=now()
+- **bs2_anatomy, bs2_imaging, bs2_physiology, bs3_anatomy, bs3_imaging, bs3_physiology, bs4_anatomy, bs4_imaging, bs4_physiology, bs_anatomy, bs_imaging, bs_physiology, medicine_art**: same, but topic text!
 - **history_of_medicine, medical_chemistry, medical_physics, scientific_reasoning**: same, but topic text!, ord integer (nullable)
-- **clinical_skills, clinical_skills_2**: id bigint!, ord integer!, topic text!, display_topic text!, q text!, options jsonb!, answer integer!, explanation text='', image text='', images jsonb='[]', created_at timestamptz=now()
+- **clinical_skills, clinical_skills_2, clinical_skills_3, clinical_skills_4**: id bigint!, ord integer!, topic text!, display_topic text!, q text!, options jsonb!, answer integer!, explanation text='', image text='', images jsonb='[]', created_at timestamptz=now()
 
 - **All question banks** also have option_notes jsonb!='{}' (added 2026-11-26): why each wrong option is wrong, { "<option index>": "note" }. Filled for GCT I and Body Systems I lectures 8+ (scripts/option-notes.cjs).
 
@@ -64,8 +64,8 @@ Column notation: `name type`, `!` not null, `=default`. Tables with the same col
 bracket_fix_backup, semester4_length_fix_backup, gct4_immunology_options_backup_20261110, gct4_microbiology_options_backup_20261110, bs2_physiology_removed_20261110, qbank_fix_backup_20261111, semester1_quality_fix_backup, zz_done, zz_edits, zz_skip
 
 ## Row-level security policies
-- **Every question bank except clinical_skills / clinical_skills_2** (all 27 tables above): `<table>_public_read` [SELECT to public] using `now() < '2026-11-14 19:59:00+00' OR EXISTS (select 1 from free_topics f where f.tb = '<table>' and f.topic = <table>.topic)` — the timed lock: free for everyone before the lock time, afterwards only topics listed in `free_topics` (paid access goes through the Netlify functions with the service key).
-- **clinical_skills, clinical_skills_2**: same, but matching `free_topics.topic` against `coalesce(nullif(display_topic, ''), topic)`.
+- **Every question bank except the clinical_skills ones** (all 31 tables above): `<table>_public_read` [SELECT to public] using `now() < '2026-11-14 19:59:00+00' OR EXISTS (select 1 from free_topics f where f.tb = '<table>' and f.topic = <table>.topic)` — the timed lock: free for everyone before the lock time, afterwards only topics listed in `free_topics` (paid access goes through the Netlify functions with the service key).
+- **clinical_skills, clinical_skills_2, clinical_skills_3, clinical_skills_4**: same, but matching `free_topics.topic` against `coalesce(nullif(display_topic, ''), topic)`.
 - **free_topics**: `free_topics_public_read` [SELECT to public] using true
 - **profiles**: `profiles_select_own` [SELECT] and `profiles_update_own` [UPDATE] using `auth.uid() = id`
 - **realtime.messages**: `live_listen` [SELECT to authenticated] using extension = broadcast and live_can_listen(realtime.topic()) — Labobo Live private channels live:<room> (host + players), live-host:<room> (host only) and live-team:<room>:<team no> (that team + host); no INSERT policy, so clients cannot send

@@ -1,0 +1,7 @@
+{
+ "digeorge": [["sem34/gct-3/immunology/lec14/digeorge.jpg", "DiGeorge syndrome (22q11.2 deletion) affects many organs. Look at the facial features, cleft palate, heart defects (tetralogy of Fallot, truncus arteriosus), thymic aplasia or hypoplasia, and hypocalcemia.", "Lecture slide 4"]],
+ "thelper": [["sem34/gct-3/immunology/lec14/job-syndrome.jpg", "Job syndrome (STAT3 mutation, fewer Th17 cells) causes cold skin abscesses, eczema and lung infections. Look at the coarse face, retained primary teeth and fragile bones.", "Lecture slide 7"]],
+ "scid": [["sem34/gct-3/immunology/lec14/scid-maturation.jpg", "T and B cells develop from the common lymphoid progenitor (CLP). The boxes show the genes whose defects block each step. Defects at the first steps (gamma chain, JAK3, ADA, RAG1/RAG2, ARTEMIS) cause SCID.", "Abbas, Figure 21.1"]],
+ "was": [["sem34/gct-3/immunology/lec14/wiskott-aldrich.jpg", "Wiskott-Aldrich syndrome is X-linked. Look at the classic triad: recurrent infections, eczema and purpura (bleeding from low platelets). The WAS gene defect disturbs the actin cytoskeleton.", "Lecture slide 16"]],
+ "hiv": [["sem34/gct-3/immunology/lec14/hiv-course.jpg", "A: after the acute phase, virus in the plasma drops and stays low during clinical latency, but CD4+ T cells slowly fall. Opportunistic disease and AIDS follow when the CD4 count is low. B: the CTL and antibody responses peak at about 12 weeks.", "Abbas, Figure 21.8"]]
+}

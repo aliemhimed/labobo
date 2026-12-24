@@ -1,0 +1,453 @@
+<article class="lb-guide" lang="en" dir="ltr"
+         data-subject="gct-3" data-part="Biophysics" data-type="lecture"
+         data-lectures="12" data-topic="Biophys Lec 12: Biomechanics of Blood Circulation"
+         data-language="EN" data-version="1">
+
+<header class="lb-head">
+  <p class="lb-kicker">GCT III · Biophysics · Lecture 12</p>
+  <h1>Biomechanics of blood circulation</h1>
+  <p class="lb-lede">How physics describes the flow of blood. Bernoulli's equation and continuity (speed up, pressure down), viscosity and Poiseuille's law (flow depends on the fourth power of the radius), laminar and turbulent flow, the Reynolds number, and how pressure and velocity change along the circulation. Then what goes wrong in a stenosis or an aneurysm, how the heart's power is calculated, how a cuff measures blood pressure, and the special properties of blood as a fluid. Written from Davidovits chapter 8, Goldfarb chapter 12 and Newman chapters 8 and 9 (no deck for this week).</p>
+  <span class="lb-topic-name">Labobo topic: Biophys Lec 12: Biomechanics of Blood Circulation</span>
+</header>
+
+<section class="lb-card" aria-labelledby="sixty">
+  <h2 id="sixty">In 60 seconds</h2>
+  <ul>
+    <li><strong>Continuity</strong>: for an incompressible fluid, flow rate Q = A × v is the same everywhere, so a <strong>narrow vessel means fast flow</strong> (A1v1 = A2v2).</li>
+    <li><strong>Bernoulli</strong> (no friction): P + ρgh + ½ρv² = constant, which is energy conservation. <strong>Faster flow means lower pressure.</strong></li>
+    <li><strong>Poiseuille</strong> (viscous laminar flow): Q = πR⁴(P1 − P2) / 8ηL. Flow goes with <strong>R⁴</strong>; doubling the radius gives 16 times the flow, and halving it gives 16 times the pressure drop.</li>
+    <li><strong>Turbulence</strong> starts above a critical velocity (Reynolds number about 2000 to 3000). In the body it occurs normally only in the <strong>aorta</strong>, and in vessels that are abnormally narrowed. It makes noise (<strong>bruit</strong>) and wastes energy.</li>
+    <li><strong>Pressure</strong>: about 120/80 torr in the aorta (mean about 100), <strong>60 torr lost in the arterioles</strong>, about 30 torr at the capillaries, near zero at the heart on return. Blood velocity is lowest in the capillaries (largest total area).</li>
+    <li><strong>Stenosis</strong>: velocity up, local pressure down, turbulence above 80% narrowing. <strong>Aneurysm</strong>: velocity down, pressure up.</li>
+    <li><strong>Cuff method</strong>: first sound at the systolic pressure, sound fades at the diastolic pressure; the sounds come from turbulent flow in the partly squeezed artery.</li>
+  </ul>
+</section>
+
+<section class="lb-card" aria-labelledby="objectives">
+  <h2 id="objectives">Learning objectives</h2>
+  <p>Davidovits, Physics in Biology and Medicine 5e, chapter 8; Goldfarb, Biophysics Demystified, chapter 12; Newman, Physics of the Life Sciences, chapters 8 and 9 (reserve). Syllabus week XIII. By the end you can:</p>
+  <ul>
+    <li>use the continuity equation and Bernoulli's equation to predict how velocity and pressure change when a vessel narrows or widens;</li>
+    <li>apply Poiseuille's law and the Reynolds number to blood vessels, including the effect of the radius;</li>
+    <li>describe how pressure, velocity and flow change from the aorta to the veins, and the effect of body position;</li>
+    <li>explain the physics of arteriosclerosis, aneurysm and turbulent flow;</li>
+    <li>explain how blood pressure is measured with a cuff and how the power of the heart is estimated;</li>
+    <li>describe the main flow properties of blood: viscosity, haematocrit, non-Newtonian behaviour, pulsatile and bolus flow.</li>
+  </ul>
+</section>
+
+<nav class="lb-toc" aria-labelledby="toc-title">
+  <h2 id="toc-title">Contents</h2>
+  <ol>
+    <li><a href="#types">Types of flow and the circulation as a plumbing system</a></li>
+    <li><a href="#bernoulli">Continuity and Bernoulli's equation</a></li>
+    <li><a href="#poiseuille">Viscosity, laminar flow and Poiseuille's law</a></li>
+    <li><a href="#turbulence">Turbulent flow and the Reynolds number</a></li>
+    <li><a href="#circuit">The circulation and the heart</a></li>
+    <li><a href="#pressure">Blood pressure along the circuit</a></li>
+    <li><a href="#gravity">Body position and hydrostatic effects</a></li>
+    <li><a href="#control">Control of blood flow</a></li>
+    <li><a href="#energy">Energy and power of the heart</a></li>
+    <li><a href="#disease">Arteriosclerosis and aneurysm</a></li>
+    <li><a href="#measure">Measuring blood pressure</a></li>
+    <li><a href="#blood">Blood as a fluid</a></li>
+    <li><a href="#micro">Microfluidics</a></li>
+    <li><a href="#numbers">Numbers to remember</a></li>
+    <li><a href="#confused">Commonly confused</a></li>
+    <li><a href="#traps">Exam traps</a></li>
+    <li><a href="#terms">Key terms</a></li>
+  </ol>
+</nav>
+
+<section class="lb-section" id="types">
+  <h2>Types of flow and the circulation as a plumbing system</h2>
+  <p>Fluid flow can be <strong>frictionless</strong> (an ideal case), <strong>laminar</strong> (smooth layers, viscous friction matters) or <strong>turbulent</strong> (eddies and whirls). Treating the fluid as <strong>incompressible</strong> is a good approximation for blood and other liquids.</p>
+  <ul>
+    <li>The circulation is often compared to a plumbing system: the heart is the pump, and arteries, capillaries and veins are the pipes.</li>
+    <li>The analogy is only partly correct. <strong>Blood is not a simple fluid</strong>: it contains cells, which complicate flow in narrow vessels. The vessels are <strong>elastic</strong>, not rigid pipes.</li>
+    <li>Even so, the laws for simple fluids in rigid pipes give a reasonably accurate picture.</li>
+  </ul>
+</section>
+
+<section class="lb-section" id="bernoulli">
+  <h2>Continuity and Bernoulli's equation</h2>
+<div class="lb-figures" data-auto="sem34">
+  <figure class="lb-figure">
+    <img src="/guides/img/sem34/gct-3/biophysics/lec12/area-change-flow.jpg" width="900" height="240" loading="lazy" decoding="async" alt="Fluid flows through a pipe that gets narrower. The area A2 of segment 2 is smaller than A1 of segment 1, so the velocity v2 is greater than v1 (A1 v1 = A2 v2). By Bernoulli, the pressure in the narrow part is lower.">
+    <figcaption>Fluid flows through a pipe that gets narrower. The area A2 of segment 2 is smaller than A1 of segment 1, so the velocity v2 is greater than v1 (A1 v1 = A2 v2). By Bernoulli, the pressure in the narrow part is lower. <span class="lb-credit">Davidovits, Figure 8.1</span></figcaption>
+  </figure>
+</div><!-- /sem34 -->
+  <h3>Continuity</h3>
+  <p>The <strong>flow rate</strong> Q is the volume passing a point per unit time: Q = A × v (average velocity). An incompressible fluid cannot pile up, so the same Q passes every segment of an unbranched tube.</p>
+  <ul>
+    <li><strong>A1v1 = A2v2</strong>, so v2 = (A1/A2) × v1.</li>
+    <li>If a tube narrows, the fluid <strong>speeds up</strong>. If it widens, the fluid slows down.</li>
+  </ul>
+  <h3>Bernoulli's equation</h3>
+  <p><strong>P + ρgh + ½ρv² = constant</strong>. It follows from energy conservation and holds when friction is neglected. Each term is an energy per unit volume.</p>
+  <div class="lb-table-wrap"><table class="lb-table">
+    <thead><tr><th scope="col">Term</th><th scope="col">Meaning</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">P</th><td>potential energy per unit volume due to the pressure in the fluid</td></tr>
+      <tr><th scope="row">ρgh</th><td>gravitational potential energy per unit volume (ρ = density, h = height)</td></tr>
+      <tr><th scope="row">½ρv²</th><td>kinetic energy per unit volume (v = velocity)</td></tr>
+    </tbody>
+  </table></div>
+  <ul>
+    <li>The unit of pressure, dyn/cm², equals erg/cm³: <strong>pressure is energy per unit volume</strong>. That is why the three terms can be added.</li>
+    <li>For a horizontal tube (same height), P1 + ½ρv1² = P2 + ½ρv2². In the narrow segment <strong>velocity is higher and pressure is lower</strong>.</li>
+    <li>Height differences matter only when comparing distant body parts in a standing person (head against feet).</li>
+    <li>A <strong>frictionless fluid</strong> flows without any pressure drop at constant height and velocity. A <strong>viscous fluid</strong> always loses pressure along the flow.</li>
+  </ul>
+<aside class="lb-box lb-video" data-auto="video">
+    <span class="lb-box-title">Watch: explains the section above</span>
+    <ul>
+    <li><a href="https://www.youtube.com/watch?v=DxX6XLEdcAw&amp;t=136s" target="_blank" rel="noopener">The Organic Chemistry Tutor · Continuity Equation, Volume Flow Rate &amp; Mass Flow Rate Physics Problems</a>
+      <span class="lb-when">Watch from 2:16 to 6:25: flow speed when the tube area changes.</span></li>
+    <li><a href="https://www.youtube.com/watch?v=gYpokkRFvO8&amp;t=93s" target="_blank" rel="noopener">khanacademymedicine · Bernoulli's equation of total energy | Circulatory system physiology | NCLEX-RN | Khan Academy</a>
+      <span class="lb-when">Watch from 1:33 to the end: Bernoulli's equation applied to blood.</span></li>
+    </ul>
+  </aside>
+</section>
+
+<section class="lb-section" id="poiseuille">
+  <h2>Viscosity, laminar flow and Poiseuille's law</h2>
+<div class="lb-figures" data-auto="sem34">
+  <figure class="lb-figure">
+    <img src="/guides/img/sem34/gct-3/biophysics/lec12/laminar-profile.jpg" width="560" height="300" loading="lazy" decoding="async" alt="Laminar flow in a tube. The arrows show the velocity: zero at the wall, longest in the centre. This curved (parabolic) profile is caused by viscous friction.">
+    <figcaption>Laminar flow in a tube. The arrows show the velocity: zero at the wall, longest in the centre. This curved (parabolic) profile is caused by viscous friction. <span class="lb-credit">Davidovits, Figure 8.2</span></figcaption>
+  </figure>
+</div><!-- /sem34 -->
+  <p>Real fluids have <strong>viscosity</strong> (coefficient η, unit poise = dyn·s/cm²): molecules attract each other and oppose relative motion. This is <strong>viscous friction</strong>. It increases with velocity and with η, and viscosity increases as a fluid gets colder.</p>
+  <h3>Laminar flow</h3>
+  <ul>
+    <li>Fluid next to the wall is stationary; velocity rises smoothly to a <strong>maximum at the centre</strong> of the tube.</li>
+    <li>Because of the friction, the average velocity must be used in Q = A × v(avg).</li>
+  </ul>
+  <h3>Poiseuille's law</h3>
+  <p><strong>Q = πR⁴ (P1 − P2) / (8ηL)</strong>, equivalent to <strong>P1 − P2 = 8ηLQ / πR⁴</strong>.</p>
+  <div class="lb-table-wrap"><table class="lb-table">
+    <thead><tr><th scope="col">Change (others constant)</th><th scope="col">Effect on flow rate Q</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Radius × 2</th><td>Q × 16</td></tr>
+      <tr><th scope="row">Radius reduced by 20% (× 0.8)</th><td>Q falls to about 41% (more than halved)</td></tr>
+      <tr><th scope="row">Length × 4</th><td>Q ÷ 4</td></tr>
+      <tr><th scope="row">Viscosity × 2</th><td>Q ÷ 2</td></tr>
+      <tr><th scope="row">Pressure drop × 2</th><td>Q × 2</td></tr>
+    </tbody>
+  </table></div>
+  <ul>
+    <li>At constant flow, the pressure drop varies as 1/R⁴: <strong>halving the radius gives a 16-fold larger pressure drop</strong>.</li>
+    <li>In wide vessels the frictional pressure drop is small, so Bernoulli's equation works well there. In narrow vessels it does not.</li>
+  </ul>
+<aside class="lb-box lb-video" data-auto="video">
+    <span class="lb-box-title">Watch: explains the section above</span>
+    <ul>
+    <li><a href="https://www.youtube.com/watch?v=UeQu19VChjE&amp;t=56s" target="_blank" rel="noopener">The Organic Chemistry Tutor · Poiseuille's Law - Pressure Difference, Volume Flow Rate, Fluid Power Physics Problems</a>
+      <span class="lb-when">Watch from 0:56 to 4:37: Poiseuille's law and the effect of radius and viscosity.</span></li>
+    </ul>
+  </aside>
+</section>
+
+<section class="lb-section" id="turbulence">
+  <h2>Turbulent flow and the Reynolds number</h2>
+  <p>If velocity passes a <strong>critical velocity</strong>, smooth laminar flow breaks up into <strong>turbulent flow</strong> with eddies and whirls. Frictional forces are greater, so it is harder to push the fluid through the tube.</p>
+  <ul>
+    <li>Critical velocity: <strong>vc = Rη / (ρD)</strong> (Davidovits, D = diameter), or vc = Rη / (2ρr) with radius r (Goldfarb). These are the same relation. Here R is the dimensionless <strong>Reynolds number</strong>.</li>
+    <li>Reynolds number: laminar below about <strong>2000</strong>, turbulent above about <strong>3000</strong>, transition in between.</li>
+    <li>Higher viscosity raises vc (turbulence less likely). Larger radius or higher density lowers vc (turbulence more likely).</li>
+    <li>In general R = vρL/η, where L is a characteristic length (the tube diameter in a cylinder).</li>
+  </ul>
+  <h3>Turbulence in the blood</h3>
+  <ul>
+    <li>Blood flow is laminar in most of the circulation. It becomes turbulent only <strong>occasionally in the aorta</strong>, or in vessels abnormally constricted.</li>
+    <li>For the aorta (D = 2 cm, η = 0.04 poise, ρ = 1.05 g/cm³, R = 2000), vc ≈ <strong>38 cm/s</strong>. At rest the average velocity is 26.5 cm/s, below that. With more activity it can exceed it.</li>
+    <li>Turbulent flow makes noise: <strong>bruit</strong>, heard with a stethoscope, which helps diagnose circulatory disorders.</li>
+  </ul>
+<aside class="lb-box lb-video" data-auto="video">
+    <span class="lb-box-title">Watch: explains the section above</span>
+    <ul>
+    <li><a href="https://www.youtube.com/watch?v=BBWrf3ONRRE" target="_blank" rel="noopener">Osmosis from Elsevier · Laminar flow, turbulence, and Reynolds number</a>
+      <span class="lb-when">Watch from 0:00 to 3:28: laminar and turbulent flow and the Reynolds number.</span></li>
+    </ul>
+  </aside>
+</section>
+
+<section class="lb-section" id="circuit">
+  <h2>The circulation and the heart</h2>
+<div class="lb-figures" data-auto="sem34">
+  <figure class="lb-figure">
+    <img src="/guides/img/sem34/gct-3/biophysics/lec12/circulation-routes.jpg" width="930" height="1210" loading="lazy" decoding="async" alt="The circulation. The right heart sends blood to the lungs (pulmonary artery and vein). The left heart sends blood through the aorta to the head and arms, the abdominal organs and the legs, and it returns to the right atrium. Dark red shows vessels leaving the heart (arteries), pink shows vessels returning to it (veins).">
+    <figcaption>The circulation. The right heart sends blood to the lungs (pulmonary artery and vein). The left heart sends blood through the aorta to the head and arms, the abdominal organs and the legs, and it returns to the right atrium. Dark red shows vessels leaving the heart (arteries), pink shows vessels returning to it (veins). <span class="lb-credit">Davidovits, Figure 8.4</span></figcaption>
+  </figure>
+</div><!-- /sem34 -->
+  <ul>
+    <li>The heart is two pumps, each with an atrium and a ventricle, and valves that keep the flow one-way.</li>
+    <li><strong>Right side</strong>: blood from the body enters the right atrium, then the right ventricle, and goes through the <strong>pulmonary artery to the lungs</strong>. <strong>Left side</strong>: blood returns through the <strong>pulmonary vein</strong> to the left atrium, then the left ventricle, and is driven through the <strong>aorta</strong> to the whole body.</li>
+    <li>The aorta branches into smaller arteries, then <strong>arterioles</strong>, then <strong>capillaries</strong> (barely wide enough for single blood cells), then venules and veins back to the right atrium.</li>
+    <li>Gases, nutrients and waste cross the thin capillary walls by diffusion.</li>
+    <li>The heart valves open and close <strong>passively</strong>, driven by pressure differences and by eddies in the ventricle, not by active control.</li>
+  </ul>
+</section>
+
+<section class="lb-section" id="pressure">
+  <h2>Blood pressure along the circuit</h2>
+  <p>The heart sends blood into the arteries in <strong>pulses</strong>. <strong>Systolic pressure</strong> is the maximum at the peak of the pulse; <strong>diastolic pressure</strong> is the lowest value between pulses. In a young healthy person it is about 120/80 torr, so the mean pressure at heart level is about <strong>100 torr</strong>.</p>
+  <div class="lb-table-wrap"><table class="lb-table">
+    <thead><tr><th scope="col">Location</th><th scope="col">Mean pressure</th><th scope="col">Comment</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Aorta and large arteries</th><td>about 100 torr</td><td>wide vessels: small pressure drop (about 10% by the arterioles)</td></tr>
+      <tr><th scope="row">Entrance to arterioles</th><td>about 90 torr</td><td></td></tr>
+      <tr><th scope="row">Through the arterioles</th><td>falls by about 60 torr</td><td>largest drop of the circuit</td></tr>
+      <tr><th scope="row">Capillaries</th><td>about 30 torr</td><td>flow is smooth</td></tr>
+      <tr><th scope="row">Veins</th><td>lower still, near zero at the heart</td><td>muscle squeeze and one-way valves help return</td></tr>
+    </tbody>
+  </table></div>
+  <ul>
+    <li>Two energy-loss mechanisms smooth the pulses as blood flows from the heart: <strong>expansion and contraction of the arterial walls</strong> and <strong>viscous friction</strong>.</li>
+    <li>In the main arteries (aorta radius about 1 cm) the Poiseuille pressure drop is tiny: about 3 × 10⁻² torr per cm even at 25 L/min.</li>
+    <li>When the body is horizontal, the mean arterial pressure is about the same everywhere. A pressure of 100 torr supports a column of blood about <strong>129 cm</strong> high.</li>
+    <li>Flow rate: about <strong>5 L/min at rest</strong>, up to about 25 L/min in intense activity. The average velocity in the aorta at rest is about <strong>26.5 cm/s</strong>; during a pulse it is about three times higher.</li>
+    <li>The velocity is lowest in the <strong>capillaries</strong> (about 0.33 mm/s at rest), because their <strong>total cross-sectional area is the largest</strong> even though each is tiny.</li>
+    <li>The right ventricle pumps the same flow as the left at only about <strong>one sixth</strong> of the pressure.</li>
+  </ul>
+<aside class="lb-box lb-video" data-auto="video">
+    <span class="lb-box-title">Watch: explains the section above</span>
+    <ul>
+    <li><a href="https://www.youtube.com/watch?v=IawtlWzN84Y" target="_blank" rel="noopener">Dr Matt &amp; Dr Mike · Systolic, Diastolic and Pulse Pressure | Cardiovascular Physiology | Dr Matt &amp; Dr Mike</a>
+      <span class="lb-when">Watch from 0:00 to the end: systolic, diastolic and pulse pressure.</span></li>
+    <li><a href="https://www.youtube.com/watch?v=F2uzWHppVrk&amp;t=101s" target="_blank" rel="noopener">khanacademymedicine · Putting it all together: Pressure, flow, and resistance | NCLEX-RN | Khan Academy</a>
+      <span class="lb-when">Watch from 1:41 to 4:15: how pressure falls along the circulation.</span></li>
+    </ul>
+  </aside>
+</section>
+
+<section class="lb-section" id="gravity">
+  <h2>Body position and hydrostatic effects</h2>
+<div class="lb-figures" data-auto="sem34">
+  <figure class="lb-figure">
+    <img src="/guides/img/sem34/gct-3/biophysics/lec12/pressure-lying-standing.jpg" width="1050" height="770" loading="lazy" decoding="async" alt="Blood pressure lying down and standing. Lying, the pressure is the same everywhere and supports a blood column of about 129 cm. Standing, the column is higher at the feet (259 cm) and lower at the head (79 cm) because of the weight of the blood.">
+    <figcaption>Blood pressure lying down and standing. Lying, the pressure is the same everywhere and supports a blood column of about 129 cm. Standing, the column is higher at the feet (259 cm) and lower at the head (79 cm) because of the weight of the blood. <span class="lb-credit">Davidovits, Figure 8.5</span></figcaption>
+  </figure>
+</div><!-- /sem34 -->
+  <p>When a person stands, the weight of the blood column must be added to or subtracted from the pressure at the heart: P = Pheart − ρgh above the heart, and higher below it.</p>
+  <div class="lb-table-wrap"><table class="lb-table">
+    <thead><tr><th scope="col">Position (person standing)</th><th scope="col">Average arterial pressure</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Heart level</th><td>about 100 torr</td></tr>
+      <tr><th scope="row">Head, 50 cm above the heart</th><td>about 61 torr</td></tr>
+      <tr><th scope="row">Feet, 130 cm below the heart</th><td>about 200 torr</td></tr>
+    </tbody>
+  </table></div>
+  <ul>
+    <li>Flow-control mechanisms compensate, but it takes a few seconds. Jumping up quickly can cause <strong>momentary dizziness</strong>: the pressure in the brain arteries drops and brain flow briefly falls.</li>
+    <li>In the veins the effect is worse. When standing still, venous pressure barely returns blood from the feet, so blood <strong>gathers in the leg veins</strong>, capillary pressure rises and the legs may swell (oedema).</li>
+    <li>Most mammals have a similar systolic pressure (about 120 torr for pig, cat and dog). The <strong>giraffe</strong> has about 240/160 because its head is far above its heart.</li>
+  </ul>
+</section>
+
+<section class="lb-section" id="control">
+  <h2>Control of blood flow</h2>
+  <ul>
+    <li>The heart's pumping (pressure, volume, rate) is regulated by hormones released in response to need for oxygen, temperature change and emotional stress.</li>
+    <li>Flow to a body region is controlled by the <strong>arterioles</strong> (average diameter about 0.1 mm). Their walls contain smooth muscle that contracts with nerve impulses and hormones.</li>
+    <li>Because Q ∝ R⁴, constriction is very effective: with a constant pressure drop, a 20% decrease in radius cuts flow by more than a factor of 2.</li>
+    <li>In the skin, <strong>arteriovenous (AV) shunts</strong> let blood bypass the capillaries. They are opened in cold weather to cut skin flow and reduce heat loss, and closed when heat must be lost.</li>
+    <li><strong>Vasoconstriction</strong> is a reflex that narrows vessels to raise flow rate in blood loss or shock.</li>
+  </ul>
+  <aside class="lb-box lb-clinic">
+    <span class="lb-box-title">In the clinic: stress cardiomyopathy</span>
+    <p>"Broken heart syndrome" follows sudden intense emotional trauma. Symptoms resemble a heart attack, but the coronary arteries are normal and the muscle is not damaged. An excessive release of stress hormones (catecholamines) is suspected.</p>
+  </aside>
+</section>
+
+<section class="lb-section" id="energy">
+  <h2>Energy and power of the heart</h2>
+  <ul>
+    <li>Kinetic energy of blood: ½ρv². In the aorta at rest it is only about 3330 erg/cm³, equal to about <strong>2.5 torr</strong>, small beside the mean pressure of 100 torr.</li>
+    <li>During intense activity (25 L/min) the kinetic energy rises about 25-fold to about <strong>62.5 torr</strong>, no longer negligible.</li>
+    <li>Heart power: <strong>P = Q × E</strong> (flow rate × energy per unit volume, where E = pressure energy + kinetic energy).</li>
+    <li>Left ventricle: about <strong>1.35 W at rest</strong>, about 10.1 W in intense exercise. Right ventricle: about 0.25 W at rest and 4.5 W in exercise. Total peak power between about 1.9 and 14.6 W.</li>
+  </ul>
+</section>
+
+<section class="lb-section" id="disease">
+  <h2>Arteriosclerosis and aneurysm</h2>
+<div class="lb-figures" data-auto="sem34">
+  <figure class="lb-figure">
+    <img src="/guides/img/sem34/gct-3/biophysics/lec12/atherosclerosis-artery.jpg" width="680" height="515" loading="lazy" decoding="async" alt="A small artery blocked by atherosclerosis (H&amp;E). The pale plaque, rich in cholesterol, fills most of the wall and leaves only a small open channel (lumen). In the narrow part the blood speeds up and the pressure falls.">
+    <figcaption>A small artery blocked by atherosclerosis (H&amp;E). The pale plaque, rich in cholesterol, fills most of the wall and leaves only a small open channel (lumen). In the narrow part the blood speeds up and the pressure falls. <span class="lb-credit">Newman, Figure 8.13</span></figcaption>
+  </figure>
+</div><!-- /sem34 -->
+  <h3>Arteriosclerosis (stenosis)</h3>
+  <p>The arterial wall thickens and the lumen narrows by <strong>plaque</strong> deposits. Narrowing (stenosis) of the area: 50% moderate, 60 to 70% severe, above <strong>80% critical</strong>.</p>
+  <ol class="lb-flow">
+    <li>Smaller lumen means <strong>higher velocity</strong> (continuity). If the radius falls by a factor of 3, the area falls 9-fold and the velocity rises 9-fold.</li>
+    <li>Kinetic energy rises 9² = <strong>81-fold</strong>, taken from the pressure energy (Bernoulli), so the <strong>local pressure falls</strong> (by about 80 torr in the book's example, 50 cm/s becoming 450 cm/s).</li>
+    <li>The low internal pressure may let external pressure <strong>close the artery</strong>. In a coronary artery this starves the heart muscle.</li>
+    <li>Above 80% narrowing the flow usually becomes <strong>turbulent</strong>: larger energy loss, a bigger pressure drop, and blood hitting the wall.</li>
+    <li>Turbulence may dislodge plaque; the fragment lodges downstream. In a cervical artery this gives an <strong>ischemic stroke</strong>.</li>
+  </ol>
+  <ul>
+    <li>Goldfarb: with constant flow, v = Q/πr², so a 30% fall in radius doubles the velocity and a 50% fall <strong>quadruples</strong> it (kinetic energy × 16, pressure drop from viscosity × 16).</li>
+    <li>Velocity rises as 1/r² but the critical velocity rises only as 1/r, so velocity overtakes the critical value and <strong>turbulence becomes likely</strong>, especially in exercise, when flow can be 5 to 6 times higher.</li>
+  </ul>
+  <h3>Resonance of a plaque-coated artery</h3>
+  <ul>
+    <li>An artery behaves like a spring with a natural frequency. Healthy: about <strong>1 to 2 kHz</strong>.</li>
+    <li>Plaque adds mass and reduces elasticity, so the natural frequency falls to a <strong>few hundred Hz</strong>. Pulsating blood flow contains components around 450 Hz, so the artery may resonate and release plaque or damage its wall.</li>
+  </ul>
+  <h3>Aneurysm</h3>
+  <p>A weakened wall swells. If the radius of the bulge is N times the vessel radius, its area is N² times larger, so the velocity is N² times <strong>lower</strong> (continuity) and, by Bernoulli, the <strong>pressure is higher</strong> there. High pressure on an already weak wall is dangerous.</p>
+  <aside class="lb-box lb-clinic">
+    <span class="lb-box-title">In the clinic: coronary stenosis and angina</span>
+    <p>A plaque in a coronary artery speeds up the blood and lowers the local pressure. If external pressure collapses the artery, heart muscle loses its supply, which causes angina and then a heart attack. In the arteries to or in the brain the same mechanism gives a transient ischemic attack and eventual stroke.</p>
+  </aside>
+  <aside class="lb-box lb-clinic">
+    <span class="lb-box-title">In the clinic: bruit over a narrowed artery</span>
+    <p>A stethoscope over a narrowed artery (for example the carotid) picks up a noise made by vibrating tissue around turbulent flow. Laminar flow is quiet, so a bruit points to abnormal narrowing.</p>
+  </aside>
+</section>
+
+<section class="lb-section" id="measure">
+  <h2>Measuring blood pressure</h2>
+  <ul>
+    <li><strong>Direct method</strong>: a vertical glass tube inserted into an artery; the blood rises to a height that gives the pressure (first done in 1733 by Stephen Hales on a horse). Variants are used in special cases but not for routine examination.</li>
+    <li><strong>Cuff (cut-off) method</strong>, routine and simple: an inflatable cuff is placed around the upper arm <strong>at heart level</strong>, inflated above the systolic pressure so flow stops, and then slowly deflated while listening with a stethoscope below the cuff.</li>
+  </ul>
+  <ol class="lb-flow">
+    <li>Cuff pressure above systolic: no flow, no sound.</li>
+    <li>Cuff pressure falls to the <strong>systolic pressure</strong>: blood spurts through the partly squeezed artery as <strong>turbulent</strong> flow, and sound begins. This pressure is recorded as systolic.</li>
+    <li>Cuff pressure falls further: the artery reopens, flow becomes <strong>laminar</strong> and the sound fades. This is taken as the <strong>diastolic pressure</strong>.</li>
+  </ol>
+<aside class="lb-box lb-video" data-auto="video">
+    <span class="lb-box-title">Watch: explains the section above</span>
+    <ul>
+    <li><a href="https://www.youtube.com/watch?v=HMSTSZVWhMI" target="_blank" rel="noopener">Geeky Medics · Blood Pressure Measurement | Manual Blood Pressure | OSCE Guide | UKMLA | CPSA | PLAB 2</a>
+      <span class="lb-when">Watch from 0:00 to the end: how to measure blood pressure with a cuff.</span></li>
+    </ul>
+  </aside>
+</section>
+
+<section class="lb-section" id="blood">
+  <h2>Blood as a fluid</h2>
+  <ul>
+    <li>Viscosity of blood at 37 °C: about <strong>0.04 poise</strong>. Water at 20 °C: 0.01 poise. Blood is about four times as viscous as water.</li>
+    <li>The viscosity of whole blood increases strongly with the <strong>haematocrit</strong> (the percentage of blood volume occupied by cells, mostly red cells).</li>
+    <li>Blood is <strong>non-Newtonian</strong>: its viscosity falls as the shear rate increases. At low shear the biconcave red cells (about 8 µm across) stack like coins into <strong>rouleaux</strong>; shear breaks the stacks up.</li>
+    <li>Blood is remarkably fluid. A 50% suspension of small rigid spheres would not flow, but red cells deform, which lets them pass through capillaries of their own size.</li>
+    <li><strong>Bolus flow</strong> in the capillaries: elastic red cells move in single file and trap plasma between them, which flows in eddies. <strong>Pulsatile flow</strong> in the large arteries: the elastic walls swell with each beat and store energy, which smooths the pressure farther from the heart.</li>
+  </ul>
+  <aside class="lb-box lb-clinic">
+    <span class="lb-box-title">In the clinic: sickle cell anaemia</span>
+    <p>Sickled red cells lose their elastic properties and become rigid. They cannot deform through narrow vessels and can clog small vessels.</p>
+  </aside>
+  <aside class="lb-box lb-watch">
+    <span class="lb-box-title">Watch out</span>
+    <p>Davidovits gives the capillary blood velocity as about <strong>0.33 mm/s</strong> (at 5 L/min), Newman as about 0.07 cm/s. Both agree that it is the lowest velocity in the circulation. The critical velocity formula uses the diameter D in Davidovits and the radius in Goldfarb, with a factor 2 that makes them identical.</p>
+  </aside>
+<aside class="lb-box lb-video" data-auto="video">
+    <span class="lb-box-title">Watch: explains the section above</span>
+    <ul>
+    <li><a href="https://www.youtube.com/watch?v=BBWrf3ONRRE&amp;t=208s" target="_blank" rel="noopener">Osmosis from Elsevier · Laminar flow, turbulence, and Reynolds number</a>
+      <span class="lb-when">Watch from 3:28 to the end: shear rate and the viscosity of blood.</span></li>
+    </ul>
+  </aside>
+</section>
+
+<section class="lb-section" id="micro">
+  <h2>Microfluidics</h2>
+  <ul>
+    <li>Microfluidics handles very small fluid volumes (microlitres or less) in channels about <strong>5 to 100 µm</strong> wide.</li>
+    <li>With such small dimensions the Reynolds number is tiny (about 5 × 10⁻² for typical values), so the flow is <strong>laminar</strong>. Two fluids can flow side by side without turbulent mixing; they mix only by <strong>diffusion</strong>.</li>
+    <li>Conventional millimetre-diameter tubing often gives turbulent flow, which disturbs weak bonds between the components under study.</li>
+    <li>Uses include disposable devices for detecting HIV, cholera toxin and salmonella, and drug screening that takes minutes instead of hours.</li>
+  </ul>
+</section>
+
+<section class="lb-section" id="numbers">
+  <h2>Numbers to remember</h2>
+  <div class="lb-table-wrap"><table class="lb-table">
+    <thead><tr><th scope="col">Quantity</th><th scope="col">Value</th><th scope="col">Meaning</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Systolic / diastolic pressure</th><td>120 / 80 torr</td><td>young healthy person</td></tr>
+      <tr><th scope="row">Mean pressure at heart level</th><td>100 torr</td><td>average aortic pressure</td></tr>
+      <tr><th scope="row">Pressure at capillaries</th><td>about 30 torr</td><td>after the arteriolar drop of about 60 torr</td></tr>
+      <tr><th scope="row">Pressure at entrance to arterioles</th><td>about 90 torr</td><td>only about 10% drop in the main arteries</td></tr>
+      <tr><th scope="row">Right ventricle pressure</th><td>about 1/6 of aortic</td><td>lungs need less pressure</td></tr>
+      <tr><th scope="row">Blood flow rate</th><td>5 L/min rest, 25 L/min intense activity</td><td>total flow</td></tr>
+      <tr><th scope="row">Aortic velocity at rest</th><td>26.5 cm/s</td><td>average, radius 1 cm</td></tr>
+      <tr><th scope="row">Critical velocity, aorta</th><td>about 38 cm/s</td><td>for Reynolds number 2000, D = 2 cm</td></tr>
+      <tr><th scope="row">Capillary velocity</th><td>about 0.33 mm/s</td><td>lowest in the circuit</td></tr>
+      <tr><th scope="row">Reynolds number</th><td>below 2000 laminar; above 3000 turbulent</td><td>flow regime in a cylindrical pipe</td></tr>
+      <tr><th scope="row">Viscosity of blood (37 °C)</th><td>0.04 poise</td><td>water 0.01 poise at 20 °C</td></tr>
+      <tr><th scope="row">Arteriole diameter</th><td>about 0.1 mm</td><td>site of flow control</td></tr>
+      <tr><th scope="row">Blood column supported by 100 torr</th><td>about 129 cm</td><td>density of blood 1.05 g/cm³</td></tr>
+      <tr><th scope="row">Arterial pressure when standing</th><td>head about 61 torr; feet about 200 torr</td><td>50 cm above, 130 cm below the heart</td></tr>
+      <tr><th scope="row">Kinetic energy of aortic blood</th><td>2.5 torr at rest; 62.5 torr at 25 L/min</td><td>in pressure units</td></tr>
+      <tr><th scope="row">Heart power</th><td>left ventricle 1.35 W at rest; total peak 1.9 to 14.6 W</td><td>right ventricle 0.25 W at rest</td></tr>
+      <tr><th scope="row">Stenosis grades</th><td>50% moderate; 60 to 70% severe; above 80% critical</td><td>reduction in lumen area</td></tr>
+      <tr><th scope="row">Artery natural frequency</th><td>1 to 2 kHz healthy; a few hundred Hz with plaque</td><td>pulsatile flow has components near 450 Hz</td></tr>
+      <tr><th scope="row">Microfluidic channel width</th><td>5 to 100 µm</td><td>laminar flow, R about 5 × 10⁻²</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section class="lb-section" id="confused">
+  <h2>Commonly confused</h2>
+  <div class="lb-table-wrap"><table class="lb-table">
+    <thead><tr><th scope="col">Pair</th><th scope="col">Separating feature</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Continuity vs Bernoulli</th><td>Continuity (A1v1 = A2v2) conserves <strong>mass</strong> and links area to velocity. Bernoulli conserves <strong>energy</strong> and links velocity to pressure.</td></tr>
+      <tr><th scope="row">Stenosis vs aneurysm</th><td>Stenosis: smaller area, <strong>faster</strong> flow, <strong>lower</strong> pressure. Aneurysm: larger area, <strong>slower</strong> flow, <strong>higher</strong> pressure.</td></tr>
+      <tr><th scope="row">Systolic vs diastolic</th><td>Systolic is the <strong>peak</strong> of the pulse (first sound in the cuff method). Diastolic is the <strong>lowest</strong> value (sound fades).</td></tr>
+      <tr><th scope="row">Laminar vs turbulent</th><td>Laminar: smooth layers, quiet, fastest at the centre. Turbulent: eddies, noisy, more friction.</td></tr>
+      <tr><th scope="row">Pressure drop vs flow rate with radius</th><td>Flow rate Q ∝ R⁴. Pressure drop at fixed Q ∝ 1/R⁴. Velocity at fixed Q ∝ 1/R².</td></tr>
+      <tr><th scope="row">Poiseuille vs Bernoulli</th><td>Poiseuille includes <strong>viscosity</strong> (always a pressure drop). Bernoulli neglects friction.</td></tr>
+      <tr><th scope="row">Pulsatile vs bolus flow</th><td>Pulsatile: large <strong>arteries</strong>, elastic walls smooth the pulse. Bolus: <strong>capillaries</strong>, red cells in single file with plasma between.</td></tr>
+      <tr><th scope="row">Flow rate vs velocity</th><td>Flow rate is volume per time (L/min, cm³/s). Velocity is distance per time (cm/s).</td></tr>
+    </tbody>
+  </table></div>
+  <aside class="lb-box lb-mnemonic">
+    <span class="lb-box-title">Mnemonic</span>
+    <p><strong>"Narrow = fast = low pressure"</strong> (stenosis). <strong>"Wide = slow = high pressure"</strong> (aneurysm). <strong>"Radius to the fourth"</strong> for flow in Poiseuille's law.</p>
+  </aside>
+</section>
+
+<section class="lb-section" id="traps">
+  <h2>Exam traps</h2>
+  <aside class="lb-box lb-trap">
+    <span class="lb-box-title">Exam traps</span>
+    <ul>
+      <li>Past papers ask: velocity is <strong>lowest in the capillaries</strong> (not in veins or venae cavae), and the lowest pressure is in the veins (close to zero near the heart).</li>
+      <li>Bernoulli: when velocity increases, pressure <strong>decreases</strong>. The simplified equation of continuity is <strong>A1v1 = A2v2</strong> (check the subscripts).</li>
+      <li>Past papers also ask which flow type is irregular (<strong>turbulent</strong>), what the cuff method listens for (turbulent flow), and that friction against the vessel wall causes <strong>peripheral resistance</strong>.</li>
+      <li>The flow rate goes with R⁴, not R². Doubling the radius gives 16 times, not 4 times, the flow.</li>
+      <li>Larger radius lowers the critical velocity, so turbulence is <strong>more</strong> likely in wide vessels. In a stenosis, velocity rises faster than the critical velocity does.</li>
+      <li>Do not mix up the arterioles (the largest pressure drop, about 60 torr, and the site of flow control) with the capillaries (the lowest velocity, about 30 torr).</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="lb-section" id="terms">
+  <h2>Key terms</h2>
+  <p class="lb-terms"><strong>Flow rate</strong>: volume of fluid passing a point per unit time (Q = A × v) · <strong>Continuity equation</strong>: A1v1 = A2v2 for an incompressible fluid · <strong>Bernoulli's equation</strong>: P + ρgh + ½ρv² = constant · <strong>Viscosity</strong>: resistance to relative motion within a fluid (poise) · <strong>Laminar flow</strong>: smooth layered flow, fastest at the centre · <strong>Turbulent flow</strong>: flow with eddies and whirls · <strong>Poiseuille's law</strong>: Q = πR⁴ΔP / 8ηL · <strong>Reynolds number</strong>: dimensionless number deciding laminar or turbulent flow · <strong>Critical velocity</strong>: velocity above which flow is turbulent · <strong>Systolic pressure</strong>: peak pressure of the pulse · <strong>Diastolic pressure</strong>: lowest pressure between pulses · <strong>Arteriole</strong>: small artery that regulates regional flow · <strong>Stenosis</strong>: narrowing of a vessel · <strong>Aneurysm</strong>: local widening of a weakened vessel wall · <strong>Bruit</strong>: noise from turbulent flow, heard with a stethoscope · <strong>Haematocrit</strong>: percentage of blood volume occupied by cells · <strong>Non-Newtonian fluid</strong>: viscosity depends on shear rate · <strong>Rouleaux</strong>: stacks of red cells at low shear · <strong>Pulsatile flow</strong>: pulse-like flow in large arteries · <strong>Bolus flow</strong>: capillary flow of red cells with plasma trapped between them · <strong>AV shunt</strong>: bypass from arteriole to venule · <strong>Vasoconstriction</strong>: narrowing of blood vessels · <strong>Torr</strong>: unit of pressure equal to 1 mm Hg · <strong>Microfluidics</strong>: handling microlitre volumes in micrometre channels.</p>
+</section>
+
+<details class="lb-slidemap"><summary>Book coverage (no deck)</summary>
+  <ul>
+    <li data-pages="103-104">Continuity and Bernoulli's equation (Davidovits 8.1; Goldfarb pp. 299-302)</li>
+    <li data-pages="104-106">Viscosity, laminar flow, Poiseuille's law (Davidovits 8.2; Goldfarb pp. 302-303)</li>
+    <li data-pages="106">Turbulent flow and Reynolds number (Davidovits 8.3; Goldfarb p. 304)</li>
+    <li data-pages="106-108">Circulation of the blood (Davidovits 8.4)</li>
+    <li data-pages="108-110">Blood pressure and body position (Davidovits 8.5)</li>
+    <li data-pages="110-111">Control of blood flow (Davidovits 8.6; Newman p. 240)</li>
+    <li data-pages="111">Energetics of blood flow (Davidovits 8.7)</li>
+    <li data-pages="111-113">Turbulence in the blood; arteriosclerosis (Davidovits 8.8, 8.9; Goldfarb pp. 305-306; Newman p. 215)</li>
+    <li data-pages="113">Power produced by the heart (Davidovits 8.10)</li>
+    <li data-pages="114">Measurement of blood pressure (Davidovits 8.11)</li>
+    <li data-pages="236-240">Blood as a fluid, valves, pulsatile and bolus flow (Newman chapter 9)</li>
+    <li data-pages="114-116">Microfluidics (Davidovits 8.12)</li>
+  </ul>
+</details>
+</article>
