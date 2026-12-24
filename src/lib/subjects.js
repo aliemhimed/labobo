@@ -245,7 +245,7 @@ export const SUBJECTS = {
   'gct-3': {
     path: 'gct-3',
     title: 'GCT III MCQ',
-    description: 'Biochemistry, Immunology & Biophysics',
+    description: 'Biochemistry, Immunology, Biophysics & Histology',
     docTitle: 'GCT III — Studywith Labobo',
     storagePrefix: 'gct3',
     leaderboardSubject: 'GCT III',
