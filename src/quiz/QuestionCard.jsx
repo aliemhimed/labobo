@@ -36,8 +36,10 @@ export default function QuestionCard({
   const correctDisplayPos = displayOrder.indexOf(question.answer);
   const gotItRight = answered && answer.selected === question.answer;
 
-  /* Once an answer is chosen the question is locked in every mode. */
-  const locked = answered;
+  /* Study and practice show the right answer at once, so the first choice is
+     final there. An exam shows nothing until it is submitted, so the choice
+     can be changed until then. */
+  const locked = answered && !isExam;
 
   useQuizShortcuts({
     optionCount: displayOrder.length,

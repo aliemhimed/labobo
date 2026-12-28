@@ -256,7 +256,7 @@ export default function LoginPage() {
         <h1>Practice questions for every lecture.</h1>
         <p className="lede">
           {total ? total.toLocaleString() : 'Thousands of'} multiple-choice questions for medical students in
-          semesters 1, 2 and 4, sorted lecture by lecture, each with its explanation.
+          semesters 1 to 4, sorted lecture by lecture, each with its explanation.
         </p>
 
         <div className="nametag" id="sign-in">
