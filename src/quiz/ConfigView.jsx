@@ -74,7 +74,7 @@ export default function ConfigView({
                 title={isExam ? 'Exam' : 'Practice set'} />
       <p className="lede">
         {isExam
-          ? 'Answers and explanations stay hidden until you submit. There is no timer, you can move freely between questions, and an answer can’t be changed once chosen.'
+          ? 'Answers and explanations stay hidden until you submit. There is no timer, you can move freely between questions, and you can change an answer until you submit.'
           : 'You see the answer and explanation after every question. There is no timer, and your score is saved to your history.'}
       </p>
 
